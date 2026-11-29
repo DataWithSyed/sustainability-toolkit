@@ -42,8 +42,8 @@ in issues. Planned modules are listed in the README.
 25. Site water balance (withdrawal, consumption, discharge) and intensity.
 26. Water-stress flagging from user-supplied, cited basin data.
 
-## circularity, impact, social, governance, checklists
-27. Generic checklist engine (status, evidence, owner, completeness, gap list).
+## circularity, impact, social, governance, checklists (checklists available)
+27. ~~Generic checklist engine (status, evidence, owner, completeness, gap list).~~ Done in 0.6.0 (with a circular-economy starter checklist; life-cycle scoring for `circularity` is item 28).
 28. Circular-economy self-assessment scoring by life-cycle stage.
 29. Environmental impact screening (inputs/outputs, severity, improvement priorities).
 30. Social / human-rights due-diligence checklist scoring.

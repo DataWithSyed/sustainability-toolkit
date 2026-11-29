@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.0 - 2026-11-29
+
+- **New module `sustainkit.checklists`**: a generic checklist engine that later modules (circularity, social, water practices) can reuse.
+  - Checklist file `item_id, section, requirement` + optional `weight, critical, evidence_required, reference, guidance`; answers `item_id, status` + optional `evidence, owner, due_date, notes`, in a separate file or as columns of the checklist; CSV or Excel.
+  - Status vocabulary yes / partial / no / n/a / unanswered with common aliases (done, in progress, not applicable, blank ...); validation lists every problem (duplicate ids, unknown statuses, answers for unknown items, bad weights, flags or dates) and warns on missing answers and critical items marked n/a.
+  - Weighted completeness, conservative score (unanswered = 0), score over answered items, evidence-backed score (claims without required evidence earn 0), by section; all scoring rules documented as tool choices.
+  - Prioritised gap list (critical first, then no / unanswered / partial / unevidenced, weight, due date) with overdue / due soon / planned / no due date actions; Markdown, CSV and a section chart.
+  - Bundled 23-item circular-economy starter checklist (6 life-cycle sections) citing ESRS E5-1 to E5-5 (Delegated Regulation (EU) 2023/2772), Regulation (EU) 2024/1781 (ESPR) Art. 5 product aspects and the waste hierarchy of Directive 2008/98/EC Art. 4(1); fictional answers for Example Manufacturing Co.: score 59.7 %, evidence-backed 53.2 %, completeness 93.5 %, 13 gaps (2 critical, 2 overdue).
+  - CLI `sustainkit checklists score|validate|templates|template|example`.
+- New doc docs/CHECKLISTS.md. 9 new tests (98 in total).
+
 ## 0.5.0 - 2026-11-28
 
 - **New `sustainkit.ghg.scope3`**: Scope 3 categories 3, 6 and 7 (GHG Protocol Scope 3 Standard 2011, Technical Guidance 2013).

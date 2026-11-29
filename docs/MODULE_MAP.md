@@ -13,12 +13,12 @@ template is reproduced here.)
 | KPI selection worksheet | `kpis` | planned |
 | Energy audit and renewable-transition ideas | `energy` | planned |
 | Water-management practices | `water` | planned |
-| Circular-economy checklist | `circularity` | planned |
+| Circular-economy checklist | `circularity` | planned (starter checklist runs on `checklists` since 0.6) |
 | Environmental impact assessment (inputs/outputs, impacts, improvements) | `impact` | planned |
 | Ethical sourcing steps | `supplychain` | planned |
 | Social responsibility audit | `social` | planned |
 | ESG governance questions | `governance` | planned |
-| Responsible-product checklist | `checklists` | planned |
+| Responsible-product checklist | `checklists` | engine available (0.6); template planned |
 | Office / site green action plan, initiative tracker | `actions` | planned |
 | Community engagement strategy | `stakeholders` | available (register, map, engagement status) |
 | Stakeholder communication plan | `stakeholders` | planned (roadmap 16) |

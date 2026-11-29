@@ -17,6 +17,7 @@ def main(argv: list[str] | None = None) -> int:
 
         return mat_main(argv[1:])
 
+    from sustainkit.checklists.cli import ChecklistError, add_parser as add_checklists
     from sustainkit.ghg.cli import InventoryError, add_parser as add_ghg
     from sustainkit.ghg.scope3 import Scope3Error
     from sustainkit.kpis.cli import KPILogError, add_parser as add_kpis
@@ -29,12 +30,13 @@ def main(argv: list[str] | None = None) -> int:
     add_ghg(sub)
     add_stakeholders(sub)
     add_kpis(sub)
+    add_checklists(sub)
     m = sub.add_parser("modules", help="list toolkit modules and their status")
     m.set_defaults(func=lambda a: _modules())
     args = p.parse_args(argv)
     try:
         return args.func(args)
-    except (InventoryError, RegisterError, KPILogError, Scope3Error) as exc:
+    except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
 

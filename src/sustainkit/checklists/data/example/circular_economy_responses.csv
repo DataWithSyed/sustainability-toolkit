@@ -1,0 +1,24 @@
+item_id,status,evidence,owner,due_date,notes
+CE-M1,partial,Draft policy v0.3 (not yet approved),Head of Operations,2027-01-31,Board approval scheduled
+CE-M2,yes,Action plan 2026 tab in project tracker,Head of Operations,,
+CE-M3,no,,Sustainability lead,2026-10-31,Waiting for 2025 baseline
+CE-M4,partial,Purchasing export (steel and plastics only),Procurement manager,2027-03-31,Packaging inflows missing
+CE-M5,yes,Waste contractor annual report 2025,Facility manager,,
+CE-D1,yes,Endurance test reports TR-114 and TR-121,R&D manager,,
+CE-D2,partial,Spare-parts list for product line A,R&D manager,2027-06-30,Repair manual not published
+CE-D3,no,,,,
+CE-D4,unanswered,,R&D manager,,
+CE-D5,yes,,Quality manager,,Substance list said to exist; not attached
+CE-S1,partial,Spec SP-07 requires 30 % recycled polymer for housings,Procurement manager,,
+CE-S2,yes,,Procurement manager,,
+CE-S3,unanswered,,,,
+CE-P1,yes,Scrap log 2025,Production manager,,
+CE-P2,partial,Metal scrap sold to recycler; plastic scrap landfilled,Production manager,2026-12-15,
+CE-P3,yes,,Energy manager,,
+CE-U1,no,,Logistics manager,2027-02-28,
+CE-U2,yes,,Customer service,,
+CE-U3,n/a,,,,Products are consumables at this site (fictional)
+CE-E1,no,,Sales director,,
+CE-E2,yes,Site waste plan rev 4; contractor certificate 2025,Facility manager,,
+CE-E3,yes,Consignment notes 2025,Facility manager,,
+CE-E4,partial,Waste data by route 2025,Sustainability lead,2026-11-15,Target not set

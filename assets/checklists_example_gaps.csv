@@ -1,0 +1,14 @@
+item_id,section,requirement,gap,critical,weight,owner,due_date,action,evidence,reference
+CE-M1,Management,A policy on resource use and circular economy is adopted and covers the transition away from virgin resources,partial,True,2.0,Head of Operations,2027-01-31,planned,Draft policy v0.3 (not yet approved),ESRS E5-1 (Delegated Regulation (EU) 2023/2772)
+CE-D5,Design,Substances of concern in products are identified and tracked,unevidenced,True,2.0,Quality manager,,no due date,,ESPR Art. 5(1)(g)
+CE-M3,Management,Measurable targets on resource use and circular economy are set (e.g. recycled content or waste reduction),no,False,2.0,Sustainability lead,2026-10-31,overdue,,ESRS E5-3
+CE-E1,End of life,A take-back or return scheme for own products exists,no,False,2.0,Sales director,,no due date,,Waste Framework Directive 2008/98/EC Art. 4(1)
+CE-U1,Use and distribution,Product packaging is minimised and reusable or recyclable,no,False,1.0,Logistics manager,2027-02-28,planned,,"ESPR Art. 5(1)(j), (p)"
+CE-D3,Design,Products can be upgraded or reused without full replacement,no,False,1.0,,,no due date,,ESPR Art. 5(1)(c)-(d)
+CE-D4,Design,Products can be disassembled and recycled; materials are marked for sorting,unanswered,False,1.0,R&D manager,,no due date,,ESPR Art. 5(1)(l)-(n)
+CE-S3,Sourcing,Critical raw materials in the product portfolio are identified,unanswered,False,1.0,,,no due date,,ESRS E5-4
+CE-P2,Production,Production scrap is reused internally or sold for recycling before disposal,partial,False,2.0,Production manager,2026-12-15,due soon,Metal scrap sold to recycler; plastic scrap landfilled,Waste Framework Directive 2008/98/EC Art. 4(1) (waste hierarchy)
+CE-D2,Design,Products can be repaired: spare parts and repair information are available,partial,False,2.0,R&D manager,2027-06-30,planned,Spare-parts list for product line A,"ESPR Art. 5(1)(e)-(f), Art. 5(2)"
+CE-E4,End of life,Landfill and incineration without energy recovery are tracked and have a reduction target,partial,False,1.0,Sustainability lead,2026-11-15,overdue,Waste data by route 2025,"Waste Framework Directive 2008/98/EC Art. 4(1); ESRS E5-3, E5-5"
+CE-M4,Management,Resource inflows are measured by weight (technical and biological materials; share recycled or reused),partial,False,1.0,Procurement manager,2027-03-31,planned,Purchasing export (steel and plastics only),ESRS E5-4
+CE-S1,Sourcing,Recycled or renewable material content is specified in purchasing,partial,False,1.0,Procurement manager,,no due date,Spec SP-07 requires 30 % recycled polymer for housings,ESPR Art. 5(1)(k); ESRS E5-4

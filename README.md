@@ -26,6 +26,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`ghg`](docs/GHG.md) | **available** (v0.2; Scope 3 v0.5) | Scope 1 and 2 inventory with the UK Government 2025 conversion factors (970 factors bundled), CO2/CH4/N2O split, location- and market-based Scope 2, biogenic CO2 kept outside the scopes; [Scope 3](docs/GHG_SCOPE3.md) categories 3 (WTT + T&D from the Scope 1-2 inventory), 6 (business travel, hotels) and 7 (commuting survey, homeworking) with 967 UK 2025 Scope 3 factors, flight radiative forcing as a memo item |
 | [`stakeholders`](docs/STAKEHOLDERS.md) | **available** (v0.3) | Stakeholder register with validation, influence x interest map and strategies, ESRS 1 affected/user categories, engagement plan (overdue / due soon), group weights for the materiality survey |
 | [`kpis`](docs/KPIS.md) | **available** (v0.4) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts |
+| [`checklists`](docs/CHECKLISTS.md) | **available** (v0.6) | Generic checklist engine: yes / partial / no / n/a answers with evidence, owners and due dates, weighted completeness and scores (unanswered = 0, evidence-backed), critical gaps, overdue actions, prioritised gap list, section chart; circular-economy starter checklist citing ESRS E5, ESPR Art. 5 and the waste hierarchy |
 | `energy` | planned | Energy audit: baseline, saving measures, payback/NPV, abatement cost curve |
 | `water` | planned | Water balance, intensity metrics, practice scoring |
 | `circularity` | planned | Circular-economy self-assessment across the product life cycle |
@@ -33,7 +34,6 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | `supplychain` | planned | Supplier risk screening and ethical sourcing workflow |
 | `social` | planned | Social responsibility and human-rights due-diligence checklists |
 | `governance` | planned | ESG governance maturity scoring |
-| `checklists` | planned | Generic checklist engine: status, evidence, completeness, gaps |
 | `actions` | planned | Action plans and initiative tracker |
 | `risk` | planned | Sustainability risk register and trend (PESTLE-style) analysis |
 | `regwatch` | planned | Regulatory watchlist with deadlines |
@@ -137,6 +137,24 @@ flags. Fictional example: GHG intensity 13.22 t CO2e per EUR m in 2025 (-10.1 %)
 incomplete (no 2023 value), hazardous waste flagged in 2024 (+59 %).
 
 ![KPI chart, fictional example](assets/kpis_example_chart.png)
+
+### Checklists (status, evidence, gaps)
+
+```bash
+sustainkit checklists templates                       # bundled starter checklists
+sustainkit checklists example ce                      # circular-economy template + fictional answers
+sustainkit checklists score ce/circular_economy.csv ce/circular_economy_responses.csv \
+    --as-of 2026-11-29 --markdown checklist.md --gaps gaps.csv --chart checklist.png
+```
+
+A checklist is `item_id, section, requirement` (optional `weight, critical, evidence_required,
+reference`); answers are `item_id, status` (yes / partial / no / n/a, blank = unanswered) with optional
+`evidence, owner, due_date`. The headline score counts unanswered items as 0, and a second score
+withholds credit for claims without evidence. Fictional example (23-item circular-economy starter):
+score 59.7 %, evidence-backed 53.2 %, completeness 93.5 %, 13 gaps of which 2 critical and 2 overdue.
+Method: [docs/CHECKLISTS.md](docs/CHECKLISTS.md).
+
+![Checklist sections, fictional example](assets/checklists_example_sections.png)
 
 ### Stakeholder map and survey weights
 

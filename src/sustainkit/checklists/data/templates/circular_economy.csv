@@ -1,0 +1,24 @@
+item_id,section,requirement,weight,critical,evidence_required,reference,guidance
+CE-M1,Management,A policy on resource use and circular economy is adopted and covers the transition away from virgin resources,2,yes,yes,ESRS E5-1 (Delegated Regulation (EU) 2023/2772),Policy document with approval date and scope
+CE-M2,Management,Actions and resources for resource use and circular economy are planned with owners and budgets,1,no,yes,ESRS E5-2,Action plan or project list
+CE-M3,Management,Measurable targets on resource use and circular economy are set (e.g. recycled content or waste reduction),2,no,yes,ESRS E5-3,Target register with base year and target year
+CE-M4,Management,Resource inflows are measured by weight (technical and biological materials; share recycled or reused),1,no,yes,ESRS E5-4,Material balance or purchasing data
+CE-M5,Management,Resource outflows are measured (products and materials; waste by type and treatment route),1,no,yes,ESRS E5-5,Waste register / waste contractor reports
+CE-D1,Design,Durability and reliability are design criteria with a stated expected lifetime,2,no,yes,"Regulation (EU) 2024/1781 (ESPR) Art. 5(1)(a)-(b)",Design specification or test reports
+CE-D2,Design,Products can be repaired: spare parts and repair information are available,2,no,yes,"ESPR Art. 5(1)(e)-(f), Art. 5(2)",Spare-parts list and repair manual
+CE-D3,Design,Products can be upgraded or reused without full replacement,1,no,no,"ESPR Art. 5(1)(c)-(d)",
+CE-D4,Design,Products can be disassembled and recycled; materials are marked for sorting,1,no,yes,"ESPR Art. 5(1)(l)-(n)",Disassembly instructions or recyclability assessment
+CE-D5,Design,Substances of concern in products are identified and tracked,2,yes,yes,"ESPR Art. 5(1)(g)",Substance list per product
+CE-S1,Sourcing,Recycled or renewable material content is specified in purchasing,1,no,yes,"ESPR Art. 5(1)(k); ESRS E5-4",Purchase specifications
+CE-S2,Sourcing,Suppliers are asked for take-back of packaging and pallets,1,no,no,Waste Framework Directive 2008/98/EC Art. 4(1) (prevention / re-use),
+CE-S3,Sourcing,Critical raw materials in the product portfolio are identified,1,no,no,ESRS E5-4,
+CE-P1,Production,Production scrap and off-cuts are measured by material,1,no,yes,ESRS E5-5,Scrap log
+CE-P2,Production,Production scrap is reused internally or sold for recycling before disposal,2,no,yes,Waste Framework Directive 2008/98/EC Art. 4(1) (waste hierarchy),Contracts or internal reuse records
+CE-P3,Production,Water and energy use per unit produced are tracked,1,no,no,"ESPR Art. 5(1)(h)-(i)",
+CE-U1,Use and distribution,Product packaging is minimised and reusable or recyclable,1,no,no,"ESPR Art. 5(1)(j), (p)",
+CE-U2,Use and distribution,Customers receive maintenance and care instructions that extend product life,1,no,no,"ESPR Art. 5(1)(f)",
+CE-U3,Use and distribution,A repair or refurbishment service is offered,1,no,no,"ESPR Art. 5(1)(e)-(f)",
+CE-E1,End of life,A take-back or return scheme for own products exists,2,no,yes,Waste Framework Directive 2008/98/EC Art. 4(1),Scheme description and return volumes
+CE-E2,End of life,Waste is separated at source so that it can be prepared for re-use or recycled,2,yes,yes,Waste Framework Directive 2008/98/EC Art. 4(1),Site waste plan and contractor certificates
+CE-E3,End of life,Hazardous waste is identified and handled by licensed contractors,2,yes,yes,ESRS E5-5,Consignment notes
+CE-E4,End of life,Landfill and incineration without energy recovery are tracked and have a reduction target,1,no,yes,"Waste Framework Directive 2008/98/EC Art. 4(1); ESRS E5-3, E5-5",Waste data by treatment route
