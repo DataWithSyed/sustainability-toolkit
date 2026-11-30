@@ -77,3 +77,8 @@ existing sheets can be plotted and migrated.
 3. EFRAG, *IG 1: Materiality Assessment Implementation Guidance* (2024).
 4. Global Reporting Initiative, *GRI 3: Material Topics 2021*.
 5. EFRAG Knowledge Hub, simplified ESRS 1 (version labelled 2026-09-21 Official Journal). https://knowledgehub.efrag.org/eng/interactive/simplified-esrs/esrs-1/2026-09-21-official-journal
+
+## IRO register
+
+Since 0.7.0 each impact, risk and opportunity can be assessed on its own row and rolled up to
+the topics: see [MATERIALITY_IRO.md](MATERIALITY_IRO.md).

@@ -15,7 +15,7 @@ in issues. Planned modules are listed in the README.
 8. Excel inventory export with factor audit trail.
 
 ## materiality (available)
-9. IRO register (impacts, risks, opportunities) rolled up to topics.
+9. ~~IRO register (impacts, risks, opportunities) rolled up to topics.~~ Done in 0.7.0 (max/mean roll-up, value chain and horizons recorded, coverage gaps and survey-blend conflicts flagged).
 10. Monte-Carlo sensitivity: probability each topic is material.
 11. Alternative severity rules (ESRS 1 AR 11), time-horizon and value-chain views.
 12. Simplified ESRS taxonomy option; year-over-year movement arrows.

@@ -1,4 +1,4 @@
-"""Command-line interface: ``materiality build|validate|classic|example|template``."""
+"""Command-line interface: ``materiality build|validate|classic|example|template|iros|iro-example``."""
 
 from __future__ import annotations
 
@@ -130,6 +130,55 @@ def cmd_template(args) -> int:
     return 0
 
 
+def cmd_iros(args) -> int:
+    from sustainkit.materiality import iro
+
+    data = load(args.input, rating_scale=args.rating_scale)
+    iros = iro.load_iros(args.iros)
+    rep = iro.validate_iros(iros, data.topics["topic_id"])
+    for w in rep.warnings:
+        print(f"warning: {w}", file=sys.stderr)
+    if not rep.ok:
+        raise ValidationError(rep.errors)
+    cfg = _config(args)
+    sc = iro.score_iros(iros, cfg)
+    assessed = iro.topics_from_iros(data, sc, args.rollup, args.fallback)
+    base = score(data, cfg)
+    scored = score(data, cfg, assessed=assessed)
+    cmp = iro.compare(base, scored)
+    if args.iro_csv:
+        sc.to_csv(args.iro_csv, index=False)
+        print(f"wrote {args.iro_csv}")
+    if args.compare_csv:
+        cmp.to_csv(args.compare_csv, index=False)
+        print(f"wrote {args.compare_csv}")
+    if args.chart:
+        from sustainkit.materiality.plot import plot_iros
+
+        plot_iros(sc, scored, args.chart, threshold=(cfg.impact_threshold, cfg.financial_threshold))
+        print(f"wrote {args.chart}")
+    md = iro.to_markdown(sc, cmp, args.rollup)
+    if args.iro_markdown:
+        Path(args.iro_markdown).write_text(md, encoding="utf-8")
+        print(f"wrote {args.iro_markdown}")
+    _emit(scored, args, "Double materiality matrix (IRO roll-up)")
+    if not any((args.out, args.html, args.csv, args.markdown, args.iro_markdown)):
+        sys.stdout.write("\n" + md)
+    return 0
+
+
+def cmd_iro_example(args) -> int:
+    from sustainkit.materiality.io import example_path as _ep
+
+    dest = Path(args.dest)
+    dest.mkdir(parents=True, exist_ok=True)
+    src = Path(_ep()).parent / "csv"
+    for name in ("topics.csv", "survey.csv", "weights.csv", "iros.csv"):
+        shutil.copyfile(src / name, dest / name)
+    print(f"wrote {dest}/topics.csv, survey.csv, weights.csv, iros.csv (fictional example data)")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="materiality", description="Double materiality matrices from Excel/CSV (sustainkit.materiality).")
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -161,6 +210,23 @@ def build_parser() -> argparse.ArgumentParser:
     t = sub.add_parser("template", help="write an empty input workbook")
     t.add_argument("dest", nargs="?", default="materiality_template.xlsx")
     t.set_defaults(func=cmd_template)
+    i = sub.add_parser("iros", help="score an IRO register and roll it up to topics")
+    i.add_argument("input", type=Path, help="assessment (.xlsx, CSV folder or topics.csv)")
+    i.add_argument("iros", type=Path, help="IRO register (.csv or .xlsx)")
+    i.add_argument("--rollup", choices=["max", "mean"], default="max")
+    i.add_argument("--fallback", choices=["topic", "none"], default="topic",
+                   help="topics/axes without IROs: keep the topic-row assessment or leave missing")
+    i.add_argument("--iro-csv", type=Path, help="scored IRO table")
+    i.add_argument("--compare-csv", type=Path, help="topic-row vs IRO roll-up comparison")
+    i.add_argument("--iro-markdown", type=Path, help="IRO summary (changed, incomplete, material IROs)")
+    i.add_argument("--chart", type=Path, help="IRO strip chart (.png)")
+    _add_scoring_args(i)
+    _add_output_args(i)
+    i.set_defaults(func=cmd_iros)
+
+    ie = sub.add_parser("iro-example", help="copy the fictional CSV assessment incl. iros.csv")
+    ie.add_argument("dest", nargs="?", default="iro_example")
+    ie.set_defaults(func=cmd_iro_example)
     return p
 
 

@@ -22,7 +22,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 
 | Module | Status | What it does |
 |---|---|---|
-| [`materiality`](docs/MATERIALITY.md) | **available** (v0.1) | Double materiality (ESRS 1 impact + financial), stakeholder survey weighting, thresholds, matrix PNG + interactive HTML, classic two-axis sheets |
+| [`materiality`](docs/MATERIALITY.md) | **available** (v0.1; IRO register v0.7) | Double materiality (ESRS 1 impact + financial), stakeholder survey weighting, thresholds, matrix PNG + interactive HTML, classic two-axis sheets; [IRO register](docs/MATERIALITY_IRO.md) (impacts, risks, opportunities with value chain and time horizon) rolled up to topics, coverage gaps and survey-blend conflicts flagged |
 | [`ghg`](docs/GHG.md) | **available** (v0.2; Scope 3 v0.5) | Scope 1 and 2 inventory with the UK Government 2025 conversion factors (970 factors bundled), CO2/CH4/N2O split, location- and market-based Scope 2, biogenic CO2 kept outside the scopes; [Scope 3](docs/GHG_SCOPE3.md) categories 3 (WTT + T&D from the Scope 1-2 inventory), 6 (business travel, hotels) and 7 (commuting survey, homeworking) with 967 UK 2025 Scope 3 factors, flight radiative forcing as a memo item |
 | [`stakeholders`](docs/STAKEHOLDERS.md) | **available** (v0.3) | Stakeholder register with validation, influence x interest map and strategies, ESRS 1 affected/user categories, engagement plan (overdue / due soon), group weights for the materiality survey |
 | [`kpis`](docs/KPIS.md) | **available** (v0.4) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts |
@@ -185,6 +185,20 @@ from sustainkit.materiality.plot import plot_matrix
 scored = mm.score(mm.load("assessment.xlsx"), mm.ScoringConfig(impact_threshold=3.0))
 plot_matrix(scored, "matrix.png")
 ```
+
+IRO register (0.7.0): assess each impact, risk and opportunity on its own row and roll them up
+to the topics (`max` by default, a tool choice; see [docs/MATERIALITY_IRO.md](docs/MATERIALITY_IRO.md)):
+
+```bash
+sustainkit materiality iro-example iro_example
+sustainkit materiality iros iro_example iro_example/iros.csv --chart iro_chart.png --iro-markdown iro.md --out matrix.png
+```
+
+Fictional example: 35 IROs on 16 topics; material topics 6 -> 8 with the IRO roll-up (product safety and
+substances of concern change quadrant), one topic with a material IRO pulled below the threshold by the
+survey blend is flagged, and five topics with incomplete IRO coverage are listed.
+
+![IRO strip chart, fictional example](assets/materiality_iro_example.png)
 
 Upgrading from `materiality-matrix` 0.1? `import materiality` and the
 `materiality` command still work and point to `sustainkit.materiality`.

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sustainkit"
-version = "0.6.0"
+version = "0.7.0"
 description = "An open-source Python sustainability management toolkit: double materiality, GHG accounting (Scope 1, 2 and Scope 3 categories 3, 6, 7), stakeholder mapping, KPI data logs, checklists and more."
 readme = "README.md"
 requires-python = ">=3.10"

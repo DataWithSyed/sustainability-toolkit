@@ -199,8 +199,13 @@ def quadrant(impact: float, financial: float, cfg: ScoringConfig) -> str:
     return "not material"
 
 
-def score(data: MaterialityData, config: ScoringConfig | None = None) -> pd.DataFrame:
+def score(data: MaterialityData, config: ScoringConfig | None = None,
+          assessed: pd.DataFrame | None = None) -> pd.DataFrame:
     """Score every topic. Returns one row per topic, sorted by priority.
+
+    ``assessed`` (optional, from :func:`sustainkit.materiality.iro.topics_from_iros`) replaces
+    the topic-row ``impact_assessed`` / ``financial_assessed`` with IRO roll-ups before the survey
+    blend; its extra columns (counts, drivers, ``assessment_source``) are carried along.
 
     Key columns: ``impact_score``, ``financial_score`` (1-5 scale),
     ``material`` (either score at/above its threshold, i.e. double
@@ -212,6 +217,12 @@ def score(data: MaterialityData, config: ScoringConfig | None = None) -> pd.Data
     imp = impact_assessment(t, cfg.human_rights_precedence)
     t = pd.concat([t, imp], axis=1)
     t["financial_assessed"] = financial_assessment(t)
+    if assessed is not None:
+        a = assessed.set_index("topic_id")
+        t["impact_assessed"] = t["topic_id"].map(a["impact_assessed"])
+        t["financial_assessed"] = t["topic_id"].map(a["financial_assessed"])
+        extra = [c for c in a.columns if c not in ("impact_assessed", "financial_assessed") and c not in t.columns]
+        t = t.join(a[extra], on="topic_id")
     sv = aggregate_survey(data, cfg)
     t = t.join(sv, on="topic_id")
     t["impact_score"] = _blend(t["impact_assessed"], t["survey_impact"], cfg.survey_blend_impact)

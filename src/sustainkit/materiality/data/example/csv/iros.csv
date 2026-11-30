@@ -1,0 +1,36 @@
+iro_id,topic_id,iro_type,description,impact_type,scale,scope,irremediability,impact_likelihood,human_rights,fin_magnitude,fin_likelihood,time_horizon,value_chain,owner
+I01,E1-MIT,impact,Scope 1 emissions from gas-fired curing ovens,actual_negative,4,4,4,,no,,,short;medium;long,own_operations,Energy manager
+I02,E1-MIT,impact,Scope 3 emissions from purchased steel and aluminium,actual_negative,5,4,4,,no,,,short;medium;long,upstream,Procurement
+R01,E1-MIT,risk,Rising EU ETS / national CO2 price on fuel use,,,,,,,4,0.9,short;medium,own_operations,CFO
+O01,E1-MIT,opportunity,Demand for low-carbon product lines,,,,,,,3,0.5,medium,downstream,Sales
+I03,E1-ADA,impact,Flood damage at riverside plant spilling stored chemicals,potential_negative,3,2,3,0.3,no,,,long,own_operations,HSE
+R02,E1-ADA,risk,Flood and heat stress interrupting production,,,,,,,4,0.6,long,own_operations,Operations
+R03,E1-ADA,risk,Supplier outages from extreme weather,,,,,,,3,0.5,medium;long,upstream,Procurement
+I04,E1-ENE,impact,High electricity and gas use per unit produced,actual_negative,3,3,2,,no,,,short,own_operations,Energy manager
+R04,E1-ENE,risk,Energy price volatility,,,,,,,4,0.8,short,own_operations,CFO
+O02,E1-ENE,opportunity,Heat recovery and on-site PV lower energy cost,,,,,,,3,0.7,medium,own_operations,Energy manager
+I05,E2-AIR,impact,VOC emissions from coating lines,actual_negative,3,2,2,,no,,,short,own_operations,HSE
+R05,E2-AIR,risk,Tighter permit limits requiring abatement capex,,,,,,,2,0.5,medium,own_operations,HSE
+I06,E2-SOC,impact,Restricted substances in coatings reaching end-users,potential_negative,4,3,3,0.4,no,,,medium,downstream,R&D
+R06,E2-SOC,risk,Substance restriction forcing reformulation of two product lines,,,,,,,4,0.8,medium,own_operations;downstream,R&D
+I07,E3-WAT,impact,Withdrawal from a water-stressed aquifer at one site,actual_negative,3,2,3,,no,,,short;medium,own_operations,Site manager
+R07,E3-WAT,risk,Water-use restrictions during droughts,,,,,,,3,0.4,medium;long,own_operations,Site manager
+I08,E5-INF,impact,Virgin metal and plastic inputs,actual_negative,3,4,2,,no,,,short,upstream,Procurement
+O03,E5-INF,opportunity,Recycled-content inputs at lower cost,,,,,,,2,0.5,medium,upstream,Procurement
+I09,E5-WST,impact,Production scrap sent to landfill,actual_negative,2,2,2,,no,,,short,own_operations,Operations
+O04,E5-WST,opportunity,Selling sorted scrap to recyclers,,,,,,,2,0.8,short,own_operations,Operations
+I10,S1-HS,impact,Serious injuries at presses and forklifts,potential_negative,5,3,5,0.3,yes,,,short,own_operations,HSE
+I11,S1-HS,impact,Noise-induced hearing loss in production halls,actual_negative,3,3,4,,yes,,,short;medium,own_operations,HSE
+R08,S1-HS,risk,Accident liabilities and line stoppages,,,,,,,3,0.5,short,own_operations,HSE
+I12,S1-EQ,impact,Gender pay gap in production grades,actual_negative,3,3,2,,no,,,short,own_operations,HR
+I13,S1-TRN,impact,Apprenticeships and technical training,actual_positive,3,3,,,no,,,medium,own_operations,HR
+R09,S1-TRN,risk,Skills shortage delaying automation projects,,,,,,,4,0.6,medium,own_operations,HR
+I14,S2-FOR,impact,Forced labour in cobalt and mica supply chains,potential_negative,5,3,5,0.3,yes,,,medium,upstream,Procurement
+R10,S2-FOR,risk,Customs detention of goods under a forced-labour product ban,,,,,,,4,0.5,medium,upstream,Procurement
+I15,S4-PRI,impact,Leak of customer personal data from the web shop,potential_negative,3,3,3,0.3,yes,,,short,downstream,IT
+R11,S4-PRI,risk,Data-protection fines and claims,,,,,,,3,0.3,short,downstream,IT
+I16,S4-SAF,impact,Product failure injuring end-users,potential_negative,4,2,4,0.2,yes,,,short;medium,downstream,Quality
+R12,S4-SAF,risk,Product recall and liability claims,,,,,,,5,0.4,short;medium,downstream,Quality
+I17,G1-COR,impact,Bribery by sales agents in export markets,potential_negative,3,2,3,0.3,no,,,medium,downstream,Compliance
+R13,G1-COR,risk,Fines and debarment after a bribery case,,,,,,,4,0.3,medium,downstream,Compliance
+R14,G1-SUP,risk,Late-payment penalties and supplier loss,,,,,,,2,0.5,short,upstream,CFO

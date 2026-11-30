@@ -250,3 +250,39 @@ def plot_interactive(
         path.parent.mkdir(parents=True, exist_ok=True)
         fig.write_html(path, include_plotlyjs="cdn")
     return fig
+
+
+def plot_iros(scored_iros, with_iros, path=None, title: str = "IRO scores by topic", threshold=(3.0, 3.0)):
+    """Strip chart: each IRO's score per topic (dots), the topic roll-up (diamond) and threshold."""
+    import matplotlib.pyplot as plt
+    import numpy as np
+
+    order = list(with_iros.sort_values("priority", ascending=True)["topic_id"])
+    labels = {r.topic_id: f"{r.topic_id}" for r in with_iros.itertuples()}
+    fig, axes = plt.subplots(1, 2, figsize=(10, 0.32 * len(order) + 1.8), sharey=True)
+    for ax, kind, col, roll, thr, name in (
+        (axes[0], ("impact",), "impact_score", "impact_assessed", threshold[0], "Impact materiality"),
+        (axes[1], ("risk", "opportunity"), "financial_score", "financial_assessed", threshold[1], "Financial materiality"),
+    ):
+        y = {t: i for i, t in enumerate(order)}
+        sub = scored_iros[scored_iros.iro_type.isin(kind)]
+        for k, (lab, mk) in enumerate((("risk", "o"), ("opportunity", "^"), ("impact", "o"))):
+            s = sub[sub.iro_type == lab]
+            if len(s):
+                ax.scatter(s[col], [y[t] for t in s.topic_id], marker=mk, s=28, alpha=0.7,
+                           color="#4c72b0" if lab != "opportunity" else "#55a868",
+                           label=f"{lab} (IRO)")
+        r = with_iros.set_index("topic_id")
+        ax.scatter(r.loc[order, roll], range(len(order)), marker="D", s=30, facecolors="none",
+                   edgecolors="#c44e52", label="topic roll-up (before survey blend)")
+        ax.axvline(thr, color="0.4", ls="--", lw=1)
+        ax.set_xlim(0, 5.2)
+        ax.set_title(name, fontsize=10)
+        ax.grid(axis="x", alpha=0.3)
+        ax.legend(fontsize=7, loc="lower right")
+    axes[0].set_yticks(range(len(order)), [labels[t] for t in order], fontsize=8)
+    fig.suptitle(title, fontsize=11)
+    fig.tight_layout()
+    if path:
+        fig.savefig(path, dpi=150)
+    return fig

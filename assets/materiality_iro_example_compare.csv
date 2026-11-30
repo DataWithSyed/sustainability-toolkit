@@ -1,0 +1,20 @@
+topic_id,topic,impact_score_topic,financial_score_topic,quadrant_topic,material_topic,impact_score_iro,financial_score_iro,quadrant_iro,material_iro,assessment_source,incomplete,impact_driver,financial_driver,changed,n_material_iros,material_iro_not_material_topic
+E1-MIT,GHG emissions from operations and energy use,3.9420306965761513,3.892195985832349,double,True,4.175364029909484,3.892195985832349,double,True,impact:iro financial:iro,,I02,R01,False,3,False
+S1-HS,Occupational health and safety,4.369437229437229,1.9692207792207792,impact,True,4.369437229437229,1.9692207792207792,impact,True,impact:iro financial:iro,,I10,R08,False,2,False
+S2-FOR,Forced labour risk in raw-material supply,4.266515151515151,1.7418181818181817,impact,True,4.266515151515151,2.3018181818181818,impact,True,impact:iro financial:iro,,I14,R10,False,1,False
+E1-ENE,Energy consumption and efficiency,2.656418732782369,3.6306198347107435,financial,True,2.656418732782369,3.6306198347107435,financial,True,impact:iro financial:iro,,I04,R04,False,1,False
+E5-INF,Virgin metal and plastic inputs,3.306060606060606,2.629090909090909,impact,True,3.0727272727272723,1.8590909090909091,impact,True,impact:iro financial:iro,,I08,O03,False,1,False
+S1-TRN,Training and skills development,3.01745867768595,2.2329338842975206,impact,True,3.01745867768595,2.6529338842975205,impact,True,impact:iro financial:iro,,I13,R09,False,1,False
+E1-ADA,Physical climate risk to plants,1.740564738292011,2.9654338842975205,not material,False,1.3672314049586778,2.9654338842975205,not material,False,impact:iro financial:iro,,I03,R02,False,0,False
+S4-SAF,Product safety for end-users,1.604965564738292,2.723388429752066,not material,False,3.424965564738292,2.723388429752066,impact,True,impact:iro financial:iro,,I16,R12,True,1,False
+S1-EQ,Gender equality and equal pay,2.677121212121212,1.3018181818181818,not material,False,2.677121212121212,1.3018181818181818,not material,False,impact:iro financial:topic,no risk or opportunity assessed,I12,,False,0,False
+E3-WAT,Water withdrawal in water-stressed sites,2.674458874458874,1.1081709956709958,not material,False,2.674458874458874,1.3881709956709958,not material,False,impact:iro financial:iro,,I07,R07,False,0,False
+E2-SOC,Substances of concern in products,1.9027272727272724,2.171212121212121,not material,False,1.9027272727272724,3.151212121212121,financial,True,impact:iro financial:iro,,I06,R06,True,1,False
+E2-AIR,Air emissions from coating lines,2.353593073593074,1.3136363636363635,not material,False,2.353593073593074,1.3136363636363635,not material,False,impact:iro financial:iro,,I05,R05,False,0,False
+E5-WST,Production waste and scrap,2.025,1.4559090909090908,not material,False,2.025,1.7359090909090908,not material,False,impact:iro financial:iro,,I09,O04,False,0,False
+G1-SUP,Supplier relationships and payment practices,2.0225,1.3470454545454544,not material,False,2.0225,1.3470454545454544,not material,False,impact:topic financial:iro,no impact assessed,,R14,False,0,False
+G1-COR,Corruption and bribery,1.0956601731601732,1.868128689492326,not material,False,1.3289935064935063,1.868128689492326,not material,False,impact:iro financial:iro,,I17,R13,False,0,False
+S4-PRI,Customer data privacy,1.353030303030303,1.6101515151515153,not material,False,2.8930303030303026,1.400151515151515,not material,False,impact:iro financial:iro,,I15,R11,False,1,True
+S3-COM,"Local community nuisance (noise, traffic)",1.733939393939394,0.6761363636363635,not material,False,1.733939393939394,0.6761363636363635,not material,False,impact:topic financial:topic,no IROs in the register,,,False,0,False
+E4-LND,Land use and biodiversity near sites,1.5351033057851238,0.6362396694214876,not material,False,1.5351033057851238,0.6362396694214876,not material,False,impact:topic financial:topic,no IROs in the register,,,False,0,False
+G1-WHB,Protection of whistle-blowers,1.0742207792207792,0.9722727272727272,not material,False,1.0742207792207792,0.9722727272727272,not material,False,impact:topic financial:topic,no IROs in the register,,,False,0,False

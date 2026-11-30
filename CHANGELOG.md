@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.7.0 - 2026-11-30
+
+- **New `sustainkit.materiality.iro`**: IRO register (impacts, risks, opportunities) rolled up to topics.
+  - Register columns `iro_id, topic_id, iro_type, description` + impact fields (impact type, scale, scope, irremediability, likelihood, human rights) or financial fields (magnitude, likelihood), `time_horizon` and `value_chain` (several values with `;`), owner; CSV or Excel. Validation lists every problem (types, ranges, fields required by the impact type, duplicate ids, unknown topics, horizons and value-chain locations).
+  - Each IRO scored with the existing ESRS 1 paras 45-46 / 49 formulas; roll-up `max` (default, reading of ESRS 1 paras 43 and 49) or `mean` (tool choice); drivers per axis, counts, covered horizons (para 77) and value-chain locations; missing axes reported as incomplete, never zero; `fallback` topic/none.
+  - `score(data, assessed=...)` takes the roll-up, so the matrix, survey blend and reports work unchanged; `compare()` shows topic-row vs IRO scores and flags topics with a material IRO that the survey blend pulls below the threshold.
+  - Strip chart (`plot.plot_iros`), Markdown summary, CLI `sustainkit materiality iros|iro-example`.
+  - Fictional `iros.csv` for Example Manufacturing Co. (35 IROs, 16 topics): material topics 6 -> 8; S4-SAF and E2-SOC change quadrant; S4-PRI flagged; 5 topics with incomplete coverage.
+- New doc docs/MATERIALITY_IRO.md, assets/materiality_iro_example*. 6 new tests (104 in total).
+
 ## 0.6.0 - 2026-11-29
 
 - **New module `sustainkit.checklists`**: a generic checklist engine that later modules (circularity, social, water practices) can reuse.

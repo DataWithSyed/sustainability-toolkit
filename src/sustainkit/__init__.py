@@ -9,4 +9,4 @@ Modules (see ``sustainkit modules``):
 * :mod:`sustainkit.checklists` - checklist engine (status, evidence, completeness, gaps)
 """
 
-__version__ = "0.6.0"
+__version__ = "0.7.0"
