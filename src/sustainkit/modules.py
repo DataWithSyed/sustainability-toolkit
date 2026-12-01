@@ -7,7 +7,7 @@ MODULES = [
     ("stakeholders", "available", "Stakeholder register, influence x interest map, engagement plan, survey weights"),
     ("kpis", "available", "KPI library (ESRS/GRI references), multi-year E/S/G data log, year-on-year change, charts"),
     ("checklists", "available", "Checklist engine: status, evidence, owners, completeness, scores, prioritised gap list; circular-economy starter"),
-    ("energy", "planned", "Energy audit: baseline, saving measures, payback/NPV, abatement cost curve"),
+    ("energy", "available", "Degree-day energy baseline (ASHRAE G14 fit statistics), avoided energy, measure payback/NPV/IRR, MACC"),
     ("water", "planned", "Water balance, intensity metrics and practice checklist scoring"),
     ("circularity", "planned", "Circular economy self-assessment across the product life cycle"),
     ("impact", "planned", "Environmental impact screening: inputs/outputs inventory and severity"),

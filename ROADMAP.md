@@ -33,10 +33,10 @@ in issues. Planned modules are listed in the README.
 20. Targets and trajectories (linear and science-based-style paths, labelled as tool choices).
 21. KPI selection scoring (relevance, measurability, data availability).
 
-## energy
-22. Energy baseline from meter/bill data, normalised by degree days.
-23. Saving-measure appraisal: simple payback, NPV, IRR.
-24. Marginal abatement cost curve combining energy and GHG modules.
+## energy (available)
+22. ~~Energy baseline from meter/bill data, normalised by degree days.~~ Done in 0.8.0 (OLS on degree days and production, ASHRAE G14 CV(RMSE) and net-bias checks, avoided energy; fractional savings uncertainty open).
+23. ~~Saving-measure appraisal: simple payback, NPV, IRR.~~ Done in 0.8.0 (plus discounted payback and equivalent annual cost).
+24. ~~Marginal abatement cost curve combining energy and GHG modules.~~ Done in 0.8.0 (measures appraised independently; interaction warnings; combined-package appraisal open).
 
 ## water
 25. Site water balance (withdrawal, consumption, discharge) and intensity.

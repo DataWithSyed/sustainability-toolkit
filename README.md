@@ -1,7 +1,7 @@
 # sustainability-toolkit (`sustainkit`)
 
 **An open-source Python toolkit for sustainability management: double
-materiality, GHG accounting, stakeholder mapping, KPI data logs and, step by step, the rest of a company's
+materiality, GHG accounting, stakeholder mapping, KPI data logs, energy baselines and saving measures and, step by step, the rest of a company's
 sustainability workflow, from data in Excel or CSV to charts and report tables.**
 
 Most sustainability work still lives in disconnected spreadsheets: a
@@ -27,7 +27,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`stakeholders`](docs/STAKEHOLDERS.md) | **available** (v0.3) | Stakeholder register with validation, influence x interest map and strategies, ESRS 1 affected/user categories, engagement plan (overdue / due soon), group weights for the materiality survey |
 | [`kpis`](docs/KPIS.md) | **available** (v0.4) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts |
 | [`checklists`](docs/CHECKLISTS.md) | **available** (v0.6) | Generic checklist engine: yes / partial / no / n/a answers with evidence, owners and due dates, weighted completeness and scores (unanswered = 0, evidence-backed), critical gaps, overdue actions, prioritised gap list, section chart; circular-economy starter checklist citing ESRS E5, ESPR Art. 5 and the waste hierarchy |
-| `energy` | planned | Energy audit: baseline, saving measures, payback/NPV, abatement cost curve |
+| [`energy`](docs/ENERGY.md) | **available** (v0.8) | Monthly energy baseline by degree days and production (OLS, ASHRAE Guideline 14 CV(RMSE) / net-bias checks), avoided energy in a reporting period (IPMVP Option C), saving-measure appraisal (simple and discounted payback, NPV, IRR), abatement cost per t CO2e with the `ghg` factors, marginal abatement cost curve, interaction warnings |
 | `water` | planned | Water balance, intensity metrics, practice scoring |
 | `circularity` | planned | Circular-economy self-assessment across the product life cycle |
 | `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
@@ -203,6 +203,23 @@ survey blend is flagged, and five topics with incomplete IRO coverage are listed
 Upgrading from `materiality-matrix` 0.1? `import materiality` and the
 `materiality` command still work and point to `sustainkit.materiality`.
 
+### Energy baseline, saving measures, MACC
+
+```bash
+sustainkit energy example --out energy_example          # FICTIONAL Plant North meter data + 7 measures
+sustainkit energy baseline meter.csv --site "Plant North" --carrier natural_gas --variables hdd \
+    --baseline-end 2024-12 --report-start 2025-01 --chart baseline.png
+sustainkit energy appraise measures.csv --prices electricity=0.22,natural_gas=0.055 --chart macc.png
+```
+
+Monthly `site, carrier, period, kwh` + drivers (`hdd`, `production_units`, ...) give an OLS baseline with
+ASHRAE Guideline 14 fit statistics and avoided energy for a reporting period; a measure register with
+`saving_<carrier>_kwh` columns gives payback, NPV, IRR and EUR per t CO2e (UK 2025 factors from `ghg`).
+Fictional example: gas baseline R2 0.993, CV(RMSE) 3.8 %, 2025 avoided 126,001 kWh (8.9 %); 5 of 7
+measures NPV-positive, 149.3 t CO2e/yr at negative cost, heat pump 730 EUR/t. Method: [docs/ENERGY.md](docs/ENERGY.md).
+
+![MACC, fictional example](assets/energy_example_macc.png)
+
 ## Principles
 
 - **Sourced or labelled.** Factors and rules cite real documents with year
@@ -228,11 +245,13 @@ Upgrading from `materiality-matrix` 0.1? `import materiality` and the
 - GRI 3: Material Topics 2021.
 - EFRAG Knowledge Hub, simplified ESRS 1 (version labelled 2026-09-21 Official Journal; Omnibus I Directive (EU) 2026/470). <https://knowledgehub.efrag.org/eng/interactive/simplified-esrs/esrs-1/2026-09-21-official-journal>
 
+- ASHRAE Guideline 14-2014, *Measurement of Energy, Demand, and Water Savings* (baseline criteria as quoted in Granderson & Price, LBNL-6962E, 2013); EVO, *IPMVP Core Concepts* (2022); CIBSE TM41:2006, *Degree-days: theory and application* (energy module).
+
 - GRI Standards: GRI 2 (2021), 205 (2016), 302 (2016), 303 (2018), 305 (2016), 306 (2020), 403 (2018), 404 (2016), 405 (2016) (KPI library references).
 
 - Mendelow, A. L. (1981). Environmental Scanning: The Impact of the Stakeholder Concept. *Proceedings of the Second International Conference on Information Systems (ICIS 1981)*. <https://aisel.aisnet.org/icis1981/20/> (origin of the power grid; the influence x interest variant is a later textbook adaptation).
 
-Module-level method notes: [docs/MATERIALITY.md](docs/MATERIALITY.md), [docs/GHG.md](docs/GHG.md), [docs/GHG_SCOPE3.md](docs/GHG_SCOPE3.md), [docs/STAKEHOLDERS.md](docs/STAKEHOLDERS.md), [docs/KPIS.md](docs/KPIS.md).
+Module-level method notes: [docs/MATERIALITY.md](docs/MATERIALITY.md), [docs/GHG.md](docs/GHG.md), [docs/GHG_SCOPE3.md](docs/GHG_SCOPE3.md), [docs/STAKEHOLDERS.md](docs/STAKEHOLDERS.md), [docs/KPIS.md](docs/KPIS.md), [docs/ENERGY.md](docs/ENERGY.md).
 
 ## Contributing
 

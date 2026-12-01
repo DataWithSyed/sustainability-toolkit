@@ -1,0 +1,8 @@
+id,name,site,capex,annual_om_change,lifetime_years,saving_electricity_kwh,saving_natural_gas_kwh,note
+M1,LED lighting retrofit with presence control,Plant North,95000,-1500,12,180000,0,FICTIONAL example measure
+M2,Compressed-air leak detection and repair,Plant North,12000,2000,5,120000,0,FICTIONAL example measure
+M3,Variable-speed drives on pumps and fans,Plant North,70000,0,15,210000,0,FICTIONAL example measure
+M4,Boiler controls and pipe insulation (done 2025),Plant North,40000,500,15,0,110000,FICTIONAL example measure
+M5,Compressor heat recovery to process water,Plant North,60000,800,15,-5000,150000,FICTIONAL example measure
+M6,Rooftop PV 250 kWp (self-consumed),Plant North,230000,2500,25,220000,0,FICTIONAL example measure
+M7,Air-source heat pump for space heating,Plant North,280000,1500,20,-130000,400000,FICTIONAL example measure

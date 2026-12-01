@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.0 - 2026-12-01
+
+- **New module `sustainkit.energy`**: energy baseline, avoided energy, saving-measure appraisal and MACC.
+  - Monthly meter / bill data `site, carrier, period (YYYY-MM), kwh` + drivers (degree days, production); validation lists every problem.
+  - OLS baseline per site and carrier with chosen variables; R2, CV(RMSE), NMBE (n - p degrees of freedom) and net determination bias; `g14_check()` with the ASHRAE Guideline 14-2014 limits (CV(RMSE) 20 / 25 / 30 % by post-retrofit data length, net bias <= 0.005 %); fractional savings uncertainty not implemented (documented).
+  - Avoided energy (adjusted baseline - actual) per month for a reporting period (IPMVP Option C); `degree_days_from_temperatures()` (simple daily-mean method, 15.5 degC default heating base per CIBSE TM41).
+  - Measure register with `saving_<carrier>_kwh` columns (negative = extra use); simple and discounted payback, NPV, IRR, equivalent annual cost, t CO2e/yr with the `ghg` UK 2025 factors (electricity 0.177, natural gas 0.18296 kg CO2e/kWh), EUR per t CO2e; unmapped carriers are an error; interaction warning when measures on one carrier exceed 30 % of the baseline (tool choice); measures without net CO2e reduction left out of the MACC.
+  - Charts `plot_baseline`, `plot_macc`; CLI `sustainkit energy baseline|appraise|example`.
+  - FICTIONAL Plant North example (generator `examples/make_energy_example.py`): gas baseline R2 0.993, CV(RMSE) 3.8 %, 2025 avoided 126,001 kWh (8.9 %; generator cut 8.5 %); electricity shows no saving (-0.5 %); 7 measures, 5 NPV-positive, 149.3 t CO2e/yr at negative cost, heat pump +730 EUR/t.
+- New doc docs/ENERGY.md, assets/energy_example_*. 10 new tests (114 in total).
+
 ## 0.7.0 - 2026-11-30
 
 - **New `sustainkit.materiality.iro`**: IRO register (impacts, risks, opportunities) rolled up to topics.
