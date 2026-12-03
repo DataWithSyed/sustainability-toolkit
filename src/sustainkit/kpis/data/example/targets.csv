@@ -1,0 +1,12 @@
+# FICTIONAL target register for "Example Manufacturing Co." (values invented for demonstration)
+target_id,kpi_id,base_year,base_value,target_year,target_value,change_pct,pathway,framework,direction,note
+T01,ghg_scope1_t+ghg_scope2_lb_t,2022,,2030,,-42,linear,sbti_aca_s12,,Scope 1 + 2 (location-based) -42 % by 2030
+T02,ghg_intensity_s12_t_per_meur,2022,,2030,,-55,compound,,,GHG intensity per EUR m revenue
+T03,energy_total_mwh,2022,,2030,,-20,compound,,,Total energy -20 %
+T04,energy_renewable_share_pct,2022,,2030,60,,linear,,,Renewable share 60 % (pp pathway)
+T05,water_withdrawal_m3,2022,,2027,,-15,linear,,,Water withdrawal -15 %
+T06,water_consumption_m3,2023,,2027,,-10,linear,,,Base year 2023 has no value in the log (incomplete)
+T07,waste_diverted_share_pct,2022,,2028,80,,linear,,,Waste diverted from disposal 80 %
+T08,women_management_share_pct,2022,,2028,40,,linear,,higher_better,Women in management 40 %
+T09,trir,2022,,2027,4.0,,linear,,,TRIR per 1 000 000 h
+T10,training_hours_per_employee,2022,,2026,24,,linear,,,Training hours per employee

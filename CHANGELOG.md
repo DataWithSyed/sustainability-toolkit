@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.0 - 2026-12-03
+
+- **New `sustainkit.kpis.targets`**: KPI targets and trajectories on top of the data log.
+  - Target register `target_id, kpi_id, base_year, target_year` + `target_value` or `change_pct` (optional `base_value, pathway, framework, direction, site`); CSV or Excel. `kpi_id` may be a `+` sum of additive KPIs with one unit (e.g. Scope 1 + location-based Scope 2); derived ratios (intensities, TRIR) can carry targets. Validation lists every problem.
+  - Pathways `linear` (default) or `compound` (constant annual rate); share KPIs always linear in percentage points (tool choices). Year-by-year pathway vs actual with gap and on/off track; status per target (on track / off track / target met / incomplete), progress share, time elapsed, change still needed per year (pp/yr or %/yr), OLS trend through base-to-latest actuals projected to the target year (>= 3 points).
+  - Missing base-year values are reported incomplete (a register `base_value` can fill them; differences > 0.5 % from the log are warned). Neutral-direction KPIs need a `direction` column.
+  - Screens: `framework = sbti_aca_s12` checks the SBTi cross-sector absolute reduction rule as described in the SBTi Corporate Manual v2.1 (TVT-INF-002, April 2023, p. 16, now marked retired): >= 4.2 %/yr linear for base years <= 2020, else >= 42 % / (2030 - base year); screen only, not a validation. GHG targets are checked for a 2030 target value (ESRS E1 para 34(d), Delegated Regulation (EU) 2023/2772).
+  - Markdown / CSV / trajectory CSV, small-multiple trajectory chart; CLI `sustainkit kpis targets|targets-example`.
+  - Fictional register for Example Manufacturing Co. (10 targets): 6 on track, 3 off track (waste diverted 70.2 vs 70.5 %, women in management 27.3 vs 31.1 %, training 17.4 vs 21.6 h), 1 incomplete (water consumption, no 2023 base). Scope 1 + 2 879.1 t vs pathway 887.7 t (-42 % by 2030 from 1,053.6 t; SBTi screen pass at 5.25 %/yr; -7.0 %/yr still needed); TRIR on track but its trend misses the 2027 target.
+- New doc docs/KPIS_TARGETS.md, assets/kpis_targets_example*. 9 new tests (123 in total).
+
 ## 0.8.0 - 2026-12-01
 
 - **New module `sustainkit.energy`**: energy baseline, avoided energy, saving-measure appraisal and MACC.

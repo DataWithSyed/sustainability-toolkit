@@ -1,7 +1,7 @@
 # sustainability-toolkit (`sustainkit`)
 
 **An open-source Python toolkit for sustainability management: double
-materiality, GHG accounting, stakeholder mapping, KPI data logs, energy baselines and saving measures and, step by step, the rest of a company's
+materiality, GHG accounting, stakeholder mapping, KPI data logs and targets, energy baselines and saving measures and, step by step, the rest of a company's
 sustainability workflow, from data in Excel or CSV to charts and report tables.**
 
 Most sustainability work still lives in disconnected spreadsheets: a
@@ -25,7 +25,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`materiality`](docs/MATERIALITY.md) | **available** (v0.1; IRO register v0.7) | Double materiality (ESRS 1 impact + financial), stakeholder survey weighting, thresholds, matrix PNG + interactive HTML, classic two-axis sheets; [IRO register](docs/MATERIALITY_IRO.md) (impacts, risks, opportunities with value chain and time horizon) rolled up to topics, coverage gaps and survey-blend conflicts flagged |
 | [`ghg`](docs/GHG.md) | **available** (v0.2; Scope 3 v0.5) | Scope 1 and 2 inventory with the UK Government 2025 conversion factors (970 factors bundled), CO2/CH4/N2O split, location- and market-based Scope 2, biogenic CO2 kept outside the scopes; [Scope 3](docs/GHG_SCOPE3.md) categories 3 (WTT + T&D from the Scope 1-2 inventory), 6 (business travel, hotels) and 7 (commuting survey, homeworking) with 967 UK 2025 Scope 3 factors, flight radiative forcing as a memo item |
 | [`stakeholders`](docs/STAKEHOLDERS.md) | **available** (v0.3) | Stakeholder register with validation, influence x interest map and strategies, ESRS 1 affected/user categories, engagement plan (overdue / due soon), group weights for the materiality survey |
-| [`kpis`](docs/KPIS.md) | **available** (v0.4) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts |
+| [`kpis`](docs/KPIS.md) | **available** (v0.4; targets v0.9) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts; [targets and trajectories](docs/KPIS_TARGETS.md) (linear / constant-rate pathways, on/off track, progress, required rate, OLS trend projection, SBTi cross-sector absolute-reduction screen, ESRS E1 para 34(d) 2030 check) |
 | [`checklists`](docs/CHECKLISTS.md) | **available** (v0.6) | Generic checklist engine: yes / partial / no / n/a answers with evidence, owners and due dates, weighted completeness and scores (unanswered = 0, evidence-backed), critical gaps, overdue actions, prioritised gap list, section chart; circular-economy starter checklist citing ESRS E5, ESPR Art. 5 and the waste hierarchy |
 | [`energy`](docs/ENERGY.md) | **available** (v0.8) | Monthly energy baseline by degree days and production (OLS, ASHRAE Guideline 14 CV(RMSE) / net-bias checks), avoided energy in a reporting period (IPMVP Option C), saving-measure appraisal (simple and discounted payback, NPV, IRR), abatement cost per t CO2e with the `ghg` factors, marginal abatement cost curve, interaction warnings |
 | `water` | planned | Water balance, intensity metrics, practice scoring |
@@ -137,6 +137,23 @@ flags. Fictional example: GHG intensity 13.22 t CO2e per EUR m in 2025 (-10.1 %)
 incomplete (no 2023 value), hazardous waste flagged in 2024 (+59 %).
 
 ![KPI chart, fictional example](assets/kpis_example_chart.png)
+
+### KPI targets and trajectories
+
+```bash
+sustainkit kpis targets-example ex                    # fictional data log + target register
+sustainkit kpis targets ex/kpi_log.csv ex/targets.csv --markdown targets.md --chart targets.png
+```
+
+A target row names a KPI (or a `+` sum such as `ghg_scope1_t+ghg_scope2_lb_t`), base year, target year
+and `target_value` or `change_pct`, with an optional `linear` / `compound` pathway, `direction` and
+`framework` (`sbti_aca_s12`). Each target gets the pathway value for every year, on/off track, progress,
+the annual change still needed and an OLS trend projection. Fictional example (10 targets): 6 on track,
+3 off track, 1 incomplete (no base-year value); Scope 1 + 2 at 879.1 t vs 887.7 t on the -42 % by 2030
+path (passes the SBTi cross-sector screen at 5.25 %/yr); TRIR is on track now but its trend misses the
+2027 target. Method and caveats: [docs/KPIS_TARGETS.md](docs/KPIS_TARGETS.md).
+
+![KPI targets, fictional example](assets/kpis_targets_example.png)
 
 ### Checklists (status, evidence, gaps)
 

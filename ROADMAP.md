@@ -30,7 +30,7 @@ in issues. Planned modules are listed in the README.
 ## kpis (available)
 18. ~~KPI library (E/S/G) with units, definitions and ESRS/GRI references.~~ Done in 0.4.0 (24 KPIs; simplified-ESRS mapping open).
 19. ~~Multi-year data log with year-on-year change, validation and charts.~~ Done in 0.4.0.
-20. Targets and trajectories (linear and science-based-style paths, labelled as tool choices).
+20. ~~Targets and trajectories (linear and science-based-style paths, labelled as tool choices).~~ Done in 0.9.0 (linear / compound pathways, progress, required rate, OLS trend, SBTi cross-sector absolute-reduction screen, ESRS E1 34(d) check; interim milestones and sector pathways (SDA) open).
 21. KPI selection scoring (relevance, measurability, data availability).
 
 ## energy (available)

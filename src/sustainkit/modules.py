@@ -5,7 +5,7 @@ MODULES = [
     ("materiality", "available", "Double materiality assessment, IRO register rolled up to topics, stakeholder survey weighting, matrix plots"),
     ("ghg", "available", "Scope 1-2 inventory + Scope 3 cat 3/6/7 (WTT, T&D, travel, commuting), UK Gov 2025 factors"),
     ("stakeholders", "available", "Stakeholder register, influence x interest map, engagement plan, survey weights"),
-    ("kpis", "available", "KPI library (ESRS/GRI references), multi-year E/S/G data log, year-on-year change, charts"),
+    ("kpis", "available", "KPI library (ESRS/GRI references), multi-year E/S/G data log, year-on-year change, targets and trajectories (SBTi/ESRS screens), charts"),
     ("checklists", "available", "Checklist engine: status, evidence, owners, completeness, scores, prioritised gap list; circular-economy starter"),
     ("energy", "available", "Degree-day energy baseline (ASHRAE G14 fit statistics), avoided energy, measure payback/NPV/IRR, MACC"),
     ("water", "planned", "Water balance, intensity metrics and practice checklist scoring"),

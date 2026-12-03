@@ -47,6 +47,47 @@ def cmd_report(args) -> int:
     return 0
 
 
+def example_targets_path() -> Path:
+    return Path(str(resources.files("sustainkit.kpis") / "data" / "example" / "targets.csv"))
+
+
+def cmd_targets(args) -> int:
+    from sustainkit.kpis.targets import assess_targets, load_targets, plot_targets
+
+    lib = load_library(args.library, args.library_extra)
+    rep = build_report(load_log(args.input, args.sheet), lib)
+    tr = assess_targets(rep, load_targets(args.targets))
+    for w in tr.warnings:
+        print(f"warning: {w}", file=sys.stderr)
+    for m in tr.incomplete:
+        print(f"incomplete: {m}", file=sys.stderr)
+    for m in tr.checks:
+        print(f"check: {m}", file=sys.stderr)
+    outs = [(args.markdown, lambda p: Path(p).write_text(tr.to_markdown(), encoding="utf-8")),
+            (args.csv, lambda p: tr.targets.to_csv(p, index=False, float_format="%.6g")),
+            (args.trajectory, lambda p: tr.trajectory.to_csv(p, index=False, float_format="%.6g"))]
+    for path, write in outs:
+        if path:
+            Path(path).parent.mkdir(parents=True, exist_ok=True)
+            write(path)
+            print(f"wrote {path}")
+    if args.chart:
+        plot_targets(tr, args.chart)
+        print(f"wrote {args.chart}")
+    cols = ["target_id", "kpi_id", "latest", "pathway_latest", "status", "progress", "required_text", "projection_status"]
+    print(tr.targets[cols].to_string(index=False, float_format=lambda v: f"{v:,.2f}"))
+    return 0
+
+
+def cmd_targets_example(args) -> int:
+    dest = Path(args.dest)
+    dest.mkdir(parents=True, exist_ok=True)
+    for src in (example_log_path(), example_targets_path()):
+        (dest / src.name).write_bytes(src.read_bytes())
+        print(f"wrote {dest / src.name} (fictional example data)")
+    return 0
+
+
 def cmd_example(args) -> int:
     dest = Path(args.dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
@@ -71,7 +112,20 @@ def add_parser(sub) -> None:
     r.add_argument("--chart", default=None, help="write small-multiple bar charts (PNG)")
     r.add_argument("--kpi", action="append", default=[], help="limit the chart to these kpi_id (repeatable)")
     r.add_argument("--site", default=None)
-    for q in (lib, r):
+    t = s.add_parser("targets", help="assess KPI targets: pathways, progress, gaps, trend projection, SBTi/ESRS screens")
+    t.add_argument("input", help="KPI data log (as for `report`)")
+    t.add_argument("targets", help="target register CSV/Excel (target_id, kpi_id, base_year, target_year, "
+                   "target_value or change_pct [, base_value, pathway, framework, direction, site])")
+    t.add_argument("--sheet", default=None)
+    t.add_argument("--markdown", default=None)
+    t.add_argument("--csv", default=None, help="write one row per target")
+    t.add_argument("--trajectory", default=None, help="write the year-by-year pathway vs actual table")
+    t.add_argument("--chart", default=None, help="write the trajectory chart (PNG)")
+    t.set_defaults(func=cmd_targets)
+    te = s.add_parser("targets-example", help="write the fictional data log and target register to a folder")
+    te.add_argument("dest", nargs="?", default="kpi_targets_example")
+    te.set_defaults(func=cmd_targets_example)
+    for q in (lib, r, t):
         q.add_argument("--library", default=None, help="custom KPI library CSV (default: bundled)")
         q.add_argument("--library-extra", default=None, help="extra KPI definitions appended to the library")
     lib.set_defaults(func=cmd_library)

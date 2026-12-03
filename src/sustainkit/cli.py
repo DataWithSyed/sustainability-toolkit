@@ -22,6 +22,7 @@ def main(argv: list[str] | None = None) -> int:
     from sustainkit.ghg.cli import InventoryError, add_parser as add_ghg
     from sustainkit.ghg.scope3 import Scope3Error
     from sustainkit.kpis.cli import KPILogError, add_parser as add_kpis
+    from sustainkit.kpis.targets import TargetError
     from sustainkit.stakeholders.cli import RegisterError, add_parser as add_stakeholders
 
     p = argparse.ArgumentParser(prog="sustainkit", description="Sustainability management toolkit.")
@@ -39,7 +40,7 @@ def main(argv: list[str] | None = None) -> int:
     try:
         return args.func(args)
     except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError, MeasureError,
-            MeterDataError) as exc:
+            MeterDataError, TargetError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
 

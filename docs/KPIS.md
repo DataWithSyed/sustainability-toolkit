@@ -109,6 +109,6 @@ and 486.75 t). Results ([full summary](../assets/kpis_example_summary.md)):
 
 ## Limitations
 
-* No targets or trajectories yet (roadmap 20) and no KPI selection scoring (roadmap 21).
+* Targets and trajectories: see [KPIS_TARGETS.md](KPIS_TARGETS.md) (v0.9.0). No KPI selection scoring yet (roadmap 21).
 * No unit conversion; no restatement handling (a restated prior year simply replaces the old value).
 * References are at disclosure-requirement level, not individual datapoints; simplified-ESRS mapping open.
