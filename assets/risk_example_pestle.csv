@@ -1,0 +1,7 @@
+pestle,risks,mean_inherent,mean_current,max_current,top_risk,increasing,stable,decreasing,above_appetite,horizons
+political,2,14.0,10.0,12.0,R01 Rising carbon price on gas used in curing ovens,2,0,0,1,short;medium
+economic,4,11.25,8.75,12.0,R02 Gas supply price spike,3,1,0,1,short;medium;long
+social,4,9.5,7.0,9.0,R10 Shortage of skilled maintenance technicians,1,2,1,0,short;medium
+technological,2,9.0,7.0,8.0,R11 Customer data breach via supplier portal,1,1,0,0,short;medium
+legal,3,8.33,5.67,9.0,R07 Restriction of a substance of concern used in coatings,2,1,0,0,short;medium
+environmental,3,12.0,8.67,9.0,R03 River flooding at Plant South,3,0,0,0,medium;long

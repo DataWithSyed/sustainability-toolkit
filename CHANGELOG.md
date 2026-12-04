@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.10.0 - 2026-12-04
+
+- **New module `sustainkit.risk`**: sustainability risk register.
+  - Register `risk_id, title, pestle, likelihood, impact` + optional residual ratings, `iro_type` (risk / opportunity), TCFD 2017 transition / physical type, `topic_id`, ESRS 1 para 77 time horizons, value chain, treatment, trend, owner, review dates; CSV or Excel. Validation lists every problem; PESTLE single-letter aliases.
+  - Score = likelihood x impact, inherent and current (residual where given); rating bands low / medium / high / critical and risk appetite (default 9) are configurable tool choices; opportunities excluded from the appetite test; warnings for risks accepted above appetite and above-appetite risks without treatment (ISO 31000:2018 clause 6.5.2 treatment options, condensed to avoid / reduce / share / accept / pursue).
+  - Review status (overdue / due soon / ok / never reviewed) with intervals by rating or per row; inherent vs current heatmaps; PESTLE trend table and chart; score ties with different likelihood x impact shapes flagged (Cox 2008).
+  - `to_iros(view="current"|"inherent")` / `--iros` writes risks with a topic id as financial IRO rows for `sustainkit materiality iros` (likelihood rating -> probability map, tool choice).
+  - CLI `sustainkit risk assess|example`. FICTIONAL 18-row register for Example Manufacturing Co.: inherent 1 critical / 9 high / 8 medium, current 0 / 2 / 14 / 2 low; 10 of 17 risks above appetite before treatment, 2 after; 6 reviews overdue; in the materiality hand-off the current view changes no topic quadrant, the inherent view makes E1-ADA financially material (2.97 -> 3.04).
+- New doc docs/RISK.md, assets/risk_example_*. 7 new tests (130 in total).
+
 ## 0.9.0 - 2026-12-03
 
 - **New `sustainkit.kpis.targets`**: KPI targets and trajectories on top of the data log.

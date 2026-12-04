@@ -1,0 +1,19 @@
+risk_id,title,pestle,iro_type,tcfd_type,topic_id,time_horizon,value_chain,likelihood,impact,treatment,residual_likelihood,residual_impact,trend,owner,last_review,notes
+R01,Rising carbon price on gas used in curing ovens,political,risk,transition_policy_legal,E1-MIT,short;medium,own_operations,5,4,reduce,4,3,increasing,CFO,2026-09-30,FICTIONAL
+R02,Gas supply price spike,economic,risk,transition_market,E1-ENE,short,upstream,4,4,share,4,3,stable,Energy manager,2026-10-15,FICTIONAL
+R03,River flooding at Plant South,environmental,risk,physical_acute,E1-ADA,medium;long,own_operations,3,5,reduce,3,3,increasing,Plant manager South,2026-06-01,FICTIONAL
+R04,Summer heat stress reduces shift productivity,environmental,risk,physical_chronic,E1-ADA,medium;long,own_operations,3,3,reduce,,,increasing,HR director,2026-07-20,FICTIONAL
+R05,Water restrictions in drought years at Plant North,environmental,risk,physical_chronic,E3-WAT,medium,own_operations,3,4,reduce,2,4,increasing,Plant manager North,2026-08-12,FICTIONAL
+R06,Customer requires product carbon footprints,economic,risk,transition_market,E1-MIT,short,downstream,4,3,reduce,2,3,increasing,Sales director,2026-10-20,FICTIONAL
+R07,Restriction of a substance of concern used in coatings,legal,risk,transition_policy_legal,E2-SOC,medium,own_operations;downstream,3,4,reduce,3,3,increasing,R&D lead,2026-05-10,FICTIONAL
+R08,Forced-labour finding in a tier-2 metals supplier,social,risk,,S2-FOR,medium,upstream,2,5,reduce,2,4,stable,Procurement,2026-03-01,FICTIONAL
+R09,Serious workplace injury on press line,social,risk,,S1-HS,short,own_operations,2,5,reduce,1,5,decreasing,HSE manager,2026-11-10,FICTIONAL
+R10,Shortage of skilled maintenance technicians,social,risk,,S1-TRN,medium,own_operations,4,3,reduce,3,3,increasing,HR director,2026-09-01,FICTIONAL
+R11,Customer data breach via supplier portal,technological,risk,,S4-PRI,short,own_operations;downstream,3,4,reduce,2,4,increasing,IT lead,2026-11-20,FICTIONAL
+R12,Heat-pump retrofit underperforms on process heat,technological,risk,transition_technology,E1-ENE,medium,own_operations,2,3,accept,,,stable,Energy manager,2025-11-01,FICTIONAL
+R13,Bribery allegation in an export market,legal,risk,,G1-COR,medium,downstream,1,5,reduce,1,4,stable,Compliance officer,2026-04-15,FICTIONAL
+R14,Local opposition to night-time truck traffic,social,risk,transition_reputation,S3-COM,short,own_operations,3,2,accept,,,stable,Plant manager North,,FICTIONAL
+R15,Late-payment rules tightened for supplier invoices,legal,risk,,G1-SUP,short,own_operations,4,2,reduce,2,2,increasing,CFO,2026-10-01,FICTIONAL
+R16,Recycled aluminium premium narrows,economic,opportunity,transition_market,E5-INF,medium,upstream,3,3,pursue,,,increasing,Procurement,2026-09-15,FICTIONAL
+R17,Packaging levy on single-use plastics,political,risk,transition_policy_legal,E5-WST,short;medium,own_operations,4,2,accept,,,increasing,Logistics lead,2026-02-01,FICTIONAL
+R18,Insurance cover for flood zone withdrawn,economic,risk,physical_acute,E1-ADA,long,own_operations,2,4,accept,,,increasing,CFO,2026-01-10,FICTIONAL

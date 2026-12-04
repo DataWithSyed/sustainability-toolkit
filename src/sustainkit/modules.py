@@ -15,7 +15,7 @@ MODULES = [
     ("social", "planned", "Social responsibility and human-rights due-diligence checklists"),
     ("governance", "planned", "ESG governance maturity scoring"),
     ("actions", "planned", "Action plans and initiative tracker with owners, deadlines and impact"),
-    ("risk", "planned", "Sustainability risk register and trend (PESTLE-style) analysis"),
+    ("risk", "available", "Sustainability risk register: likelihood x impact, treatment and appetite, review status, heatmaps, PESTLE trend table, hand-off to the materiality IRO register"),
     ("regwatch", "planned", "Regulatory watchlist with deadlines and applicability"),
     ("disclosure", "planned", "ESRS / GRI disclosure index and reporting completeness"),
     ("reporting", "planned", "Report export (Word, PDF, Excel, slides)"),

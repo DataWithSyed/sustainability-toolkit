@@ -1,7 +1,7 @@
 # sustainability-toolkit (`sustainkit`)
 
 **An open-source Python toolkit for sustainability management: double
-materiality, GHG accounting, stakeholder mapping, KPI data logs and targets, energy baselines and saving measures and, step by step, the rest of a company's
+materiality, GHG accounting, stakeholder mapping, KPI data logs and targets, energy baselines and saving measures, a risk register and, step by step, the rest of a company's
 sustainability workflow, from data in Excel or CSV to charts and report tables.**
 
 Most sustainability work still lives in disconnected spreadsheets: a
@@ -28,6 +28,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`kpis`](docs/KPIS.md) | **available** (v0.4; targets v0.9) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts; [targets and trajectories](docs/KPIS_TARGETS.md) (linear / constant-rate pathways, on/off track, progress, required rate, OLS trend projection, SBTi cross-sector absolute-reduction screen, ESRS E1 para 34(d) 2030 check) |
 | [`checklists`](docs/CHECKLISTS.md) | **available** (v0.6) | Generic checklist engine: yes / partial / no / n/a answers with evidence, owners and due dates, weighted completeness and scores (unanswered = 0, evidence-backed), critical gaps, overdue actions, prioritised gap list, section chart; circular-economy starter checklist citing ESRS E5, ESPR Art. 5 and the waste hierarchy |
 | [`energy`](docs/ENERGY.md) | **available** (v0.8) | Monthly energy baseline by degree days and production (OLS, ASHRAE Guideline 14 CV(RMSE) / net-bias checks), avoided energy in a reporting period (IPMVP Option C), saving-measure appraisal (simple and discounted payback, NPV, IRR), abatement cost per t CO2e with the `ghg` factors, marginal abatement cost curve, interaction warnings |
+| [`risk`](docs/RISK.md) | **available** (v0.10) | Sustainability risk register: likelihood x impact scoring (inherent and residual), configurable rating bands and risk appetite, ISO 31000 treatment options, review status, inherent vs current heatmaps, PESTLE trend table, TCFD transition/physical types, score-tie flags (Cox 2008), hand-off of risks to the materiality IRO register |
 | `water` | planned | Water balance, intensity metrics, practice scoring |
 | `circularity` | planned | Circular-economy self-assessment across the product life cycle |
 | `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
@@ -35,7 +36,6 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | `social` | planned | Social responsibility and human-rights due-diligence checklists |
 | `governance` | planned | ESG governance maturity scoring |
 | `actions` | planned | Action plans and initiative tracker |
-| `risk` | planned | Sustainability risk register and trend (PESTLE-style) analysis |
 | `regwatch` | planned | Regulatory watchlist with deadlines |
 | `disclosure` | planned | ESRS / GRI disclosure index and reporting completeness |
 | `reporting` | planned | Word / PDF / Excel / slide export |
@@ -172,6 +172,19 @@ score 59.7 %, evidence-backed 53.2 %, completeness 93.5 %, 13 gaps of which 2 cr
 Method: [docs/CHECKLISTS.md](docs/CHECKLISTS.md).
 
 ![Checklist sections, fictional example](assets/checklists_example_sections.png)
+
+### Risk register and PESTLE trends
+
+```bash
+sustainkit risk example risks.csv                 # fictional example register
+sustainkit risk assess risks.csv --markdown risk.md --heatmap heatmap.png --pestle-chart pestle.png --iros risk_iros.csv
+```
+
+Scores likelihood x impact before and after treatment, flags risks above the appetite (and risks
+accepted above it), shows review status, a PESTLE trend table and score ties, and writes risks as
+financial IRO rows for `sustainkit materiality iros`. See [docs/RISK.md](docs/RISK.md).
+
+![Risk heatmap, fictional example](assets/risk_example_heatmap.png)
 
 ### Stakeholder map and survey weights
 

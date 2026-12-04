@@ -8,6 +8,7 @@ Modules (see ``sustainkit modules``):
 * :mod:`sustainkit.kpis` - KPI library, multi-year E/S/G data log, targets and trajectories
 * :mod:`sustainkit.checklists` - checklist engine (status, evidence, completeness, gaps)
 * :mod:`sustainkit.energy` - degree-day baseline, avoided energy, measure appraisal, MACC
+* :mod:`sustainkit.risk` - risk register, likelihood x impact heatmaps, PESTLE trend table
 """
 
-__version__ = "0.9.0"
+__version__ = "0.10.0"

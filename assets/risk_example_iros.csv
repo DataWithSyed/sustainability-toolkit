@@ -1,0 +1,19 @@
+iro_id,topic_id,iro_type,description,fin_magnitude,fin_likelihood,time_horizon,value_chain,owner
+R01,E1-MIT,risk,Rising carbon price on gas used in curing ovens,3.0,0.8,short;medium,own_operations,CFO
+R02,E1-ENE,risk,Gas supply price spike,3.0,0.8,short,upstream,Energy manager
+R03,E1-ADA,risk,River flooding at Plant South,3.0,0.5,medium;long,own_operations,Plant manager South
+R04,E1-ADA,risk,Summer heat stress reduces shift productivity,3.0,0.5,medium;long,own_operations,HR director
+R05,E3-WAT,risk,Water restrictions in drought years at Plant North,4.0,0.2,medium,own_operations,Plant manager North
+R06,E1-MIT,risk,Customer requires product carbon footprints,3.0,0.2,short,downstream,Sales director
+R07,E2-SOC,risk,Restriction of a substance of concern used in coatings,3.0,0.5,medium,own_operations;downstream,R&D lead
+R08,S2-FOR,risk,Forced-labour finding in a tier-2 metals supplier,4.0,0.2,medium,upstream,Procurement
+R09,S1-HS,risk,Serious workplace injury on press line,5.0,0.05,short,own_operations,HSE manager
+R10,S1-TRN,risk,Shortage of skilled maintenance technicians,3.0,0.5,medium,own_operations,HR director
+R11,S4-PRI,risk,Customer data breach via supplier portal,4.0,0.2,short,own_operations;downstream,IT lead
+R12,E1-ENE,risk,Heat-pump retrofit underperforms on process heat,3.0,0.2,medium,own_operations,Energy manager
+R13,G1-COR,risk,Bribery allegation in an export market,4.0,0.05,medium,downstream,Compliance officer
+R14,S3-COM,risk,Local opposition to night-time truck traffic,2.0,0.5,short,own_operations,Plant manager North
+R15,G1-SUP,risk,Late-payment rules tightened for supplier invoices,2.0,0.2,short,own_operations,CFO
+R16,E5-INF,opportunity,Recycled aluminium premium narrows,3.0,0.5,medium,upstream,Procurement
+R17,E5-WST,risk,Packaging levy on single-use plastics,2.0,0.8,short;medium,own_operations,Logistics lead
+R18,E1-ADA,risk,Insurance cover for flood zone withdrawn,4.0,0.2,long,own_operations,CFO
