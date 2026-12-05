@@ -16,7 +16,7 @@ MODULES = [
     ("governance", "planned", "ESG governance maturity scoring"),
     ("actions", "planned", "Action plans and initiative tracker with owners, deadlines and impact"),
     ("risk", "available", "Sustainability risk register: likelihood x impact, treatment and appetite, review status, heatmaps, PESTLE trend table, hand-off to the materiality IRO register"),
-    ("regwatch", "planned", "Regulatory watchlist with deadlines and applicability"),
+    ("regwatch", "available", "Regulatory watchlist: cited obligations, applicability rules on a company profile (three-valued), deadline status, recurring dates, .ics reminders, timeline"),
     ("disclosure", "planned", "ESRS / GRI disclosure index and reporting completeness"),
     ("reporting", "planned", "Report export (Word, PDF, Excel, slides)"),
     ("app", "planned", "Streamlit app over all modules"),

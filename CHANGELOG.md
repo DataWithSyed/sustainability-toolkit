@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.11.0 - 2026-12-05
+
+- **New module `sustainkit.regwatch`**: regulatory watchlist.
+  - Watchlist `item_id, regulation, obligation, due_date` + optional `applies_if`, `recurrence` (none / annual / triennial / `<n>y`), `status`, `last_done`, `lead_days`, `source_ref`, `source_url`, `verified_on`, owner, notes; CSV or Excel. Validation lists every problem (ISO dates enforced).
+  - Applicability rules: a safe expression language parsed with `ast` (comparisons incl. chains, `in`, `and`/`or`/`not`; nothing executed), evaluated with **three-valued logic**, so a missing profile value gives `applicability_unknown` and is never read as "does not apply". `missing_profile_keys()`; warning when an unknown item's date has already passed.
+  - Company profile loader (`key,value` CSV / JSON / dict, typed values). `enterprise_size()` per Directive 2013/34/EU Art. 3 with the limits as amended by Delegated Directive (EU) 2023/2775 (two of three criteria; optional Member State small limits up to 7.5 / 15; one-year simplification documented).
+  - Status overdue / due soon (lead days, default 90) / upcoming / done / not applicable; recurring deadlines with `last_done` coverage; stale-source warning when `verified_on` is older than 180 days (tool choices).
+  - RFC 5545 `.ics` export (all-day events, yearly RRULE, VALARM lead time, TEXT escaping, 75-octet folding), `upcoming()` occurrence list, timeline chart; CLI `sustainkit regwatch check|example`.
+  - Example: cited EU rows (CSRD after Directive (EU) 2026/470, CBAM after Reg. (EU) 2025/2083, EUDR after Reg. (EU) 2025/2650, Pay Transparency Dir. (EU) 2023/970 Art. 9, ESPR Reg. (EU) 2024/1781 Art. 25; checked 2026-12-05) with a FICTIONAL profile for Example Manufacturing Co. (large): 1 overdue (internal review), 1 due soon (EUDR, 25 days), 2 upcoming (pay gap report 184 days, CBAM declaration 299 days), 1 done, 1 applicability unknown (ESPR apparel ban), 5 not applicable (incl. CSRD: 438 employees <= 1,000).
+- New doc docs/REGWATCH.md, assets/regwatch_example_*. 8 new tests (138 in total).
+
 ## 0.10.0 - 2026-12-04
 
 - **New module `sustainkit.risk`**: sustainability risk register.

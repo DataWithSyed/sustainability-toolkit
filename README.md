@@ -36,7 +36,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | `social` | planned | Social responsibility and human-rights due-diligence checklists |
 | `governance` | planned | ESG governance maturity scoring |
 | `actions` | planned | Action plans and initiative tracker |
-| `regwatch` | planned | Regulatory watchlist with deadlines |
+| [`regwatch`](docs/REGWATCH.md) | **available** (v0.11) | Regulatory watchlist: one row per obligation with a citation and `verified_on` date, applicability rules over a company profile with three-valued logic (missing data = unknown, never "does not apply"), EU size class (Directive 2013/34/EU Art. 3), overdue / due soon / upcoming status, recurring deadlines, `.ics` reminders (RFC 5545), timeline chart |
 | `disclosure` | planned | ESRS / GRI disclosure index and reporting completeness |
 | `reporting` | planned | Word / PDF / Excel / slide export |
 | `app` | planned | Streamlit app over all modules |
@@ -185,6 +185,22 @@ accepted above it), shows review status, a PESTLE trend table and score ties, an
 financial IRO rows for `sustainkit materiality iros`. See [docs/RISK.md](docs/RISK.md).
 
 ![Risk heatmap, fictional example](assets/risk_example_heatmap.png)
+
+### Regulatory watchlist
+
+```bash
+sustainkit regwatch example regwatch_example/        # cited example watchlist + FICTIONAL profile
+sustainkit regwatch check regwatch_example/watchlist.csv --profile regwatch_example/profile.csv \
+    --markdown watch.md --ics deadlines.ics --chart timeline.png
+```
+
+Tests each obligation's applicability rule against a company profile (a missing value gives
+"unknown", not "does not apply"), computes the next due date of one-off and recurring obligations,
+flags overdue / due soon items and stale sources, and exports calendar reminders. The example
+cites real EU acts (CSRD after Omnibus I, CBAM, EUDR, Pay Transparency, ESPR), checked on 2026-12-05.
+Not legal advice. See [docs/REGWATCH.md](docs/REGWATCH.md).
+
+![Regulatory deadline timeline, example](assets/regwatch_example_timeline.png)
 
 ### Stakeholder map and survey weights
 

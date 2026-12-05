@@ -23,5 +23,5 @@ template is reproduced here.)
 | Community engagement strategy | `stakeholders` | available (register, map, engagement status) |
 | Stakeholder communication plan | `stakeholders` | planned (roadmap 16) |
 | ESG trend analysis, risk register | `risk` | available (0.10: register, heatmaps, PESTLE trend table) |
-| Regulatory and stakeholder watchlist | `regwatch` | planned |
+| Regulatory and stakeholder watchlist | `regwatch` | available (0.11: regulatory obligations, applicability rules, deadlines, .ics; stakeholder communication plan still open) |
 | Sustainability-report checklist | `disclosure` | planned |

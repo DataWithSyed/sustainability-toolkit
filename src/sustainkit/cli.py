@@ -23,6 +23,8 @@ def main(argv: list[str] | None = None) -> int:
     from sustainkit.ghg.scope3 import Scope3Error
     from sustainkit.kpis.cli import KPILogError, add_parser as add_kpis
     from sustainkit.kpis.targets import TargetError
+    from sustainkit.regwatch.cli import WatchlistError, add_parser as add_regwatch
+    from sustainkit.regwatch.rules import RuleError
     from sustainkit.risk.cli import RiskRegisterError, add_parser as add_risk
     from sustainkit.stakeholders.cli import RegisterError, add_parser as add_stakeholders
 
@@ -36,13 +38,14 @@ def main(argv: list[str] | None = None) -> int:
     add_checklists(sub)
     add_energy(sub)
     add_risk(sub)
+    add_regwatch(sub)
     m = sub.add_parser("modules", help="list toolkit modules and their status")
     m.set_defaults(func=lambda a: _modules())
     args = p.parse_args(argv)
     try:
         return args.func(args)
     except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError, MeasureError,
-            MeterDataError, TargetError, RiskRegisterError) as exc:
+            MeterDataError, TargetError, RiskRegisterError, WatchlistError, RuleError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
 

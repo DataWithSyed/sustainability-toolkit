@@ -53,11 +53,11 @@ in issues. Planned modules are listed in the README.
 32. Supplier register with risk screening by country and commodity (cited indices only).
 33. Supplier engagement tracker.
 
-## actions, risk, regwatch (risk available)
+## actions, risk, regwatch (risk and regwatch available)
 34. Action plan / initiative tracker with owners, deadlines and expected impact.
 35. ~~Sustainability risk register with likelihood x impact heatmap.~~ Done in 0.10.0 (inherent and residual, appetite, review status, score-tie flags, hand-off to the materiality IRO register).
 36. ~~Trend (PESTLE-style) analysis table and chart.~~ Done in 0.10.0 (from the register's `pestle`, `trend` and `time_horizon` columns; a separate trend register without risks is open).
-37. Regulatory watchlist with deadlines, applicability tests and calendar export.
+37. ~~Regulatory watchlist with deadlines, applicability tests and calendar export.~~ Done in 0.11.0 (three-valued applicability rules, EU size class, recurring deadlines, stale-source warnings, .ics). Open: national transposition table per Member State, change log of amended dates, link to the risk register (legal risks).
 
 ## disclosure and reporting
 38. ESRS disclosure-requirement index with completeness tracking.

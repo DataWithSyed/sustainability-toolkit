@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sustainkit//regwatch//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:W03@sustainkit-regwatch
+DTSTAMP:20261205T054102Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:CBAM (Regulation (EU) 2023/956 as amended by Regulation (EU) 2025/2
+ 083): Submit the annual CBAM declaration and surrender CBAM certificates f
+ or the previous calendar year (first: year 2026)
+DESCRIPTION:Submit the annual CBAM declaration and surrender CBAM certifica
+ tes for the previous calendar year (first: year 2026)\nSource: Reg. (EU) 2
+ 023/956 Art. 6(1) as amended by Reg. (EU) 2025/2083\; surrender by the sam
+ e date per the Commission CBAM Q&A https://eur-lex.europa.eu/eli/reg/2025/
+ 2083/oj/eng\nVerified on: 2026-12-05
+URL:https://eur-lex.europa.eu/eli/reg/2025/2083/oj/eng
+RRULE:FREQ=YEARLY;INTERVAL=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CBAM (Regulation (EU) 2023/956 as amended by Regulation (EU) 20
+ 25/2083): Submit the annual CBAM declaration and surrender CBAM certificat
+ es for the previous calendar year (first: year 2026)
+TRIGGER:-P120D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:W04@sustainkit-regwatch
+DTSTAMP:20261205T054102Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:EUDR (Regulation (EU) 2023/1115 as amended by Regulation (EU) 2025/
+ 2650): Apply the deforestation-free obligations (large and medium operator
+ s\; downstream operators and traders of all sizes)
+DESCRIPTION:Apply the deforestation-free obligations (large and medium oper
+ ators\; downstream operators and traders of all sizes)\nSource: Reg. (EU) 
+ 2023/1115 application as amended by Reg. (EU) 2025/2650\; Commission Acces
+ s2Markets note of 28 Jan 2026 https://trade.ec.europa.eu/access-to-markets
+ /en/news/delay-until-december-2026-and-other-developments-implementation-e
+ udr-regulation\nVerified on: 2026-12-05
+URL:https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-decemb
+ er-2026-and-other-developments-implementation-eudr-regulation
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EUDR (Regulation (EU) 2023/1115 as amended by Regulation (EU) 2
+ 025/2650): Apply the deforestation-free obligations (large and medium oper
+ ators\; downstream operators and traders of all sizes)
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:W06@sustainkit-regwatch
+DTSTAMP:20261205T054102Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Pay Transparency Directive (EU) 2023/970: Report gender pay gap inf
+ ormation for the previous calendar year (250 or more workers)
+DESCRIPTION:Report gender pay gap information for the previous calendar yea
+ r (250 or more workers)\nSource: Dir. (EU) 2023/970 Art. 9(2)\; transposit
+ ion deadline 7 June 2026 (Art. 34(1)) https://eur-lex.europa.eu/eli/dir/20
+ 23/970/oj/eng\nVerified on: 2026-12-05
+URL:https://eur-lex.europa.eu/eli/dir/2023/970/oj/eng
+RRULE:FREQ=YEARLY;INTERVAL=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pay Transparency Directive (EU) 2023/970: Report gender pay gap
+  information for the previous calendar year (250 or more workers)
+TRIGGER:-P120D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:W09@sustainkit-regwatch
+DTSTAMP:20261205T054102Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:[check applicability] ESPR (Regulation (EU) 2024/1781): Stop destro
+ ying unsold apparel\, clothing accessories and footwear (Annex VII) unless
+  a derogation applies (large enterprises)
+DESCRIPTION:Stop destroying unsold apparel\, clothing accessories and footw
+ ear (Annex VII) unless a derogation applies (large enterprises)\nSource: R
+ eg. (EU) 2024/1781 Art. 25 and Annex VII\; Commission news of 17 Jul 2026 
+ https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-s
+ hoes-enters-application-2026-07-17_en\nVerified on: 2026-12-05
+URL:https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-an
+ d-shoes-enters-application-2026-07-17_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[check applicability] ESPR (Regulation (EU) 2024/1781): Stop de
+ stroying unsold apparel\, clothing accessories and footwear (Annex VII) un
+ less a derogation applies (large enterprises)
+TRIGGER:-P90D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:INT01@sustainkit-regwatch
+DTSTAMP:20261205T054102Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Internal policy (FICTIONAL): Annual review of this watchlist agains
+ t the cited sources
+DESCRIPTION:Annual review of this watchlist against the cited sources\nSour
+ ce: FICTIONAL internal procedure \nVerified on: 2026-12-05
+RRULE:FREQ=YEARLY;INTERVAL=1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Internal policy (FICTIONAL): Annual review of this watchlist ag
+ ainst the cited sources
+TRIGGER:-P30D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

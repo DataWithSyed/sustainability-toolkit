@@ -1,0 +1,12 @@
+# FICTIONAL company profile for "Example Manufacturing Co." (values invented; consistent with the kpis example: 438 employees, EUR 66.5 m revenue)
+# Blank value = unknown; rules that need it report "applicability unknown".
+key,value
+company,Example Manufacturing Co. (FICTIONAL)
+member_state,DE
+employees,438
+turnover_eur_m,66.5
+balance_sheet_eur_m,41.0
+cbam_goods_import_t,180
+imports_hydrogen_or_electricity,false
+eudr_role,downstream_operator
+sells_apparel_footwear,
