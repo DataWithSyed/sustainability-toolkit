@@ -24,4 +24,4 @@ template is reproduced here.)
 | Stakeholder communication plan | `stakeholders` | planned (roadmap 16) |
 | ESG trend analysis, risk register | `risk` | available (0.10: register, heatmaps, PESTLE trend table) |
 | Regulatory and stakeholder watchlist | `regwatch` | available (0.11: regulatory obligations, applicability rules, deadlines, .ics; stakeholder communication plan still open) |
-| Sustainability-report checklist | `disclosure` | planned |
+| Sustainability-report checklist | `disclosure` | available (0.12: ESRS DR index and completeness; GRI content index still open) |

@@ -1,0 +1,105 @@
+dr_id,standard,topic,code,title,kind,applicability
+BP-1,ESRS 2,ESRS2,BP-1,General basis for preparation of the sustainability statement,esrs2,always
+BP-2,ESRS 2,ESRS2,BP-2,Disclosures in relation to specific circumstances,esrs2,always
+GOV-1,ESRS 2,ESRS2,GOV-1,"The role of the administrative, management and supervisory bodies",esrs2,always
+GOV-2,ESRS 2,ESRS2,GOV-2,"Information provided to and sustainability matters addressed by the undertaking's administrative, management and supervisory bodies",esrs2,always
+GOV-3,ESRS 2,ESRS2,GOV-3,Integration of sustainability-related performance in incentive schemes,esrs2,always
+GOV-4,ESRS 2,ESRS2,GOV-4,Statement on due diligence,esrs2,always
+GOV-5,ESRS 2,ESRS2,GOV-5,Risk management and internal controls over sustainability reporting,esrs2,always
+SBM-1,ESRS 2,ESRS2,SBM-1,"Strategy, business model and value chain",esrs2,always
+SBM-2,ESRS 2,ESRS2,SBM-2,Interests and views of stakeholders,esrs2,always
+SBM-3,ESRS 2,ESRS2,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2,always
+IRO-1,ESRS 2,ESRS2,IRO-1,"Description of the process to identify and assess material impacts, risks and opportunities",esrs2,always
+IRO-2,ESRS 2,ESRS2,IRO-2,Disclosure Requirements in ESRS covered by the undertaking's sustainability statement,esrs2,always
+MDR-P,ESRS 2,ESRS2,MDR-P,Policies adopted to manage material sustainability matters,esrs2_mdr,with_material_topics
+MDR-A,ESRS 2,ESRS2,MDR-A,Actions and resources in relation to material sustainability matters,esrs2_mdr,with_material_topics
+MDR-M,ESRS 2,ESRS2,MDR-M,Metrics in relation to material sustainability matters,esrs2_mdr,with_material_topics
+MDR-T,ESRS 2,ESRS2,MDR-T,Tracking effectiveness of policies and actions through targets,esrs2_mdr,with_material_topics
+E1.GOV-3,ESRS E1,E1,GOV-3,Integration of sustainability-related performance in incentive schemes,esrs2_related,material_topic
+E1-1,ESRS E1,E1,E1-1,Transition plan for climate change mitigation,topical,material_topic
+E1.SBM-3,ESRS E1,E1,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2_related,material_topic
+E1.IRO-1,ESRS E1,E1,IRO-1,"Description of the processes to identify and assess material climate-related impacts, risks and opportunities",esrs2_related,always
+E1-2,ESRS E1,E1,E1-2,Policies related to climate change mitigation and adaptation,topical,material_topic
+E1-3,ESRS E1,E1,E1-3,Actions and resources in relation to climate change policies,topical,material_topic
+E1-4,ESRS E1,E1,E1-4,Targets related to climate change mitigation and adaptation,topical,material_topic
+E1-5,ESRS E1,E1,E1-5,Energy consumption and mix,topical,material_topic
+E1-6,ESRS E1,E1,E1-6,"Gross Scopes 1, 2, 3 and Total GHG emissions",topical,material_topic
+E1-7,ESRS E1,E1,E1-7,GHG removals and GHG mitigation projects financed through carbon credits,topical,material_topic
+E1-8,ESRS E1,E1,E1-8,Internal carbon pricing,topical,material_topic
+E1-9,ESRS E1,E1,E1-9,Anticipated financial effects from material physical and transition risks and potential climate-related opportunities,topical,material_topic
+E2.IRO-1,ESRS E2,E2,IRO-1,"Description of the processes to identify and assess material pollution-related impacts, risks and opportunities",esrs2_related,always
+E2-1,ESRS E2,E2,E2-1,Policies related to pollution,topical,material_topic
+E2-2,ESRS E2,E2,E2-2,Actions and resources related to pollution,topical,material_topic
+E2-3,ESRS E2,E2,E2-3,Targets related to pollution,topical,material_topic
+E2-4,ESRS E2,E2,E2-4,"Pollution of air, water and soil",topical,material_topic
+E2-5,ESRS E2,E2,E2-5,Substances of concern and substances of very high concern,topical,material_topic
+E2-6,ESRS E2,E2,E2-6,Anticipated financial effects from material pollution-related risks and opportunities,topical,material_topic
+E3.IRO-1,ESRS E3,E3,IRO-1,"Description of the processes to identify and assess material water and marine resources-related impacts, risks and opportunities",esrs2_related,always
+E3-1,ESRS E3,E3,E3-1,Policies related to water and marine resources,topical,material_topic
+E3-2,ESRS E3,E3,E3-2,Actions and resources related to water and marine resources,topical,material_topic
+E3-3,ESRS E3,E3,E3-3,Targets related to water and marine resources,topical,material_topic
+E3-4,ESRS E3,E3,E3-4,Water consumption,topical,material_topic
+E3-5,ESRS E3,E3,E3-5,Anticipated financial effects from material water and marine resources-related risks and opportunities,topical,material_topic
+E4-1,ESRS E4,E4,E4-1,Transition plan and consideration of biodiversity and ecosystems,topical,material_topic
+E4.SBM-3,ESRS E4,E4,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2_related,material_topic
+E4.IRO-1,ESRS E4,E4,IRO-1,"Description of processes to identify and assess material biodiversity and ecosystem-related impacts, risks, dependencies and opportunities",esrs2_related,always
+E4-2,ESRS E4,E4,E4-2,Policies related to biodiversity and ecosystems,topical,material_topic
+E4-3,ESRS E4,E4,E4-3,Actions and resources related to biodiversity and ecosystems,topical,material_topic
+E4-4,ESRS E4,E4,E4-4,Targets related to biodiversity and ecosystems,topical,material_topic
+E4-5,ESRS E4,E4,E4-5,Impact metrics related to biodiversity and ecosystems change,topical,material_topic
+E4-6,ESRS E4,E4,E4-6,Anticipated financial effects from material biodiversity and ecosystem-related risks and opportunities,topical,material_topic
+E5.IRO-1,ESRS E5,E5,IRO-1,"Description of the processes to identify and assess material resource use and circular economy-related impacts, risks and opportunities",esrs2_related,always
+E5-1,ESRS E5,E5,E5-1,Policies related to resource use and circular economy,topical,material_topic
+E5-2,ESRS E5,E5,E5-2,Actions and resources related to resource use and circular economy,topical,material_topic
+E5-3,ESRS E5,E5,E5-3,Targets related to resource use and circular economy,topical,material_topic
+E5-4,ESRS E5,E5,E5-4,Resource inflows,topical,material_topic
+E5-5,ESRS E5,E5,E5-5,Resource outflows,topical,material_topic
+E5-6,ESRS E5,E5,E5-6,Anticipated financial effects from material resource use and circular economy-related risks and opportunities,topical,material_topic
+S1.SBM-2,ESRS S1,S1,SBM-2,Interests and views of stakeholders,esrs2_related,material_topic
+S1.SBM-3,ESRS S1,S1,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2_related,material_topic
+S1-1,ESRS S1,S1,S1-1,Policies related to own workforce,topical,material_topic
+S1-2,ESRS S1,S1,S1-2,Processes for engaging with own workforce and workers' representatives about impacts,topical,material_topic
+S1-3,ESRS S1,S1,S1-3,Processes to remediate negative impacts and channels for own workforce to raise concerns,topical,material_topic
+S1-4,ESRS S1,S1,S1-4,"Taking action on material impacts on own workforce, and approaches to managing material risks and pursuing material opportunities related to own workforce, and effectiveness of those actions",topical,material_topic
+S1-5,ESRS S1,S1,S1-5,"Targets related to managing material negative impacts, advancing positive impacts, and managing material risks and opportunities",topical,material_topic
+S1-6,ESRS S1,S1,S1-6,Characteristics of the undertaking's employees,topical,material_topic
+S1-7,ESRS S1,S1,S1-7,Characteristics of non-employees in the undertaking's own workforce,topical,material_topic
+S1-8,ESRS S1,S1,S1-8,Collective bargaining coverage and social dialogue,topical,material_topic
+S1-9,ESRS S1,S1,S1-9,Diversity metrics,topical,material_topic
+S1-10,ESRS S1,S1,S1-10,Adequate wages,topical,material_topic
+S1-11,ESRS S1,S1,S1-11,Social protection,topical,material_topic
+S1-12,ESRS S1,S1,S1-12,Persons with disabilities,topical,material_topic
+S1-13,ESRS S1,S1,S1-13,Training and skills development metrics,topical,material_topic
+S1-14,ESRS S1,S1,S1-14,Health and safety metrics,topical,material_topic
+S1-15,ESRS S1,S1,S1-15,Work-life balance metrics,topical,material_topic
+S1-16,ESRS S1,S1,S1-16,Remuneration metrics (pay gap and total remuneration),topical,material_topic
+S1-17,ESRS S1,S1,S1-17,"Incidents, complaints and severe human rights impacts",topical,material_topic
+S2.SBM-2,ESRS S2,S2,SBM-2,Interests and views of stakeholders,esrs2_related,material_topic
+S2.SBM-3,ESRS S2,S2,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2_related,material_topic
+S2-1,ESRS S2,S2,S2-1,Policies related to value chain workers,topical,material_topic
+S2-2,ESRS S2,S2,S2-2,Processes for engaging with value chain workers about impacts,topical,material_topic
+S2-3,ESRS S2,S2,S2-3,Processes to remediate negative impacts and channels for value chain workers to raise concerns,topical,material_topic
+S2-4,ESRS S2,S2,S2-4,"Taking action on material impacts on value chain workers, and approaches to managing material risks and pursuing material opportunities related to value chain workers, and effectiveness of those actions",topical,material_topic
+S2-5,ESRS S2,S2,S2-5,"Targets related to managing material negative impacts, advancing positive impacts, and managing material risks and opportunities",topical,material_topic
+S3.SBM-2,ESRS S3,S3,SBM-2,Interests and views of stakeholders,esrs2_related,material_topic
+S3.SBM-3,ESRS S3,S3,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2_related,material_topic
+S3-1,ESRS S3,S3,S3-1,Policies related to affected communities,topical,material_topic
+S3-2,ESRS S3,S3,S3-2,Processes for engaging with affected communities about impacts,topical,material_topic
+S3-3,ESRS S3,S3,S3-3,Processes to remediate negative impacts and channels for affected communities to raise concerns,topical,material_topic
+S3-4,ESRS S3,S3,S3-4,"Taking action on material impacts on affected communities, and approaches to managing material risks and pursuing material opportunities related to affected communities, and effectiveness of those actions",topical,material_topic
+S3-5,ESRS S3,S3,S3-5,"Targets related to managing material negative impacts, advancing positive impacts, and managing material risks and opportunities",topical,material_topic
+S4.SBM-2,ESRS S4,S4,SBM-2,Interests and views of stakeholders,esrs2_related,material_topic
+S4.SBM-3,ESRS S4,S4,SBM-3,"Material impacts, risks and opportunities and their interaction with strategy and business model",esrs2_related,material_topic
+S4-1,ESRS S4,S4,S4-1,Policies related to consumers and end-users,topical,material_topic
+S4-2,ESRS S4,S4,S4-2,Processes for engaging with consumers and end-users about impacts,topical,material_topic
+S4-3,ESRS S4,S4,S4-3,Processes to remediate negative impacts and channels for consumers and end-users to raise concerns,topical,material_topic
+S4-4,ESRS S4,S4,S4-4,"Taking action on material impacts on consumers and end-users, and approaches to managing material risks and pursuing material opportunities related to consumers and end-users, and effectiveness of those actions",topical,material_topic
+S4-5,ESRS S4,S4,S4-5,"Targets related to managing material negative impacts, advancing positive impacts, and managing material risks and opportunities",topical,material_topic
+G1.GOV-1,ESRS G1,G1,GOV-1,"The role of the administrative, management and supervisory bodies",esrs2_related,material_topic
+G1.IRO-1,ESRS G1,G1,IRO-1,"Description of the processes to identify and assess material impacts, risks and opportunities",esrs2_related,always
+G1-1,ESRS G1,G1,G1-1,Business conduct policies and corporate culture,topical,material_topic
+G1-2,ESRS G1,G1,G1-2,Management of relationships with suppliers,topical,material_topic
+G1-3,ESRS G1,G1,G1-3,Prevention and detection of corruption and bribery,topical,material_topic
+G1-4,ESRS G1,G1,G1-4,Incidents of corruption or bribery,topical,material_topic
+G1-5,ESRS G1,G1,G1-5,Political influence and lobbying activities,topical,material_topic
+G1-6,ESRS G1,G1,G1-6,Payment practices,topical,material_topic

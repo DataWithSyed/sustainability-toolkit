@@ -59,8 +59,8 @@ in issues. Planned modules are listed in the README.
 36. ~~Trend (PESTLE-style) analysis table and chart.~~ Done in 0.10.0 (from the register's `pestle`, `trend` and `time_horizon` columns; a separate trend register without risks is open).
 37. ~~Regulatory watchlist with deadlines, applicability tests and calendar export.~~ Done in 0.11.0 (three-valued applicability rules, EU size class, recurring deadlines, stale-source warnings, .ics). Open: national transposition table per Member State, change log of amended dates, link to the risk register (legal risks).
 
-## disclosure and reporting
-38. ESRS disclosure-requirement index with completeness tracking.
+## disclosure and reporting (disclosure available)
+38. ~~ESRS disclosure-requirement index with completeness tracking.~~ Done in 0.12.0 (ESRS Set 1, 104 DRs, applicability from material standards, status register, gaps, content index, KPI cross-reference). Open: index for the revised ESRS of Delegated Regulation (EU) 2026/1563 (FY 2027 on), datapoint-level tracking, phase-in eligibility checks.
 39. GRI content index generator.
 40. Word (.docx) report export across modules.
 41. PDF and slide export.

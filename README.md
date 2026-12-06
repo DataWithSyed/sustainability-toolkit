@@ -37,7 +37,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | `governance` | planned | ESG governance maturity scoring |
 | `actions` | planned | Action plans and initiative tracker |
 | [`regwatch`](docs/REGWATCH.md) | **available** (v0.11) | Regulatory watchlist: one row per obligation with a citation and `verified_on` date, applicability rules over a company profile with three-valued logic (missing data = unknown, never "does not apply"), EU size class (Directive 2013/34/EU Art. 3), overdue / due soon / upcoming status, recurring deadlines, `.ics` reminders (RFC 5545), timeline chart |
-| `disclosure` | planned | ESRS / GRI disclosure index and reporting completeness |
+| [`disclosure`](docs/DISCLOSURE.md) | **available** (v0.12) | ESRS disclosure-requirement index (all 104 DRs of ESRS Set 1, Delegated Regulation (EU) 2023/2772) with applicability from the material topical standards (ESRS 1 paras 29-30; can read a `materiality` result), DR status register with validation, completeness by standard, prioritised gap list, content index with locations, KPI cross-reference, chart; GRI content index still planned |
 | `reporting` | planned | Word / PDF / Excel / slide export |
 | `app` | planned | Streamlit app over all modules |
 
@@ -201,6 +201,23 @@ cites real EU acts (CSRD after Omnibus I, CBAM, EUDR, Pay Transparency, ESPR), c
 Not legal advice. See [docs/REGWATCH.md](docs/REGWATCH.md).
 
 ![Regulatory deadline timeline, example](assets/regwatch_example_timeline.png)
+
+### ESRS disclosure index and completeness
+
+```bash
+sustainkit disclosure example disclosure_example/     # FICTIONAL DR status register
+sustainkit disclosure index disclosure_example/status.csv --material E1,S1,S2,E5 \
+    --markdown disclosure.md --gaps gaps.csv --chart completeness.png
+```
+
+Joins a DR status register to the bundled index of the 104 ESRS Set 1 Disclosure Requirements and
+works out which are required: ESRS 2 and the topical IRO-1 DRs always, other topical DRs only for
+material standards. Reports completeness per standard, a gap list (mandatory-irrespective DRs first),
+the list of DRs reported with their location, and consistency warnings. Fictional example: 53 of 65
+required DRs reported (81.5 %), 5 partial, 2 phase-in omissions, 5 open. The revised ESRS of Delegated
+Regulation (EU) 2026/1563 (from FY 2027) are not bundled yet. See [docs/DISCLOSURE.md](docs/DISCLOSURE.md).
+
+![ESRS DR completeness, fictional example](assets/disclosure_example_completeness.png)
 
 ### Stakeholder map and survey weights
 

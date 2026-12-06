@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.12.0 - 2026-12-06
+
+- **New module `sustainkit.disclosure`**: ESRS disclosure-requirement index and completeness tracking.
+  - Bundled index of all 104 DRs of ESRS Set 1 (Annex I of Delegated Regulation (EU) 2023/2772): ESRS 2 (12 DRs + MDR-P/A/M/T) and E1-E5, S1-S4, G1 incl. the ESRS 2-related topical DRs (`E1.SBM-3`, `S1.SBM-2`, `G1.GOV-1`, ...). Codes and titles from the regulation's table of contents. Custom indexes (same columns) via `--index`.
+  - Applicability: ESRS 2 and the six topical IRO-1 DRs always (ESRS 1 para 29); other topical DRs when the standard is material (para 30); MDRs whenever any topical standard is material (tool rule, labelled). Material standards given directly or derived from a `sustainkit.materiality` result.
+  - Status register `dr_id, status` + `location, owner, note` (CSV/Excel; statuses reported / partial / not_reported / omitted_phase_in / not_material with aliases). Validation lists every problem; warnings for required DRs marked not material, reported DRs without location, phase-in omissions without a note, voluntary reporting and a missing E1 non-materiality explanation (para 32).
+  - Completeness by standard and overall (reported / required, plus incl. partial and incl. phase-in), gap list with mandatory-irrespective DRs first, content index with locations, KPI cross-reference from the `kpis` library, Markdown report, stacked-bar chart; CLI `sustainkit disclosure index|drs|example`.
+  - FICTIONAL example (Example Manufacturing Co., material E1/E5/S1/S2): 65 required DRs, 53 reported (81.5 %), 5 partial, 2 phase-in, 5 open; G1.IRO-1 wrongly marked not material is flagged.
+  - Not modelled: datapoint materiality (para 31), phase-in eligibility, sector/entity-specific disclosures, the revised ESRS of Delegated Regulation (EU) 2026/1563 (from FY 2027). GRI content index (ROADMAP 39) still open.
+- New doc docs/DISCLOSURE.md, assets/disclosure_example_completeness.png. 10 new tests (148 in total).
+
 ## 0.11.0 - 2026-12-05
 
 - **New module `sustainkit.regwatch`**: regulatory watchlist.

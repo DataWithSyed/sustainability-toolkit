@@ -1,0 +1,79 @@
+dr_id,status,location,owner,note
+BP-1,reported,"Sustainability statement, section 2.1",Sustainability office,
+BP-2,reported,"Sustainability statement, section 2.2",Sustainability office,
+GOV-1,reported,"Sustainability statement, section 2.3",Sustainability office,
+GOV-2,reported,"Sustainability statement, section 2.4",Sustainability office,
+GOV-3,partial,"Sustainability statement, section 2.5",Sustainability office,Incentive scheme description given; share of variable pay linked to targets not yet quantified
+GOV-4,reported,"Sustainability statement, section 2.6",Sustainability office,
+GOV-5,not_reported,,Sustainability office,Internal control description pending
+SBM-1,reported,"Sustainability statement, section 2.7",Sustainability office,
+SBM-2,reported,"Sustainability statement, section 2.8",Sustainability office,
+SBM-3,reported,"Sustainability statement, section 2.9",Sustainability office,
+IRO-1,reported,"Sustainability statement, section 2.10",Sustainability office,
+IRO-2,reported,"Sustainability statement, section 2.11",Sustainability office,
+MDR-P,reported,"Sustainability statement, section 2.12",Sustainability office,
+MDR-A,reported,"Sustainability statement, section 2.13",Sustainability office,
+MDR-M,reported,"Sustainability statement, section 2.14",Sustainability office,
+MDR-T,partial,"Sustainability statement, section 2.15",Sustainability office,Targets set for E1 and S1 only
+E1.GOV-3,reported,"Sustainability statement, section 3.1",Energy manager,
+E1-1,reported,"Sustainability statement, section 3.2",Energy manager,
+E1.SBM-3,reported,"Sustainability statement, section 3.3",Energy manager,
+E1.IRO-1,reported,"Sustainability statement, section 3.4",Energy manager,
+E1-2,reported,"Sustainability statement, section 3.5",Energy manager,
+E1-3,reported,"Sustainability statement, section 3.6",Energy manager,
+E1-4,reported,"Sustainability statement, section 3.7",Energy manager,
+E1-5,reported,"Sustainability statement, section 3.8",Energy manager,
+E1-6,reported,"Sustainability statement, section 3.9",Energy manager,
+E1-7,reported,"Sustainability statement, section 3.10",Energy manager,No carbon credits used (stated)
+E1-8,partial,"Sustainability statement, section 3.11",Energy manager,Shadow price used in capex appraisal; scope coverage not yet disclosed
+E1-9,omitted_phase_in,,Energy manager,Phase-in for the first year of preparation (ESRS 1 Appendix C) - fictional example
+E2.IRO-1,reported,"Sustainability statement, section 3.12",Sustainability office,
+E2-1,not_material,,Sustainability office,Topic not material in the fictional assessment
+E2-2,not_material,,Sustainability office,Topic not material in the fictional assessment
+E2-3,not_material,,Sustainability office,Topic not material in the fictional assessment
+E2-4,not_material,,Sustainability office,Topic not material in the fictional assessment
+E2-5,not_material,,Sustainability office,Topic not material in the fictional assessment
+E2-6,not_material,,Sustainability office,Topic not material in the fictional assessment
+E3.IRO-1,reported,"Sustainability statement, section 3.13",Sustainability office,
+E4-1,not_material,,Sustainability office,Topic not material in the fictional assessment
+E4.SBM-3,not_material,,Sustainability office,Topic not material in the fictional assessment
+E4.IRO-1,reported,"Sustainability statement, section 3.14",Sustainability office,
+E4-2,not_material,,Sustainability office,Topic not material in the fictional assessment
+E4-3,not_material,,Sustainability office,Topic not material in the fictional assessment
+E4-4,not_material,,Sustainability office,Topic not material in the fictional assessment
+E4-5,not_material,,Sustainability office,Topic not material in the fictional assessment
+E4-6,not_material,,Sustainability office,Topic not material in the fictional assessment
+E5.IRO-1,reported,"Sustainability statement, section 4.1",Operations,
+E5-1,reported,"Sustainability statement, section 4.2",Operations,
+E5-2,reported,"Sustainability statement, section 4.3",Operations,
+E5-3,reported,"Sustainability statement, section 4.4",Operations,
+E5-4,partial,"Sustainability statement, section 4.5",Operations,Inflow weights for packaging still estimated
+E5-5,reported,"Sustainability statement, section 4.6",Operations,
+E5-6,omitted_phase_in,,Operations,Phase-in for the first year of preparation (ESRS 1 Appendix C) - fictional example
+S1.SBM-2,reported,"Sustainability statement, section 5.1",HR,
+S1.SBM-3,reported,"Sustainability statement, section 5.2",HR,
+S1-1,reported,"Sustainability statement, section 5.3",HR,
+S1-2,reported,"Sustainability statement, section 5.4",HR,
+S1-3,reported,"Sustainability statement, section 5.5",HR,
+S1-4,reported,"Sustainability statement, section 5.6",HR,
+S1-5,reported,"Sustainability statement, section 5.7",HR,
+S1-6,reported,"Sustainability statement, section 5.8",HR,
+S1-7,reported,"Sustainability statement, section 5.9",HR,
+S1-8,reported,"Sustainability statement, section 5.10",HR,
+S1-9,reported,"Sustainability statement, section 5.11",HR,
+S1-10,reported,"Sustainability statement, section 5.12",HR,
+S1-11,not_reported,,HR,Social protection data per country not yet collected
+S1-12,not_reported,,HR,
+S1-13,reported,"Sustainability statement, section 5.13",HR,
+S1-14,reported,"Sustainability statement, section 5.14",HR,
+S1-15,partial,"Sustainability statement, section 5.15",HR,Family-leave entitlement only
+S1-16,reported,,HR,
+S1-17,reported,"Sustainability statement, section 5.16",HR,
+S2.SBM-2,reported,"Sustainability statement, section 6.1",Procurement,
+S2.SBM-3,reported,"Sustainability statement, section 6.2",Procurement,
+S2-1,reported,"Sustainability statement, section 6.3",Procurement,
+S2-2,reported,"Sustainability statement, section 6.4",Procurement,
+S2-3,reported,"Sustainability statement, section 6.5",Procurement,
+S2-4,reported,"Sustainability statement, section 6.6",Procurement,
+S2-5,not_reported,,Procurement,Targets for value chain workers under discussion
+G1.IRO-1,not_material,,Sustainability office,G1 assessed not material
