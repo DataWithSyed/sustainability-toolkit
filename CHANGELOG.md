@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.13.0 - 2026-12-07
+
+- **New `sustainkit.materiality.sensitivity`**: Monte-Carlo sensitivity of the material / not-material classification (ROADMAP 10).
+  - Shocks with tool-choice ranges, seeded and switchable one by one: integer ±d on every 1-5 topic rating and survey rating (likelihoods in steps of 0.1 × d), clipped to the legal ranges; thresholds drawn from U(2.5, 3.5); survey-blend shares from U(0.1, 0.5). Every draw is re-validated and scored with the unchanged `score()`, so human-rights precedence and the "either" rule apply as usual.
+  - Per topic: `p_material` with its Monte-Carlo standard error, `p_same_quadrant`, `p_crosses` (classification differs from the baseline), `fragile` (0.1 ≤ P ≤ 0.9), mean scores. `drivers()` runs one channel at a time (ratings / survey / thresholds / blends).
+  - Markdown summary, P(material) bar chart, CLI `sustainkit materiality sensitivity <input> [--drivers --csv --markdown --out ...]`.
+  - FICTIONAL example (1,000 draws): 7 of 19 topics fragile, 3 stable material, 9 stable not material. S1-TRN (material by 0.02 points) has P = 0.54. E1-ADA (not material, financial 2.97) has P = 0.43.
+  - Not modelled (reported as incomplete): correlated rater bias, survey respondent bootstrap, shocks of IRO-level ratings.
+- New doc docs/MATERIALITY_SENSITIVITY.md, assets/materiality_sensitivity_example.{png,csv,md}. 6 new tests (154 in total).
+
 ## 0.12.0 - 2026-12-06
 
 - **New module `sustainkit.disclosure`**: ESRS disclosure-requirement index and completeness tracking.

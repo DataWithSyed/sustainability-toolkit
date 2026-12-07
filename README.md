@@ -22,7 +22,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 
 | Module | Status | What it does |
 |---|---|---|
-| [`materiality`](docs/MATERIALITY.md) | **available** (v0.1; IRO register v0.7) | Double materiality (ESRS 1 impact + financial), stakeholder survey weighting, thresholds, matrix PNG + interactive HTML, classic two-axis sheets; [IRO register](docs/MATERIALITY_IRO.md) (impacts, risks, opportunities with value chain and time horizon) rolled up to topics, coverage gaps and survey-blend conflicts flagged |
+| [`materiality`](docs/MATERIALITY.md) | **available** (v0.1; IRO register v0.7; sensitivity v0.13) | Double materiality (ESRS 1 impact + financial), stakeholder survey weighting, thresholds, matrix PNG + interactive HTML, classic two-axis sheets; [IRO register](docs/MATERIALITY_IRO.md) (impacts, risks, opportunities with value chain and time horizon) rolled up to topics, coverage gaps and survey-blend conflicts flagged; [Monte-Carlo sensitivity](docs/MATERIALITY_SENSITIVITY.md): P(material) per topic under rating, survey, threshold and blend shocks, fragile topics and their drivers |
 | [`ghg`](docs/GHG.md) | **available** (v0.2; Scope 3 v0.5) | Scope 1 and 2 inventory with the UK Government 2025 conversion factors (970 factors bundled), CO2/CH4/N2O split, location- and market-based Scope 2, biogenic CO2 kept outside the scopes; [Scope 3](docs/GHG_SCOPE3.md) categories 3 (WTT + T&D from the Scope 1-2 inventory), 6 (business travel, hotels) and 7 (commuting survey, homeworking) with 967 UK 2025 Scope 3 factors, flight radiative forcing as a memo item |
 | [`stakeholders`](docs/STAKEHOLDERS.md) | **available** (v0.3) | Stakeholder register with validation, influence x interest map and strategies, ESRS 1 affected/user categories, engagement plan (overdue / due soon), group weights for the materiality survey |
 | [`kpis`](docs/KPIS.md) | **available** (v0.4; targets v0.9) | KPI library (24 E/S/G indicators with ESRS disclosure-requirement and GRI references), multi-year data log (long or wide), validation, derived intensities, year-on-year change with gap and data-check flags, charts; [targets and trajectories](docs/KPIS_TARGETS.md) (linear / constant-rate pathways, on/off track, progress, required rate, OLS trend projection, SBTi cross-sector absolute-reduction screen, ESRS E1 para 34(d) 2030 check) |
@@ -263,6 +263,20 @@ survey blend is flagged, and five topics with incomplete IRO coverage are listed
 
 ![IRO strip chart, fictional example](assets/materiality_iro_example.png)
 
+Sensitivity (0.13.0): how often does each topic stay material when ratings, survey answers,
+thresholds and the survey blend move? See [docs/MATERIALITY_SENSITIVITY.md](docs/MATERIALITY_SENSITIVITY.md).
+The shock ranges are tool choices, so this is a screen, not an inference:
+
+```bash
+sustainkit materiality sensitivity assessment.xlsx --draws 1000 --drivers --csv sens.csv --out sens.png
+```
+
+Fictional example (1,000 draws): 7 of 19 topics are fragile (0.1 ≤ P(material) ≤ 0.9). The training topic,
+material at baseline by 0.02 points, has P = 0.54. Physical climate risk, not material at baseline, has
+P = 0.43.
+
+![P(material), fictional example](assets/materiality_sensitivity_example.png)
+
 Upgrading from `materiality-matrix` 0.1? `import materiality` and the
 `materiality` command still work and point to `sustainkit.materiality`.
 
@@ -314,7 +328,7 @@ measures NPV-positive, 149.3 t CO2e/yr at negative cost, heat pump 730 EUR/t. Me
 
 - Mendelow, A. L. (1981). Environmental Scanning: The Impact of the Stakeholder Concept. *Proceedings of the Second International Conference on Information Systems (ICIS 1981)*. <https://aisel.aisnet.org/icis1981/20/> (origin of the power grid; the influence x interest variant is a later textbook adaptation).
 
-Module-level method notes: [docs/MATERIALITY.md](docs/MATERIALITY.md), [docs/GHG.md](docs/GHG.md), [docs/GHG_SCOPE3.md](docs/GHG_SCOPE3.md), [docs/STAKEHOLDERS.md](docs/STAKEHOLDERS.md), [docs/KPIS.md](docs/KPIS.md), [docs/ENERGY.md](docs/ENERGY.md).
+Module-level method notes: [docs/MATERIALITY.md](docs/MATERIALITY.md), [docs/MATERIALITY_SENSITIVITY.md](docs/MATERIALITY_SENSITIVITY.md), [docs/GHG.md](docs/GHG.md), [docs/GHG_SCOPE3.md](docs/GHG_SCOPE3.md), [docs/STAKEHOLDERS.md](docs/STAKEHOLDERS.md), [docs/KPIS.md](docs/KPIS.md), [docs/ENERGY.md](docs/ENERGY.md).
 
 ## Contributing
 

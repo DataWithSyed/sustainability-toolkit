@@ -1,4 +1,4 @@
-"""Command-line interface: ``materiality build|validate|classic|example|template|iros|iro-example``."""
+"""Command-line interface: ``materiality build|validate|classic|example|template|iros|iro-example|sensitivity``."""
 
 from __future__ import annotations
 
@@ -179,6 +179,39 @@ def cmd_iro_example(args) -> int:
     return 0
 
 
+def cmd_sensitivity(args) -> int:
+    from sustainkit.materiality import sensitivity as sens
+
+    data = load(args.input, rating_scale=args.rating_scale)
+    for w in data.warnings:
+        print(f"warning: {w}", file=sys.stderr)
+    base = _config(args)
+    cfg = sens.SensitivityConfig(
+        n_draws=args.draws, seed=args.seed, rating_delta=args.rating_delta,
+        perturb_survey=not args.no_survey_shock,
+        threshold_lo=args.threshold_range[0], threshold_hi=args.threshold_range[1],
+        blend_lo=args.blend_range[0], blend_hi=args.blend_range[1],
+        perturb_thresholds=not args.fixed_thresholds, perturb_blends=not args.fixed_blends)
+    res = sens.run(data, base, cfg)
+    title = args.title or "Materiality sensitivity"
+    table = res["topics"]
+    if args.drivers:
+        table = table.merge(sens.drivers(data, base, cfg), on="topic_id", how="left")
+    if args.csv:
+        table.to_csv(args.csv, index=False, float_format="%.4f")
+        print(f"wrote {args.csv}")
+    md = sens.to_markdown(res, title)
+    if args.markdown:
+        Path(args.markdown).write_text(md, encoding="utf-8")
+        print(f"wrote {args.markdown}")
+    if args.out:
+        sens.plot_probability(res, args.out)
+        print(f"wrote {args.out}")
+    if not any((args.csv, args.markdown, args.out)):
+        sys.stdout.write(md)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="materiality", description="Double materiality matrices from Excel/CSV (sustainkit.materiality).")
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -223,6 +256,24 @@ def build_parser() -> argparse.ArgumentParser:
     _add_scoring_args(i)
     _add_output_args(i)
     i.set_defaults(func=cmd_iros)
+
+    sp = sub.add_parser("sensitivity", help="Monte-Carlo P(material) under rating, threshold and blend shocks")
+    sp.add_argument("input", type=Path, help=".xlsx workbook, folder of CSVs, or topics.csv")
+    _add_scoring_args(sp)
+    sp.add_argument("--draws", type=int, default=1000)
+    sp.add_argument("--seed", type=int, default=0)
+    sp.add_argument("--rating-delta", type=int, default=1, help="integer shock half-width on 1-5 ratings (0 = off)")
+    sp.add_argument("--no-survey-shock", action="store_true", help="do not shock survey ratings")
+    sp.add_argument("--threshold-range", type=float, nargs=2, default=(2.5, 3.5), metavar=("LO", "HI"))
+    sp.add_argument("--blend-range", type=float, nargs=2, default=(0.1, 0.5), metavar=("LO", "HI"))
+    sp.add_argument("--fixed-thresholds", action="store_true")
+    sp.add_argument("--fixed-blends", action="store_true")
+    sp.add_argument("--drivers", action="store_true", help="add one-channel-at-a-time P(material) columns")
+    sp.add_argument("--out", "-o", type=Path, help="P(material) bar chart (.png)")
+    sp.add_argument("--csv", type=Path)
+    sp.add_argument("--markdown", type=Path)
+    sp.add_argument("--title", default=None)
+    sp.set_defaults(func=cmd_sensitivity)
 
     ie = sub.add_parser("iro-example", help="copy the fictional CSV assessment incl. iros.csv")
     ie.add_argument("dest", nargs="?", default="iro_example")

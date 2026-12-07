@@ -16,7 +16,7 @@ in issues. Planned modules are listed in the README.
 
 ## materiality (available)
 9. ~~IRO register (impacts, risks, opportunities) rolled up to topics.~~ Done in 0.7.0 (max/mean roll-up, value chain and horizons recorded, coverage gaps and survey-blend conflicts flagged).
-10. Monte-Carlo sensitivity: probability each topic is material.
+10. ~~Monte-Carlo sensitivity: probability each topic is material.~~ Done in 0.13.0 (rating, survey, threshold and blend shocks; P(material), P(same quadrant), P(crosses), fragile flag, one-channel drivers, chart, CLI). Open: correlated rater bias, survey respondent bootstrap, IRO-level shocks.
 11. Alternative severity rules (ESRS 1 AR 11), time-horizon and value-chain views.
 12. Simplified ESRS taxonomy option; year-over-year movement arrows.
 13. Survey importers (wide format, Google/Microsoft Forms exports) and quality checks.

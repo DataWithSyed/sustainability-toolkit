@@ -2,7 +2,7 @@
 
 MODULES = [
     # name, status, summary
-    ("materiality", "available", "Double materiality assessment, IRO register rolled up to topics, stakeholder survey weighting, matrix plots"),
+    ("materiality", "available", "Double materiality assessment, IRO register rolled up to topics, stakeholder survey weighting, matrix plots, Monte-Carlo P(material) sensitivity"),
     ("ghg", "available", "Scope 1-2 inventory + Scope 3 cat 3/6/7 (WTT, T&D, travel, commuting), UK Gov 2025 factors"),
     ("stakeholders", "available", "Stakeholder register, influence x interest map, engagement plan, survey weights"),
     ("kpis", "available", "KPI library (ESRS/GRI references), multi-year E/S/G data log, year-on-year change, targets and trajectories (SBTi/ESRS screens), charts"),
