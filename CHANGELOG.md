@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.0 - 2026-12-17
+
+- **New `sustainkit.water`**: site water balance and ESRS E3-4 / GRI 303 metrics (ROADMAP 25-26).
+  - Long-format flows table (withdrawal / discharge by GRI 303 source and destination, freshwater vs other, recycled and reused, storage start and end, losses) with a data basis per row (measured / estimated / modelled).
+  - Consumption = withdrawal - discharge. Areas at water risk come from user-supplied WRI Aqueduct baseline-water-stress categories (high / extremely high) or an explicit flag. Recycled, stored and change in storage. Intensity in m3 per EUR m net revenue (para 29) and per production unit. Freshwater share, recycling rate, measured share, year-on-year change.
+  - Balance closure check: unaccounted = consumption - storage change - losses, with a warning above a tolerance (default 10 % of withdrawal, tool choice). Validation errors and warnings report gaps instead of guessing.
+  - Markdown summary, balance chart, CLI `sustainkit water balance | example`.
+  - FICTIONAL example (2 sites, 2024-2025): consumption 25,000 -> 25,800 m3 (15,300 in a high-stress area), 297.6 -> 291.5 m3 per EUR m. One site's 2025 balance misses 13.1 % and is flagged.
+- docs/WATER.md, assets/water_example_{balance.png,summary.md,totals.csv}. 5 new tests (158 passed, 1 skipped).
+
 ## 0.13.0 - 2026-12-07
 
 - **New `sustainkit.materiality.sensitivity`**: Monte-Carlo sensitivity of the material / not-material classification (ROADMAP 10).

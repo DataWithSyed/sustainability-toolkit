@@ -1,0 +1,3 @@
+year,withdrawal_m3,discharge_m3,consumption_m3,consumption_at_risk_m3,recycled_m3,stored_end_m3,storage_change_m3,freshwater_withdrawal_m3,freshwater_share_of_withdrawal,recycling_rate,consumption_ml,measured_share,net_revenue_eur_m,intensity_m3_per_eur_m,production,consumption_m3_per_production_unit,production_unit,consumption_yoy_pct
+2024,91500.0,66500.0,25000.0,13500.0,8500.0,3100.0,300.0,91500.0,1.0,0.085,25.0,0.990506329113924,84.0,297.6190476190476,24000,1.0416666666666667,t product,
+2025,84800.0,59000.0,25800.0,15300.0,14700.0,3300.0,200.0,84800.0,1.0,0.14773869346733667,25.8,0.9874826147426982,88.5,291.52542372881356,25100,1.0278884462151394,t product,3.200000000000003

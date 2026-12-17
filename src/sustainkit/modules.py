@@ -8,7 +8,7 @@ MODULES = [
     ("kpis", "available", "KPI library (ESRS/GRI references), multi-year E/S/G data log, year-on-year change, targets and trajectories (SBTi/ESRS screens), charts"),
     ("checklists", "available", "Checklist engine: status, evidence, owners, completeness, scores, prioritised gap list; circular-economy starter"),
     ("energy", "available", "Degree-day energy baseline (ASHRAE G14 fit statistics), avoided energy, measure payback/NPV/IRR, MACC"),
-    ("water", "planned", "Water balance, intensity metrics and practice checklist scoring"),
+    ("water", "available", "Site water balance (withdrawal, discharge, consumption, storage, losses, closure check), ESRS E3-4 / GRI 303 totals, areas at water risk, recycling rate, intensity per EUR m and per unit"),
     ("circularity", "planned", "Circular economy self-assessment across the product life cycle"),
     ("impact", "planned", "Environmental impact screening: inputs/outputs inventory and severity"),
     ("supplychain", "planned", "Supplier risk screening and ethical sourcing workflow"),

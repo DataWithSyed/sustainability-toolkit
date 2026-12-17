@@ -29,7 +29,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`checklists`](docs/CHECKLISTS.md) | **available** (v0.6) | Generic checklist engine: yes / partial / no / n/a answers with evidence, owners and due dates, weighted completeness and scores (unanswered = 0, evidence-backed), critical gaps, overdue actions, prioritised gap list, section chart; circular-economy starter checklist citing ESRS E5, ESPR Art. 5 and the waste hierarchy |
 | [`energy`](docs/ENERGY.md) | **available** (v0.8) | Monthly energy baseline by degree days and production (OLS, ASHRAE Guideline 14 CV(RMSE) / net-bias checks), avoided energy in a reporting period (IPMVP Option C), saving-measure appraisal (simple and discounted payback, NPV, IRR), abatement cost per t CO2e with the `ghg` factors, marginal abatement cost curve, interaction warnings |
 | [`risk`](docs/RISK.md) | **available** (v0.10) | Sustainability risk register: likelihood x impact scoring (inherent and residual), configurable rating bands and risk appetite, ISO 31000 treatment options, review status, inherent vs current heatmaps, PESTLE trend table, TCFD transition/physical types, score-tie flags (Cox 2008), hand-off of risks to the materiality IRO register |
-| `water` | planned | Water balance, intensity metrics, practice scoring |
+| [`water`](docs/WATER.md) | **available** (v0.14) | Site water balance (withdrawal by GRI 303 source, discharge, consumption, storage, losses) with a closure check, ESRS E3-4 totals (consumption, areas at water risk via user-supplied WRI Aqueduct categories, recycled, stored), intensity per EUR m net revenue and per unit, freshwater and measured shares, chart |
 | `circularity` | planned | Circular-economy self-assessment across the product life cycle |
 | `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
 | `supplychain` | planned | Supplier risk screening and ethical sourcing workflow |
@@ -279,6 +279,17 @@ P = 0.43.
 
 Upgrading from `materiality-matrix` 0.1? `import materiality` and the
 `materiality` command still work and point to `sustainkit.materiality`.
+
+### Water balance and ESRS E3-4
+
+```bash
+sustainkit water example water_example          # fictional example: flows, sites, revenue
+sustainkit water balance water_example/flows.csv --sites water_example/sites.csv --revenue water_example/revenue.csv --markdown water.md --chart water.png
+```
+
+Consumption = withdrawal - discharge (GRI 303-5), split into areas at water risk, recycled and stored water, and m3 per EUR m net revenue (ESRS E3-4). Each site's balance is checked against storage change and reported losses. Fictional example: 25,800 m3 consumed in 2025 (15,300 m3 in a high-stress area), 291.5 m3 per EUR m. One site's balance misses 13.1 % and is flagged. See [docs/WATER.md](docs/WATER.md).
+
+![Water balance, fictional example](assets/water_example_balance.png)
 
 ### Energy baseline, saving measures, MACC
 

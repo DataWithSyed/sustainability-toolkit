@@ -28,6 +28,7 @@ def main(argv: list[str] | None = None) -> int:
     from sustainkit.regwatch.rules import RuleError
     from sustainkit.risk.cli import RiskRegisterError, add_parser as add_risk
     from sustainkit.stakeholders.cli import RegisterError, add_parser as add_stakeholders
+    from sustainkit.water.cli import WaterDataError, add_parser as add_water
 
     p = argparse.ArgumentParser(prog="sustainkit", description="Sustainability management toolkit.")
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
@@ -41,13 +42,14 @@ def main(argv: list[str] | None = None) -> int:
     add_risk(sub)
     add_regwatch(sub)
     add_disclosure(sub)
+    add_water(sub)
     m = sub.add_parser("modules", help="list toolkit modules and their status")
     m.set_defaults(func=lambda a: _modules())
     args = p.parse_args(argv)
     try:
         return args.func(args)
     except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError, MeasureError,
-            MeterDataError, TargetError, RiskRegisterError, WatchlistError, RuleError, DisclosureError) as exc:
+            MeterDataError, TargetError, RiskRegisterError, WatchlistError, RuleError, DisclosureError, WaterDataError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
 

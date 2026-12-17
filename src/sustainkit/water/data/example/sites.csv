@@ -1,0 +1,3 @@
+site_id,name,country,water_stress,at_water_risk,note
+SITE-DE,Example Manufacturing Co. - plant A (FICTIONAL),DE,low-medium,false,FICTIONAL example; stress category is an example input - look it up in WRI Aqueduct for real sites
+SITE-ES,Example Manufacturing Co. - plant B (FICTIONAL),ES,high,false,FICTIONAL example; stress category is an example input - look it up in WRI Aqueduct for real sites

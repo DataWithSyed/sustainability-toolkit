@@ -38,9 +38,9 @@ in issues. Planned modules are listed in the README.
 23. ~~Saving-measure appraisal: simple payback, NPV, IRR.~~ Done in 0.8.0 (plus discounted payback and equivalent annual cost).
 24. ~~Marginal abatement cost curve combining energy and GHG modules.~~ Done in 0.8.0 (measures appraised independently; interaction warnings; combined-package appraisal open).
 
-## water
-25. Site water balance (withdrawal, consumption, discharge) and intensity.
-26. Water-stress flagging from user-supplied, cited basin data.
+## water (available)
+25. ~~Site water balance (withdrawal, consumption, discharge) and intensity.~~ Done in 0.14.0 (storage, losses and closure check, ESRS E3-4 totals, per-revenue and per-unit intensity; monthly balances and discharge quality open).
+26. ~~Water-stress flagging from user-supplied, cited basin data.~~ Done in 0.14.0 (WRI Aqueduct categories per site + explicit at-risk flag; no Aqueduct data bundled, import open).
 
 ## circularity, impact, social, governance, checklists (checklists available)
 27. ~~Generic checklist engine (status, evidence, owner, completeness, gap list).~~ Done in 0.6.0 (with a circular-economy starter checklist; life-cycle scoring for `circularity` is item 28).
