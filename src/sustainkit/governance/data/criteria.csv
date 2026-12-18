@@ -1,0 +1,22 @@
+criterion_id,dimension,criterion,esrs_ref,weight
+GOV1-01,GOV-1,Sustainability oversight is assigned to a named body or committee with written terms of reference,ESRS 2 GOV-1,1
+GOV1-02,GOV-1,"Composition of the bodies (independence, diversity, expertise on sustainability matters) is assessed and disclosed",ESRS 2 GOV-1,1
+GOV1-03,GOV-1,"Management roles and responsibilities for sustainability impacts, risks and opportunities are defined",ESRS 2 GOV-1,1
+GOV1-04,GOV-1,"The bodies and management have, or can access, sustainability skills and expertise",ESRS 2 GOV-1,1
+GOV2-01,GOV-2,"The bodies are informed about material impacts, risks and opportunities and due-diligence results on a set schedule",ESRS 2 GOV-2,1
+GOV2-02,GOV-2,"Sustainability matters are considered when the bodies decide on strategy, major transactions and risk management",ESRS 2 GOV-2,1
+GOV2-03,GOV-2,"Material impacts, risks and opportunities addressed by the bodies during the period are recorded",ESRS 2 GOV-2,1
+GOV3-01,GOV-3,Incentive schemes for members of the bodies include sustainability-related performance,ESRS 2 GOV-3,1
+GOV3-02,GOV-3,The sustainability metrics and the share of variable pay linked to them are defined and disclosed,ESRS 2 GOV-3,1
+GOV3-03,GOV-3,Incentive terms are approved and updated at the appropriate governance level,ESRS 2 GOV-3,1
+GOV4-01,GOV-4,"A due-diligence process for sustainability matters is defined, with responsibilities",ESRS 2 GOV-4,1
+GOV4-02,GOV-4,Due-diligence steps can be traced to where they are described in disclosures or documents,ESRS 2 GOV-4,1
+GOV4-03,GOV-4,Due-diligence findings lead to actions that are followed up,ESRS 2 GOV-4,1
+GOV5-01,GOV-5,Risk assessment and internal controls cover the sustainability reporting process,ESRS 2 GOV-5,1
+GOV5-02,GOV-5,Reporting risks are prioritised and mitigation actions are tracked,ESRS 2 GOV-5,1
+GOV5-03,GOV-5,"Findings on reporting controls are reported to the administrative, management and supervisory bodies",ESRS 2 GOV-5,1
+G1-01,G1,"Business conduct policies and a code of conduct are approved, communicated and reviewed",ESRS G1-1,1
+G1-02,G1,"A whistleblowing channel protects reporters, and cases are investigated and tracked",ESRS G1-1,1
+G1-03,G1,"Corruption and bribery prevention, detection and training are in place",ESRS G1-3,1
+G1-04,G1,Supplier relationships and payment practices are governed by a policy,ESRS G1-2,1
+G1-05,G1,Political influence and lobbying activities have oversight and are disclosed,ESRS G1-5,1

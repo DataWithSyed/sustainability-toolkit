@@ -47,7 +47,7 @@ in issues. Planned modules are listed in the README.
 28. Circular-economy self-assessment scoring by life-cycle stage.
 29. Environmental impact screening (inputs/outputs, severity, improvement priorities).
 30. Social / human-rights due-diligence checklist scoring.
-31. ESG governance maturity score with radar chart.
+31. ~~ESG governance maturity score with radar chart.~~ Done in 0.15.0 (21 criteria mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, 0-4 scale, gaps to target, radar chart; open: year-on-year comparison, national governance codes).
 
 ## supplychain
 32. Supplier register with risk screening by country and commodity (cited indices only).

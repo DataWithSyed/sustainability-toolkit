@@ -1,0 +1,22 @@
+criterion_id,level,evidence,owner,note
+GOV1-01,3,Board charter section 4 (example),Company secretary,FICTIONAL
+GOV1-02,2,Governance report 2025 p. 12 (example),Company secretary,FICTIONAL
+GOV1-03,3,RACI sustainability (example),CSO,FICTIONAL
+GOV1-04,1,,CSO,FICTIONAL
+GOV2-01,3,Board calendar 2025 (example),Company secretary,FICTIONAL
+GOV2-02,2,,CEO,FICTIONAL
+GOV2-03,2,Board minutes index (example),Company secretary,FICTIONAL
+GOV3-01,1,,HR director,FICTIONAL
+GOV3-02,0,,HR director,FICTIONAL
+GOV3-03,1,,Remuneration committee,FICTIONAL
+GOV4-01,2,Due-diligence procedure v2 (example),CSO,FICTIONAL
+GOV4-02,1,,CSO,FICTIONAL
+GOV4-03,,,
+GOV5-01,2,Internal control matrix (example),CFO,FICTIONAL
+GOV5-02,1.5,,CFO,FICTIONAL
+GOV5-03,2,Audit committee pack Q4 (example),CFO,FICTIONAL
+G1-01,4,Code of conduct 2025 + review log (example),Compliance,FICTIONAL
+G1-02,3,Whistleblowing policy (example),Compliance,FICTIONAL
+G1-03,3,Anti-bribery training records (example),Compliance,FICTIONAL
+G1-04,2,Supplier code (example),Procurement,FICTIONAL
+G1-05,n/a,,,FICTIONAL: no political engagement

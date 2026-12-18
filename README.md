@@ -34,7 +34,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
 | `supplychain` | planned | Supplier risk screening and ethical sourcing workflow |
 | `social` | planned | Social responsibility and human-rights due-diligence checklists |
-| `governance` | planned | ESG governance maturity scoring |
+| [`governance`](docs/GOVERNANCE.md) | **available** (v0.15) | ESG governance maturity self-assessment on a 0-4 scale: 21 criteria in six dimensions mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension and overall scores with bands, unassessed = incomplete, n/a excluded, evidence warnings, gaps to target, radar chart |
 | `actions` | planned | Action plans and initiative tracker |
 | [`regwatch`](docs/REGWATCH.md) | **available** (v0.11) | Regulatory watchlist: one row per obligation with a citation and `verified_on` date, applicability rules over a company profile with three-valued logic (missing data = unknown, never "does not apply"), EU size class (Directive 2013/34/EU Art. 3), overdue / due soon / upcoming status, recurring deadlines, `.ics` reminders (RFC 5545), timeline chart |
 | [`disclosure`](docs/DISCLOSURE.md) | **available** (v0.12) | ESRS disclosure-requirement index (all 104 DRs of ESRS Set 1, Delegated Regulation (EU) 2023/2772) with applicability from the material topical standards (ESRS 1 paras 29-30; can read a `materiality` result), DR status register with validation, completeness by standard, prioritised gap list, content index with locations, KPI cross-reference, chart; GRI content index still planned |
@@ -290,6 +290,17 @@ sustainkit water balance water_example/flows.csv --sites water_example/sites.csv
 Consumption = withdrawal - discharge (GRI 303-5), split into areas at water risk, recycled and stored water, and m3 per EUR m net revenue (ESRS E3-4). Each site's balance is checked against storage change and reported losses. Fictional example: 25,800 m3 consumed in 2025 (15,300 m3 in a high-stress area), 291.5 m3 per EUR m. One site's balance misses 13.1 % and is flagged. See [docs/WATER.md](docs/WATER.md).
 
 ![Water balance, fictional example](assets/water_example_balance.png)
+
+### Governance maturity
+
+```bash
+sustainkit governance example governance_example   # fictional example assessment
+sustainkit governance score governance_example/assessment.csv --markdown gov.md --chart radar.png
+```
+
+Self-assessment on a 0-4 scale over 21 criteria grouped by ESRS 2 GOV-1..GOV-5 and ESRS G1. Blank levels are incomplete, not zero. Fictional example: overall 48.3 / 100 (defined); weakest dimension incentive schemes (GOV-3, 16.7), strongest business conduct (G1, 75.0). See [docs/GOVERNANCE.md](docs/GOVERNANCE.md).
+
+![Governance radar, fictional example](assets/governance_example_radar.png)
 
 ### Energy baseline, saving measures, MACC
 

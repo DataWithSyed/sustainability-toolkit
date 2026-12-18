@@ -1,0 +1,7 @@
+dimension,title,n_criteria,n_applicable,n_assessed,n_unassessed,mean_level,score,band
+GOV-1,"Role of the administrative, management and supervisory bodies",4,4,4,0,2.25,56.25,defined
+GOV-2,Sustainability information and matters addressed by the bodies,3,3,3,0,2.3333333333333335,58.333333333333336,defined
+GOV-3,Sustainability performance in incentive schemes,3,3,3,0,0.6666666666666666,16.666666666666664,initial
+GOV-4,Due diligence statement and process,3,3,2,1,1.5,37.5,developing
+GOV-5,Risk management and internal controls over sustainability reporting,3,3,3,0,1.8333333333333333,45.83333333333333,defined
+G1,Business conduct,5,4,4,0,3.0,75.0,managed

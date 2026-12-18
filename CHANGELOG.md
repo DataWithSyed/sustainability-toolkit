@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.15.0 - 2026-12-18
+
+- **New `sustainkit.governance`**: ESG governance maturity self-assessment (ROADMAP 31).
+  - Bundled catalogue of 21 criteria in six dimensions following ESRS 2 GOV-1..GOV-5 and ESRS G1 (paraphrased criteria, DR mapping is a tool choice); custom catalogue via `--criteria`.
+  - 0-4 scale in half steps (anchors and bands are tool choices); blank = unassessed (incomplete, excluded, never 0); `n/a` excluded; weighted criteria; dimension score = weighted mean level / 4 x 100, overall = mean of dimension scores; bands initial / developing / defined / managed / embedded.
+  - Gaps below level 2 with gap to target (default 3), warning for level >= 2 without evidence, validation listing all problems, Markdown summary, radar chart with target ring, CLI `sustainkit governance score | criteria | example`.
+  - FICTIONAL example: overall 48.3 / 100 (defined), GOV-3 16.7, G1 75.0, completeness 95 %.
+- docs/GOVERNANCE.md, assets/governance_example_{radar.png,summary.md,dimensions.csv}. 13 new tests (171 passed, 1 skipped).
+
 ## 0.14.0 - 2026-12-17
 
 - **New `sustainkit.water`**: site water balance and ESRS E3-4 / GRI 303 metrics (ROADMAP 25-26).
