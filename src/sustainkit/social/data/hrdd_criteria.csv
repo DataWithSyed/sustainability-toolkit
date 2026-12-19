@@ -1,0 +1,25 @@
+criterion_id,pillar,criterion,ungp_ref,oecd_ref,esrs_ref,weight,critical
+POL-1,POL,Publicly available policy commitment to respect internationally recognised human rights,UNGP 16,OECD DDG step 1.1,"ESRS S1-1, S2-1, S3-1, S4-1",1,1
+POL-2,POL,Policy commitment approved at the most senior level of the enterprise,UNGP 16(a),OECD DDG step 1.1,ESRS S1-1,1,0
+POL-3,POL,Policy informed by relevant internal and external expertise and stakeholders,UNGP 16(b),OECD DDG step 1.1,ESRS S1-1,1,0
+POL-4,POL,"Expectations communicated to personnel, business partners and suppliers",UNGP 16(c)-(d),OECD DDG step 1.3,ESRS S2-1,1,0
+POL-5,POL,Responsibility for human-rights due diligence assigned and embedded in management systems,"UNGP 16(e), 19",OECD DDG step 1.2,ESRS S1-1,1,0
+IDA-1,IDA,Scoping of operations and value chain to find where human-rights risks are most likely and severe,UNGP 17-18,OECD DDG step 2.1,ESRS S1-S4 SBM-3,1,1
+IDA-2,IDA,"Salient impacts prioritised by severity (scale, scope, irremediable character) and likelihood","UNGP 14, 24",OECD DDG step 2.4,ESRS S1-S4 SBM-3,1,0
+IDA-3,IDA,Meaningful engagement with potentially affected stakeholders in the assessment,UNGP 18(b),OECD DDG step 2.2,"ESRS S1-2, S2-2, S3-2, S4-2",1,1
+IDA-4,IDA,Assessment repeated periodically and before new activities or relationships,UNGP 17(c),OECD DDG step 2.1,ESRS S1-S4 SBM-3,1,0
+PRV-1,PRV,"Findings integrated into functions with assigned responsibility, budget and oversight",UNGP 19(a),OECD DDG step 3.1,"ESRS S1-4, S2-4, S3-4, S4-4",1,1
+PRV-2,PRV,"Action plans to cease, prevent or mitigate the salient impacts identified",UNGP 19(b),OECD DDG step 3.1-3.2,"ESRS S1-4, S2-4, S3-4, S4-4",1,0
+PRV-3,PRV,"Leverage used with business partners, incl. contractual clauses and capacity building",UNGP 19(b),OECD DDG step 3.3,ESRS S2-4,1,0
+PRV-4,PRV,Escalation and responsible-disengagement approach defined for unresolved severe impacts,UNGP 19 commentary,OECD DDG step 3.2,ESRS S2-4,1,0
+TRK-1,TRK,Qualitative and quantitative indicators to track effectiveness of the response,UNGP 20(a),OECD DDG step 4.1,"ESRS S1-4, S2-4",1,1
+TRK-2,TRK,Feedback from affected stakeholders used in tracking,UNGP 20(b),OECD DDG step 4.1,"ESRS S1-2, S2-2",1,0
+TRK-3,TRK,Periodic internal or independent review of due-diligence effectiveness,UNGP 20,OECD DDG step 4.2,ESRS S1-4,1,0
+COM-1,COM,Public reporting on how salient human-rights impacts are addressed,UNGP 21,OECD DDG step 5.1,ESRS 2 GOV-4; S1-S4,1,1
+COM-2,COM,Communication accessible to affected stakeholders in form and frequency,UNGP 21(a)-(b),OECD DDG step 5.1,"ESRS S1-2, S2-2",1,0
+COM-3,COM,Information shared without posing risks to affected stakeholders or personnel,UNGP 21(c),OECD DDG step 5.1,ESRS S1-2,1,0
+REM-1,REM,Process to provide for or cooperate in remediation where the enterprise caused or contributed to impacts,UNGP 22,OECD DDG step 6.1,"ESRS S1-3, S2-3, S3-3, S4-3",1,1
+REM-2,REM,Operational-level grievance mechanism open to workers and external stakeholders,UNGP 29,OECD DDG step 6.2,"ESRS S1-3, S2-3, S3-3, S4-3",1,1
+REM-3,REM,"Grievance mechanism meets the effectiveness criteria (legitimate, accessible, predictable, equitable, transparent, rights-compatible, learning)",UNGP 31,OECD DDG step 6.2,ESRS S1-3,1,0
+REM-4,REM,Protection against retaliation for people raising concerns,UNGP 31 commentary,OECD DDG step 6.2,ESRS S1-3; G1-1,1,0
+REM-5,REM,Grievance outcomes tracked and fed back into prevention,UNGP 31(g),OECD DDG step 6.2,ESRS S1-3,1,0

@@ -1,0 +1,7 @@
+pillar,name,n_criteria,n_applicable,n_answered,n_unanswered,coverage,score,status,red_flags,critical_gaps
+POL,Policy commitment and management systems,5,5,5,0,1.0,80.0,established,0,0
+IDA,Identify and assess adverse human-rights impacts,4,4,3,1,0.75,16.666666666666664,absent,1,0
+PRV,"Cease, prevent and mitigate",4,4,4,0,1.0,50.0,developing,0,0
+TRK,Track implementation and effectiveness,3,3,1,2,0.3333333333333333,0.0,incomplete,0,1
+COM,Communicate and report,3,2,2,0,1.0,25.0,emerging,0,0
+REM,Remediation and grievance mechanisms,5,5,4,1,0.8,62.5,developing,1,0

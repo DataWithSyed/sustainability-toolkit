@@ -12,7 +12,7 @@ MODULES = [
     ("circularity", "planned", "Circular economy self-assessment across the product life cycle"),
     ("impact", "planned", "Environmental impact screening: inputs/outputs inventory and severity"),
     ("supplychain", "planned", "Supplier risk screening and ethical sourcing workflow"),
-    ("social", "planned", "Social responsibility and human-rights due-diligence checklists"),
+    ("social", "available", "Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and UNGPs (2011), mapped to ESRS S1-S4, coverage %, unanswered = incomplete, red flags and critical gaps, pillar chart"),
     ("governance", "available", "ESG governance maturity self-assessment on a 0-4 scale, 21 criteria mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension scores, gaps to target, radar chart"),
     ("actions", "planned", "Action plans and initiative tracker with owners, deadlines and impact"),
     ("risk", "available", "Sustainability risk register: likelihood x impact, treatment and appetite, review status, heatmaps, PESTLE trend table, hand-off to the materiality IRO register"),

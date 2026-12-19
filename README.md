@@ -33,7 +33,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | `circularity` | planned | Circular-economy self-assessment across the product life cycle |
 | `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
 | `supplychain` | planned | Supplier risk screening and ethical sourcing workflow |
-| `social` | planned | Social responsibility and human-rights due-diligence checklists |
+| [`social`](docs/SOCIAL.md) | **available** (v0.16) | Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and the UN Guiding Principles (2011), mapped to ESRS S1-S4; yes/partial/no, unanswered = incomplete with coverage %, red flags and critical gaps, JSON/CSV/Markdown, pillar chart |
 | [`governance`](docs/GOVERNANCE.md) | **available** (v0.15) | ESG governance maturity self-assessment on a 0-4 scale: 21 criteria in six dimensions mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension and overall scores with bands, unassessed = incomplete, n/a excluded, evidence warnings, gaps to target, radar chart |
 | `actions` | planned | Action plans and initiative tracker |
 | [`regwatch`](docs/REGWATCH.md) | **available** (v0.11) | Regulatory watchlist: one row per obligation with a citation and `verified_on` date, applicability rules over a company profile with three-valued logic (missing data = unknown, never "does not apply"), EU size class (Directive 2013/34/EU Art. 3), overdue / due soon / upcoming status, recurring deadlines, `.ics` reminders (RFC 5545), timeline chart |
@@ -301,6 +301,17 @@ sustainkit governance score governance_example/assessment.csv --markdown gov.md 
 Self-assessment on a 0-4 scale over 21 criteria grouped by ESRS 2 GOV-1..GOV-5 and ESRS G1. Blank levels are incomplete, not zero. Fictional example: overall 48.3 / 100 (defined); weakest dimension incentive schemes (GOV-3, 16.7), strongest business conduct (G1, 75.0). See [docs/GOVERNANCE.md](docs/GOVERNANCE.md).
 
 ![Governance radar, fictional example](assets/governance_example_radar.png)
+
+### Human-rights due diligence
+
+```bash
+sustainkit social example social_example   # fictional example assessment
+sustainkit social hrdd social_example/hrdd_assessment.csv --markdown hrdd.md --json hrdd.json --chart hrdd.png
+```
+
+24 criteria in the six OECD due-diligence steps (UNGP 16-24, 29-31; ESRS S1-S4). Unanswered items are incomplete, not zero. Fictional example: 39.0 / 100 but band incomplete (tracking pillar 33 % answered), 2 red flags, 1 critical gap. See [docs/SOCIAL.md](docs/SOCIAL.md).
+
+![HRDD pillar chart, fictional example](assets/social_hrdd_example_pillars.png)
 
 ### Energy baseline, saving measures, MACC
 

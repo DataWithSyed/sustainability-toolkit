@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.16.0 - 2026-12-19
+
+- **New `sustainkit.social`**: human-rights due-diligence (HRDD) checklist scoring (ROADMAP 30).
+  - Bundled checklist of 24 criteria (8 critical) in six pillars following the six steps of the OECD Due Diligence Guidance for Responsible Business Conduct (2018) and UN Guiding Principles on Business and Human Rights (OHCHR, 2011) Principles 16-24 and 29-31, each mapped to ESRS S1-S4 DRs (Del. Reg. (EU) 2023/2772); paraphrased criteria, mapping and scoring are tool choices; custom checklist via `--criteria`.
+  - yes / partial / no / n/a; blank or missing = unanswered (incomplete, excluded, never 0); coverage % per pillar; pillars below `--min-coverage` (50 %) and then the overall band reported as incomplete; red flags (critical answered no), critical gaps (critical unanswered), evidence warnings.
+  - JSON / CSV / Markdown export, pillar score + coverage chart, CLI `sustainkit social hrdd | criteria | example`.
+  - FICTIONAL example: 39.0 / 100, band incomplete (TRK coverage 33 %), coverage 83 %, red flags IDA-3 and REM-1, critical gap TRK-1.
+- docs/SOCIAL.md, assets/social_hrdd_example_{pillars.png,pillars.csv,summary.md}. 14 new tests (186 passed).
+
 ## 0.15.0 - 2026-12-18
 
 - **New `sustainkit.governance`**: ESG governance maturity self-assessment (ROADMAP 31).
