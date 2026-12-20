@@ -9,7 +9,7 @@ MODULES = [
     ("checklists", "available", "Checklist engine: status, evidence, owners, completeness, scores, prioritised gap list; circular-economy starter"),
     ("energy", "available", "Degree-day energy baseline (ASHRAE G14 fit statistics), avoided energy, measure payback/NPV/IRR, MACC"),
     ("water", "available", "Site water balance (withdrawal, discharge, consumption, storage, losses, closure check), ESRS E3-4 / GRI 303 totals, areas at water risk, recycling rate, intensity per EUR m and per unit"),
-    ("circularity", "planned", "Circular economy self-assessment across the product life cycle"),
+    ("circularity", "available", "Circular-economy self-assessment by life-cycle stage: 22 criteria in 5 stages mapped to ESRS E5-1..E5-5 and ISO 59004 / 59020, 0-4 scale, coverage, gaps to target, stage chart"),
     ("impact", "planned", "Environmental impact screening: inputs/outputs inventory and severity"),
     ("supplychain", "planned", "Supplier risk screening and ethical sourcing workflow"),
     ("social", "available", "Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and UNGPs (2011), mapped to ESRS S1-S4, coverage %, unanswered = incomplete, red flags and critical gaps, pillar chart"),

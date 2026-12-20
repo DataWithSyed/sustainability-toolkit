@@ -1,0 +1,23 @@
+criterion_id,stage,criterion,esrs_ref,iso_ref,weight
+DES-1,DES,"Products are designed for durability, with a defined expected lifetime",ESRS E5-5,ISO 59004:2024,1
+DES-2,DES,"Products are designed for repair and disassembly (accessible fasteners, modular parts)",ESRS E5-5,ISO 59004:2024,1
+DES-3,DES,Products are designed for recyclability (mono-materials or separable material combinations),ESRS E5-5,ISO 59004:2024,1
+DES-4,DES,Substances of concern are identified and phased out at design stage to keep materials recoverable,ESRS E5-2,ISO 59004:2024,1
+DES-5,DES,Circular design criteria are part of a written resource-use and circular-economy policy,ESRS E5-1,ISO 59004:2024,1
+SRC-1,SRC,Share of secondary (reused or recycled) materials in technical inputs is measured,ESRS E5-4,ISO 59020:2024,1
+SRC-2,SRC,Targets exist for increasing secondary or renewable material inputs,ESRS E5-3,ISO 59020:2024,1
+SRC-3,SRC,Biological materials are sourced sustainably and the sustainable share is tracked,ESRS E5-4,ISO 59020:2024,1
+SRC-4,SRC,Suppliers are engaged on recycled content and take-back of packaging,ESRS E5-2,ISO 59004:2024,1
+PRD-1,PRD,"Material inflows (products, technical and biological materials, packaging) are recorded by weight",ESRS E5-4,ISO 59020:2024,1
+PRD-2,PRD,Production scrap and off-cuts are reused internally or returned to suppliers,ESRS E5-2,ISO 59004:2024,1
+PRD-3,PRD,"Waste is recorded by type and treatment (preparation for reuse, recycling or other recovery)",ESRS E5-5,ISO 59020:2024,1
+PRD-4,PRD,Material-efficiency actions have owners and resources and are tracked,ESRS E5-2,ISO 59004:2024,1
+PRD-5,PRD,Measurable targets for waste reduction and resource efficiency are set and reviewed,ESRS E5-3,ISO 59020:2024,1
+USE-1,USE,"Repair, maintenance or spare-parts services are offered to customers",ESRS E5-2,ISO 59004:2024,1
+USE-2,USE,"Reuse, refurbishment or remanufacturing routes exist for returned products",ESRS E5-2,ISO 59004:2024,1
+USE-3,USE,"Product-as-a-service, leasing or sharing models are assessed or offered",ESRS E5-2,ISO 59004:2024,1
+USE-4,USE,Durability and repairability information is provided to users,ESRS E5-5,ISO 59004:2024,1
+EOL-1,EOL,A take-back or collection scheme exists for products at end of life,ESRS E5-2,ISO 59004:2024,1
+EOL-2,EOL,Recyclable content of products and packaging is determined,ESRS E5-5,ISO 59020:2024,1
+EOL-3,EOL,Share of waste sent to landfill or incineration is measured and targeted down,ESRS E5-5,ISO 59020:2024,1
+EOL-4,EOL,Circularity performance (inflow and outflow indicators) is measured and reported periodically,ESRS E5-5,ISO 59020:2024,1

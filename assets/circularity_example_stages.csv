@@ -1,0 +1,6 @@
+stage,title,n_criteria,n_applicable,n_assessed,n_unassessed,coverage,mean_level,mean_target,gap,score,incomplete,band
+DES,Design and material selection,5,5,5,0,1.0,2.4,3.2,0.8000000000000003,60.0,False,managed
+SRC,Sourcing and circular inputs,4,3,3,0,1.0,1.3333333333333333,3.0,1.6666666666666667,33.33333333333333,False,developing
+PRD,Production and resource efficiency,5,5,5,0,1.0,2.7,3.0,0.2999999999999998,67.5,False,managed
+USE,Use phase and lifetime extension,4,4,3,1,0.75,1.1666666666666667,3.0,1.8333333333333333,29.166666666666668,False,developing
+EOL,End of life and recovery,4,4,2,2,0.5,0.5,3.0,2.5,12.5,False,initial

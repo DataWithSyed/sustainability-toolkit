@@ -30,7 +30,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`energy`](docs/ENERGY.md) | **available** (v0.8) | Monthly energy baseline by degree days and production (OLS, ASHRAE Guideline 14 CV(RMSE) / net-bias checks), avoided energy in a reporting period (IPMVP Option C), saving-measure appraisal (simple and discounted payback, NPV, IRR), abatement cost per t CO2e with the `ghg` factors, marginal abatement cost curve, interaction warnings |
 | [`risk`](docs/RISK.md) | **available** (v0.10) | Sustainability risk register: likelihood x impact scoring (inherent and residual), configurable rating bands and risk appetite, ISO 31000 treatment options, review status, inherent vs current heatmaps, PESTLE trend table, TCFD transition/physical types, score-tie flags (Cox 2008), hand-off of risks to the materiality IRO register |
 | [`water`](docs/WATER.md) | **available** (v0.14) | Site water balance (withdrawal by GRI 303 source, discharge, consumption, storage, losses) with a closure check, ESRS E3-4 totals (consumption, areas at water risk via user-supplied WRI Aqueduct categories, recycled, stored), intensity per EUR m net revenue and per unit, freshwater and measured shares, chart |
-| `circularity` | planned | Circular-economy self-assessment across the product life cycle |
+| [`circularity`](docs/CIRCULARITY.md) | **available** (v0.17) | Circular-economy self-assessment by life-cycle stage on a 0-4 scale: 22 criteria in five stages (design, sourcing, production, use, end of life) mapped to ESRS E5-1..E5-5 and ISO 59004:2024 / ISO 59020:2024, unassessed = incomplete with coverage %, per-criterion / per-stage targets, ranked priority gaps, JSON/CSV/Markdown, stage chart |
 | `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
 | `supplychain` | planned | Supplier risk screening and ethical sourcing workflow |
 | [`social`](docs/SOCIAL.md) | **available** (v0.16) | Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and the UN Guiding Principles (2011), mapped to ESRS S1-S4; yes/partial/no, unanswered = incomplete with coverage %, red flags and critical gaps, JSON/CSV/Markdown, pillar chart |
@@ -312,6 +312,17 @@ sustainkit social hrdd social_example/hrdd_assessment.csv --markdown hrdd.md --j
 24 criteria in the six OECD due-diligence steps (UNGP 16-24, 29-31; ESRS S1-S4). Unanswered items are incomplete, not zero. Fictional example: 39.0 / 100 but band incomplete (tracking pillar 33 % answered), 2 red flags, 1 critical gap. See [docs/SOCIAL.md](docs/SOCIAL.md).
 
 ![HRDD pillar chart, fictional example](assets/social_hrdd_example_pillars.png)
+
+### Circular economy by life-cycle stage
+
+```bash
+sustainkit circularity example circularity_example   # fictional example assessment
+sustainkit circularity score circularity_example/assessment.csv --markdown circ.md --json circ.json --chart circ.png
+```
+
+22 criteria in five life-cycle stages mapped to ESRS E5-1..E5-5 and ISO 59004 / ISO 59020, scored 0-4 against a target per criterion or stage. Blank levels are incomplete, not zero. Fictional example: overall 40.5 / 100 (defined), coverage 86 %; weakest stage end of life (EOL, mean level 0.50, 50 % assessed), top gap EOL-1 take-back scheme. See [docs/CIRCULARITY.md](docs/CIRCULARITY.md).
+
+![Circularity stage chart, fictional example](assets/circularity_example_stages.png)
 
 ### Energy baseline, saving measures, MACC
 

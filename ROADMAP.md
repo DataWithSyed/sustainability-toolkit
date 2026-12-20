@@ -42,9 +42,9 @@ in issues. Planned modules are listed in the README.
 25. ~~Site water balance (withdrawal, consumption, discharge) and intensity.~~ Done in 0.14.0 (storage, losses and closure check, ESRS E3-4 totals, per-revenue and per-unit intensity; monthly balances and discharge quality open).
 26. ~~Water-stress flagging from user-supplied, cited basin data.~~ Done in 0.14.0 (WRI Aqueduct categories per site + explicit at-risk flag; no Aqueduct data bundled, import open).
 
-## circularity, impact, social, governance, checklists (checklists, governance, social available)
+## circularity, impact, social, governance, checklists (checklists, circularity, governance, social available)
 27. ~~Generic checklist engine (status, evidence, owner, completeness, gap list).~~ Done in 0.6.0 (with a circular-economy starter checklist; life-cycle scoring for `circularity` is item 28).
-28. Circular-economy self-assessment scoring by life-cycle stage.
+28. ~~Circular-economy self-assessment scoring by life-cycle stage.~~ Done in 0.17.0 (22 criteria in five life-cycle stages mapped to ESRS E5-1..E5-5 and ISO 59004 / 59020, 0-4 scale, unassessed = incomplete with coverage, per-criterion / per-stage targets, ranked gaps, stage chart; open: quantitative E5-4 / E5-5 inflow and outflow metrics, ISO 59020 indicators, product-level and sector catalogues, year-on-year comparison).
 29. Environmental impact screening (inputs/outputs, severity, improvement priorities).
 30. ~~Social / human-rights due-diligence checklist scoring.~~ Done in 0.16.0 (24 criteria in the six OECD DDG 2018 steps, UNGP and ESRS S1-S4 refs, unanswered = incomplete, red flags, pillar chart; open: salient-issue lists, country/sector risk data, supplier roll-up, year-on-year comparison).
 31. ~~ESG governance maturity score with radar chart.~~ Done in 0.15.0 (21 criteria mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, 0-4 scale, gaps to target, radar chart; open: year-on-year comparison, national governance codes).

@@ -1,0 +1,23 @@
+criterion_id,level,target,evidence,owner,note
+DES-1,3,,Design guideline DG-07 (example),Head of R&D,FICTIONAL
+DES-2,2,4,Modular housing spec (example),Head of R&D,FICTIONAL
+DES-3,2,,Material passport pilot (example),Head of R&D,FICTIONAL
+DES-4,3,,SVHC screening log (example),EHS manager,FICTIONAL
+DES-5,2,,,CSO,FICTIONAL
+SRC-1,2,,Purchasing data 2025 (example),Procurement lead,FICTIONAL
+SRC-2,1,,,Procurement lead,FICTIONAL
+SRC-3,n/a,,No biological inputs (example),Procurement lead,FICTIONAL
+SRC-4,1,,,Procurement lead,FICTIONAL
+PRD-1,3,,ERP material ledger (example),Plant manager,FICTIONAL
+PRD-2,3.5,,Scrap return contract (example),Plant manager,FICTIONAL
+PRD-3,3,,Waste register 2025 (example),EHS manager,FICTIONAL
+PRD-4,2,,Lean board (example),Plant manager,FICTIONAL
+PRD-5,2,,Site targets 2026 (example),Plant manager,FICTIONAL
+USE-1,2,,Service catalogue (example),Service manager,FICTIONAL
+USE-2,0.5,,,Service manager,FICTIONAL
+USE-3,,,,Sales director,FICTIONAL - not yet assessed
+USE-4,1,,,Service manager,FICTIONAL
+EOL-1,0,,,CSO,FICTIONAL
+EOL-2,1,,,Head of R&D,FICTIONAL
+EOL-3,,,,EHS manager,FICTIONAL - not yet assessed
+EOL-4,,,,CSO,FICTIONAL - not yet assessed

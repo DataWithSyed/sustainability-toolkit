@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.17.0 - 2026-12-20
+
+- **New `sustainkit.circularity`**: circular-economy self-assessment scoring by life-cycle stage (ROADMAP 28).
+  - Bundled catalogue of 22 criteria in five stages (DES design and material selection, SRC sourcing and circular inputs, PRD production and resource efficiency, USE use phase and lifetime extension, EOL end of life and recovery), each mapped to ESRS E5-1..E5-5 (Del. Reg. (EU) 2023/2772) and to ISO 59004:2024 or ISO 59020:2024 at standard level; paraphrased criteria, mapping and scoring are tool choices; custom catalogue via `--criteria`.
+  - 0-4 scale in half steps (as `governance`); blank or missing = unassessed (incomplete, excluded, never 0); `n/a` excluded; coverage % per stage, stages below `--min-coverage` (50 %) and then the overall band reported as incomplete.
+  - Target per criterion (`target` column), per stage (`--stage-targets`) or default (`--target 3`); gap to target, priority = gap x weight, ranked gap list; evidence warnings; validation listing all problems.
+  - JSON / CSV (stages, criteria, gaps) / Markdown export, horizontal stage chart (current mean level vs target, incomplete stages greyed), CLI `sustainkit circularity score | criteria | example`.
+  - FICTIONAL example: 40.5 / 100 (defined), coverage 86 %, EOL 12.5 (50 % assessed), top gap EOL-1.
+- docs/CIRCULARITY.md, assets/circularity_example_{stages.png,stages.csv,summary.md}. 16 new tests (202 passed).
+
 ## 0.16.0 - 2026-12-19
 
 - **New `sustainkit.social`**: human-rights due-diligence (HRDD) checklist scoring (ROADMAP 30).
