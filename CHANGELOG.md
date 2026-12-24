@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.18.0 - 2026-12-24
+
+- **New `sustainkit.supplychain`**: supplier register and risk screening (backlog 15; ROADMAP 32).
+  - Country risk from the World Bank *Worldwide Governance Indicators*, 2025 revision, year 2024 (CC BY 4.0; 215 economies, six dimensions, bundled extract `wgi_2024.csv` with source and checksum in `data/SOURCES.md`): 100 - mean of the available governance scores, dimensions selectable with `--wgi-dims`.
+  - Plus user-supplied sector risk (0-100), last audit result (pass/minor/major/fail) and code-of-conduct status (signed/requested/refused); weighted mean over known dimensions (default 0.40/0.20/0.25/0.15, tool choice, `--weights`).
+  - Unknown dimensions left out, never 0; coverage = known weight share; below `--min-coverage` (50 %) = incomplete; nothing known = unscreened; countries missing from WGI reported as warnings.
+  - Bands low/medium/high/very high, priorities (priority/review/monitor/routine/collect data), spend share by band, spend-weighted risk, country summary.
+  - CSV / JSON / Markdown export, supplier risk chart, CLI `sustainkit supplychain screen | countries | example`.
+  - FICTIONAL example (Example Manufacturing Co., 14 suppliers): 13 screened, 1 unscreened; 4 low, 4 medium, 4 high, 1 very high; 34.1 % of spend with high/very high suppliers; 3 critical suppliers high/very high; spend-weighted risk 36.5.
+- docs/SUPPLYCHAIN.md, assets/supplychain_example_{suppliers.png,suppliers.csv,summary.md}. 9 new tests.
+
 ## 0.17.0 - 2026-12-20
 
 - **New `sustainkit.circularity`**: circular-economy self-assessment scoring by life-cycle stage (ROADMAP 28).

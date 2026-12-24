@@ -31,6 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     from sustainkit.risk.cli import RiskRegisterError, add_parser as add_risk
     from sustainkit.social.cli import HRDDDataError, add_parser as add_social
     from sustainkit.stakeholders.cli import RegisterError, add_parser as add_stakeholders
+    from sustainkit.supplychain.cli import SupplyChainDataError, add_parser as add_supplychain
     from sustainkit.water.cli import WaterDataError, add_parser as add_water
 
     p = argparse.ArgumentParser(prog="sustainkit", description="Sustainability management toolkit.")
@@ -48,6 +49,7 @@ def main(argv: list[str] | None = None) -> int:
     add_water(sub)
     add_governance(sub)
     add_social(sub)
+    add_supplychain(sub)
     add_circularity(sub)
     m = sub.add_parser("modules", help="list toolkit modules and their status")
     m.set_defaults(func=lambda a: _modules())
@@ -56,7 +58,8 @@ def main(argv: list[str] | None = None) -> int:
         return args.func(args)
     except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError, MeasureError,
             MeterDataError, TargetError, RiskRegisterError, WatchlistError, RuleError, DisclosureError, WaterDataError,
-            GovernanceDataError, HRDDDataError, CircularityDataError) as exc:
+            GovernanceDataError, HRDDDataError, CircularityDataError,
+            SupplyChainDataError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
 

@@ -11,7 +11,7 @@ MODULES = [
     ("water", "available", "Site water balance (withdrawal, discharge, consumption, storage, losses, closure check), ESRS E3-4 / GRI 303 totals, areas at water risk, recycling rate, intensity per EUR m and per unit"),
     ("circularity", "available", "Circular-economy self-assessment by life-cycle stage: 22 criteria in 5 stages mapped to ESRS E5-1..E5-5 and ISO 59004 / 59020, 0-4 scale, coverage, gaps to target, stage chart"),
     ("impact", "planned", "Environmental impact screening: inputs/outputs inventory and severity"),
-    ("supplychain", "planned", "Supplier risk screening and ethical sourcing workflow"),
+    ("supplychain", "available", "Supplier register and risk screening: WGI 2024 country governance risk (World Bank, CC BY 4.0), user sector risk, audit result and code-of-conduct status, weighted composite, bands, coverage / incomplete handling, spend exposure, priorities, supplier chart"),
     ("social", "available", "Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and UNGPs (2011), mapped to ESRS S1-S4, coverage %, unanswered = incomplete, red flags and critical gaps, pillar chart"),
     ("governance", "available", "ESG governance maturity self-assessment on a 0-4 scale, 21 criteria mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension scores, gaps to target, radar chart"),
     ("actions", "planned", "Action plans and initiative tracker with owners, deadlines and impact"),

@@ -1,0 +1,15 @@
+supplier_id,name,country_iso3,category,tier,annual_spend_eur,critical,sector_risk,audit_result,code_of_conduct,notes
+S01,Example Steel GmbH,DEU,steel,1,1850000,yes,45,pass,signed,FICTIONAL
+S02,Example Castings Sp. z o.o.,POL,castings,1,920000,yes,55,minor,signed,FICTIONAL
+S03,Example Textiles Ltd,BGD,textiles,2,640000,yes,75,major,signed,FICTIONAL
+S04,Example Electronics Co.,CHN,electronics,1,1310000,yes,60,none,requested,FICTIONAL
+S05,Example Minerals SARL,COD,minerals,2,410000,yes,90,fail,requested,FICTIONAL
+S06,Example Packaging AB,SWE,packaging,1,380000,no,20,pass,signed,FICTIONAL
+S07,Example Logistics BV,NLD,logistics,1,560000,no,,minor,signed,FICTIONAL
+S08,Example Chemicals S.p.A.,ITA,chemicals,1,770000,yes,65,,signed,FICTIONAL
+S09,Example Fasteners Ltd,IND,fasteners,2,290000,no,50,none,,FICTIONAL
+S10,Example Cotton Trading,PAK,textiles,3,150000,no,75,,,FICTIONAL
+S11,Example Machining s.r.o.,CZE,machining,2,330000,no,35,pass,,FICTIONAL
+S12,Example Coatings Ltd,TUR,coatings,2,260000,no,60,major,refused,FICTIONAL
+S13,Example Office Supplies,XXX,services,1,45000,no,,,,FICTIONAL - unknown country code on purpose
+S14,Example Plastics SA,MEX,plastics,2,210000,no,40,minor,signed,FICTIONAL

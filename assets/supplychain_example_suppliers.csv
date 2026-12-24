@@ -1,0 +1,15 @@
+supplier_id,name,country_iso3,economy,category,tier,annual_spend_eur,spend_share,critical,risk_country,risk_sector,risk_audit,risk_conduct,coverage,composite_risk,band,status,priority,audit_result,code_of_conduct,notes
+S05,Example Minerals SARL,COD,"Congo, Dem. Rep.",minerals,2,410000,0.05046153846153846,True,72.58833333333334,90.0,100.0,50.0,1.0,79.53533333333334,very high,screened,priority,fail,requested,FICTIONAL
+S10,Example Cotton Trading,PAK,Pakistan,textiles,3,150000,0.018461538461538463,False,64.19,75.0,,,0.6000000000000001,67.79333333333332,high,screened,review,,,FICTIONAL
+S12,Example Coatings Ltd,TUR,Türkiye,coatings,2,260000,0.032,False,55.43333333333334,60.0,67.0,100.0,1.0,65.92333333333333,high,screened,review,major,refused,FICTIONAL
+S03,Example Textiles Ltd,BGD,Bangladesh,textiles,2,640000,0.07876923076923077,True,62.89833333333333,75.0,67.0,0.0,1.0,56.909333333333336,high,screened,priority,major,signed,FICTIONAL
+S04,Example Electronics Co.,CHN,China,electronics,1,1310000,0.16123076923076923,True,48.278333333333336,60.0,,50.0,0.7500000000000001,51.748444444444445,high,screened,priority,none,requested,FICTIONAL
+S09,Example Fasteners Ltd,IND,India,fasteners,2,290000,0.03569230769230769,False,46.88833333333333,50.0,,,0.6000000000000001,47.92555555555555,medium,screened,routine,none,,FICTIONAL
+S14,Example Plastics SA,MEX,Mexico,plastics,2,210000,0.025846153846153845,False,55.10833333333333,40.0,33.0,0.0,1.0,38.29333333333334,medium,screened,routine,minor,signed,FICTIONAL
+S08,Example Chemicals S.p.A.,ITA,Italy,chemicals,1,770000,0.09476923076923077,True,32.486666666666665,65.0,,0.0,0.7500000000000001,34.65955555555555,medium,screened,monitor,,signed,FICTIONAL
+S02,Example Castings Sp. z o.o.,POL,Poland,castings,1,920000,0.11323076923076923,True,32.44166666666666,55.0,33.0,0.0,1.0,32.22666666666667,medium,screened,monitor,minor,signed,FICTIONAL
+S11,Example Machining s.r.o.,CZE,Czechia,machining,2,330000,0.040615384615384616,False,24.343333333333334,35.0,0.0,,0.8500000000000001,19.69098039215686,low,screened,routine,pass,,FICTIONAL
+S07,Example Logistics BV,NLD,Netherlands,logistics,1,560000,0.06892307692307692,False,16.78500000000001,,33.0,0.0,0.8,18.705000000000005,low,screened,routine,minor,signed,FICTIONAL
+S01,Example Steel GmbH,DEU,Germany,steel,1,1850000,0.2276923076923077,True,19.760000000000005,45.0,0.0,0.0,1.0,16.904000000000003,low,screened,routine,pass,signed,FICTIONAL
+S06,Example Packaging AB,SWE,Sweden,packaging,1,380000,0.04676923076923077,False,15.87833333333333,20.0,0.0,0.0,1.0,10.351333333333333,low,screened,routine,pass,signed,FICTIONAL
+S13,Example Office Supplies,XXX,,services,1,45000,0.005538461538461538,False,,,,,0.0,,unscreened,unscreened,collect data,,,FICTIONAL - unknown country code on purpose

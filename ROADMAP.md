@@ -50,7 +50,7 @@ in issues. Planned modules are listed in the README.
 31. ~~ESG governance maturity score with radar chart.~~ Done in 0.15.0 (21 criteria mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, 0-4 scale, gaps to target, radar chart; open: year-on-year comparison, national governance codes).
 
 ## supplychain
-32. Supplier register with risk screening by country and commodity (cited indices only).
+32. ~~Supplier register with risk screening by country and commodity (cited indices only).~~ Done in 0.18.0 (WGI 2024 country governance risk, user sector risk, audit and code-of-conduct status, weighted composite, bands, spend exposure, priorities; open: commodity-level cited risk data, tier-n tracing, year-on-year comparison).
 33. Supplier engagement tracker.
 
 ## actions, risk, regwatch (risk and regwatch available)
