@@ -17,6 +17,7 @@ def main(argv: list[str] | None = None) -> int:
 
         return mat_main(argv[1:])
 
+    from sustainkit.actions.cli import ActionsDataError, add_parser as add_actions
     from sustainkit.checklists.cli import ChecklistError, add_parser as add_checklists
     from sustainkit.circularity.cli import CircularityDataError, add_parser as add_circularity
     from sustainkit.disclosure.cli import DisclosureError, add_parser as add_disclosure
@@ -51,6 +52,7 @@ def main(argv: list[str] | None = None) -> int:
     add_social(sub)
     add_supplychain(sub)
     add_circularity(sub)
+    add_actions(sub)
     m = sub.add_parser("modules", help="list toolkit modules and their status")
     m.set_defaults(func=lambda a: _modules())
     args = p.parse_args(argv)
@@ -59,7 +61,8 @@ def main(argv: list[str] | None = None) -> int:
     except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError, MeasureError,
             MeterDataError, TargetError, RiskRegisterError, WatchlistError, RuleError, DisclosureError, WaterDataError,
             GovernanceDataError, HRDDDataError, CircularityDataError,
-            SupplyChainDataError) as exc:
+            SupplyChainDataError,
+            ActionsDataError) as exc:
         print(str(exc), file=sys.stderr)
         return 2
 

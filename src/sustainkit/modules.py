@@ -14,7 +14,7 @@ MODULES = [
     ("supplychain", "available", "Supplier register and risk screening: WGI 2024 country governance risk (World Bank, CC BY 4.0), user sector risk, audit result and code-of-conduct status, weighted composite, bands, coverage / incomplete handling, spend exposure, priorities, supplier chart"),
     ("social", "available", "Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and UNGPs (2011), mapped to ESRS S1-S4, coverage %, unanswered = incomplete, red flags and critical gaps, pillar chart"),
     ("governance", "available", "ESG governance maturity self-assessment on a 0-4 scale, 21 criteria mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension scores, gaps to target, radar chart"),
-    ("actions", "planned", "Action plans and initiative tracker with owners, deadlines and impact"),
+    ("actions", "available", "Action plan / initiative tracker aligned with ESRS 2 MDR-A: status, owners, overdue / at-risk / blocked flags, ESRS 1 para 77 time horizons, CapEx/OpEx budget vs actual, impact delivery, completeness, attention score, timeline chart"),
     ("risk", "available", "Sustainability risk register: likelihood x impact, treatment and appetite, review status, heatmaps, PESTLE trend table, hand-off to the materiality IRO register"),
     ("regwatch", "available", "Regulatory watchlist: cited obligations, applicability rules on a company profile (three-valued), deadline status, recurring dates, .ics reminders, timeline"),
     ("disclosure", "available", "ESRS Set 1 disclosure-requirement index (104 DRs), materiality-driven applicability, status register, completeness, gaps, content index; GRI index planned"),

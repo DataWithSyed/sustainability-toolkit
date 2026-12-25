@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.19.0 - 2026-12-25
+
+- **New `sustainkit.actions`**: action plan / initiative tracker (backlog 16; ROADMAP 34).
+  - Action register loader (CSV/Excel) with validation listing all problems; statuses planned / in progress / on hold / completed / cancelled with aliases.
+  - Evaluation as of a required `--as-of` date: overdue, at risk (due within 90 days, behind schedule, on hold), blocked by open dependencies, completed late; circular and unknown dependencies reported.
+  - Time horizons per ESRS 1 para 77 from `--period-end`; pillar derived from the ESRS reference when blank.
+  - Fields follow ESRS 2 MDR-A para 68-69 and AR 23 content (actions, scope, horizons, remedy, progress, CapEx/OpEx). Statuses, flags and the attention score are tool choices.
+  - CapEx/OpEx budget vs actual with variances only where both are reported; impact delivery per action and by unit; nine-field completeness with missing fields listed, never filled in; ranked attention list.
+  - CSV / JSON / Markdown export, timeline chart, CLI `sustainkit actions track | example`.
+  - FICTIONAL example (Example Manufacturing Co., 12 actions, as of 2026-12-25): 4 overdue, 5 at risk, 4 incomplete, 91.7 % of tracked fields filled; horizons 8 short / 3 medium / 1 long; CapEx budget 1,407,000 EUR, actual 830,000 EUR; top attention A08 (90.0).
+- docs/ACTIONS.md, assets/actions_example_{timeline.png,actions.csv,summary.md}. 24 new tests.
+
 ## 0.18.0 - 2026-12-24
 
 - **New `sustainkit.supplychain`**: supplier register and risk screening (backlog 15; ROADMAP 32).

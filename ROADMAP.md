@@ -54,7 +54,7 @@ in issues. Planned modules are listed in the README.
 33. Supplier engagement tracker.
 
 ## actions, risk, regwatch (risk and regwatch available)
-34. Action plan / initiative tracker with owners, deadlines and expected impact.
+34. ~~Action plan / initiative tracker with owners, deadlines and expected impact.~~ Done in 0.19.0 (ESRS 2 MDR-A fields, overdue / at-risk / blocked flags, ESRS 1 para 77 horizons, CapEx/OpEx budget vs actual, impact delivery, completeness, attention list, timeline chart; open: cross-check of linked risks and targets, period-over-period progress).
 35. ~~Sustainability risk register with likelihood x impact heatmap.~~ Done in 0.10.0 (inherent and residual, appetite, review status, score-tie flags, hand-off to the materiality IRO register).
 36. ~~Trend (PESTLE-style) analysis table and chart.~~ Done in 0.10.0 (from the register's `pestle`, `trend` and `time_horizon` columns; a separate trend register without risks is open).
 37. ~~Regulatory watchlist with deadlines, applicability tests and calendar export.~~ Done in 0.11.0 (three-valued applicability rules, EU size class, recurring deadlines, stale-source warnings, .ics). Open: national transposition table per Member State, change log of amended dates, link to the risk register (legal risks).

@@ -35,7 +35,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`supplychain`](docs/SUPPLYCHAIN.md) | **available** (v0.18) | Supplier register and risk screening: country governance risk from the World Bank Worldwide Governance Indicators 2024 (CC BY 4.0), user-supplied sector risk, audit result and code-of-conduct status, weighted composite 0-100, risk bands, unknown = left out with coverage and incomplete status, spend exposure by band and country, follow-up priorities, supplier chart |
 | [`social`](docs/SOCIAL.md) | **available** (v0.16) | Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and the UN Guiding Principles (2011), mapped to ESRS S1-S4; yes/partial/no, unanswered = incomplete with coverage %, red flags and critical gaps, JSON/CSV/Markdown, pillar chart |
 | [`governance`](docs/GOVERNANCE.md) | **available** (v0.15) | ESG governance maturity self-assessment on a 0-4 scale: 21 criteria in six dimensions mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension and overall scores with bands, unassessed = incomplete, n/a excluded, evidence warnings, gaps to target, radar chart |
-| `actions` | planned | Action plans and initiative tracker |
+| [`actions`](docs/ACTIONS.md) | **available** (v0.19) | Action plan / initiative tracker aligned with ESRS 2 MDR-A: status, owners, overdue / at-risk / blocked flags, time horizons per ESRS 1 para 77, CapEx/OpEx budget vs actual, impact delivery, record completeness, ranked attention list, timeline chart |
 | [`regwatch`](docs/REGWATCH.md) | **available** (v0.11) | Regulatory watchlist: one row per obligation with a citation and `verified_on` date, applicability rules over a company profile with three-valued logic (missing data = unknown, never "does not apply"), EU size class (Directive 2013/34/EU Art. 3), overdue / due soon / upcoming status, recurring deadlines, `.ics` reminders (RFC 5545), timeline chart |
 | [`disclosure`](docs/DISCLOSURE.md) | **available** (v0.12) | ESRS disclosure-requirement index (all 104 DRs of ESRS Set 1, Delegated Regulation (EU) 2023/2772) with applicability from the material topical standards (ESRS 1 paras 29-30; can read a `materiality` result), DR status register with validation, completeness by standard, prioritised gap list, content index with locations, KPI cross-reference, chart; GRI content index still planned |
 | `reporting` | planned | Word / PDF / Excel / slide export |
@@ -325,6 +325,17 @@ sustainkit circularity score circularity_example/assessment.csv --markdown circ.
 22 criteria in five life-cycle stages mapped to ESRS E5-1..E5-5 and ISO 59004 / ISO 59020, scored 0-4 against a target per criterion or stage. Blank levels are incomplete, not zero. Fictional example: overall 40.5 / 100 (defined), coverage 86 %; weakest stage end of life (EOL, mean level 0.50, 50 % assessed), top gap EOL-1 take-back scheme. See [docs/CIRCULARITY.md](docs/CIRCULARITY.md).
 
 ![Circularity stage chart, fictional example](assets/circularity_example_stages.png)
+
+### Action plan / initiative tracker
+
+```
+sustainkit actions example actions_example   # fictional action plan
+sustainkit actions track actions_example/action_plan.csv --as-of 2026-12-25 --period-end 2025-12-31 --markdown actions.md --chart actions.png
+```
+
+Tracks sustainability actions as of a status date: overdue, at-risk and blocked actions, ESRS 1 time horizons, CapEx/OpEx budget vs actual, impact delivery and missing fields (never filled in). Fictional example: 12 actions, 4 overdue, 5 at risk, 4 incomplete records, CapEx budget 1,407,000 EUR vs 830,000 EUR spent; the attention list is led by A08 (overdue and on hold). See [docs/ACTIONS.md](docs/ACTIONS.md).
+
+![Action plan tracker, fictional example](assets/actions_example_timeline.png)
 
 ### Energy baseline, saving measures, MACC
 
