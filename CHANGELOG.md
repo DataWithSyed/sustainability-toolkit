@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.20.0 - 2026-12-26
+
+- **New `sustainkit.impact`**: environmental impact screening (backlog 17; ROADMAP 29).
+  - Aspects and impacts register (CSV/Excel) of inputs and outputs with validation listing all problems; aspect categories with aliases; normal / abnormal / emergency operating conditions; actual / potential.
+  - Significance = severity x likelihood x extent (each 1-5, half steps), a tool choice (ISO 14001:2015 clause 6.1.2 requires significance criteria but prescribes no formula). Bands low / medium / high / very high.
+  - Significant if score >= threshold (default 18) or a legal / permit requirement is not confirmed compliant (legal override, `--no-legal-override` to switch off).
+  - Blank extent treated as 1 and flagged; missing severity or likelihood = incomplete, listed and never scored as 0.
+  - Category summary, inputs / outputs inventory summed by flow type, category and unit (units never converted), ranked improvement priorities, warnings (unknown legal compliance, significant aspects without improvement).
+  - CSV / JSON / Markdown export, aspect chart, CLI `sustainkit impact screen | categories | example`.
+  - FICTIONAL example (Example Manufacturing Co., Plant North, 20 aspects): 7 inputs, 13 outputs; 19 scored, 1 incomplete; 11 significant (1 by legal override); bands 1 low / 8 medium / 7 high / 3 very high; mean score 26.4; top priority E03 CO2 from furnace flue gas (100).
+- docs/IMPACT.md, assets/impact_example_{aspects.png,aspects.csv,summary.md}. 14 new tests.
+
 ## 0.19.0 - 2026-12-25
 
 - **New `sustainkit.actions`**: action plan / initiative tracker (backlog 16; ROADMAP 34).

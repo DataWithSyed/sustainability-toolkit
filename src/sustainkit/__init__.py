@@ -11,4 +11,4 @@ Modules (see ``sustainkit modules``):
 * :mod:`sustainkit.risk` - risk register, likelihood x impact heatmaps, PESTLE trend table
 """
 
-__version__ = "0.19.0"
+__version__ = "0.20.0"

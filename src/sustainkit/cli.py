@@ -25,6 +25,7 @@ def main(argv: list[str] | None = None) -> int:
     from sustainkit.ghg.cli import InventoryError, add_parser as add_ghg
     from sustainkit.governance.cli import GovernanceDataError, add_parser as add_governance
     from sustainkit.ghg.scope3 import Scope3Error
+    from sustainkit.impact.cli import ImpactDataError, add_parser as add_impact
     from sustainkit.kpis.cli import KPILogError, add_parser as add_kpis
     from sustainkit.kpis.targets import TargetError
     from sustainkit.regwatch.cli import WatchlistError, add_parser as add_regwatch
@@ -52,6 +53,7 @@ def main(argv: list[str] | None = None) -> int:
     add_social(sub)
     add_supplychain(sub)
     add_circularity(sub)
+    add_impact(sub)
     add_actions(sub)
     m = sub.add_parser("modules", help="list toolkit modules and their status")
     m.set_defaults(func=lambda a: _modules())
@@ -61,7 +63,7 @@ def main(argv: list[str] | None = None) -> int:
     except (InventoryError, RegisterError, KPILogError, Scope3Error, ChecklistError, MeasureError,
             MeterDataError, TargetError, RiskRegisterError, WatchlistError, RuleError, DisclosureError, WaterDataError,
             GovernanceDataError, HRDDDataError, CircularityDataError,
-            SupplyChainDataError,
+            SupplyChainDataError, ImpactDataError,
             ActionsDataError) as exc:
         print(str(exc), file=sys.stderr)
         return 2

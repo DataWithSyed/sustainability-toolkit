@@ -31,7 +31,7 @@ Manufacturing Co." does not exist). Only the GHG emission factors are real.*
 | [`risk`](docs/RISK.md) | **available** (v0.10) | Sustainability risk register: likelihood x impact scoring (inherent and residual), configurable rating bands and risk appetite, ISO 31000 treatment options, review status, inherent vs current heatmaps, PESTLE trend table, TCFD transition/physical types, score-tie flags (Cox 2008), hand-off of risks to the materiality IRO register |
 | [`water`](docs/WATER.md) | **available** (v0.14) | Site water balance (withdrawal by GRI 303 source, discharge, consumption, storage, losses) with a closure check, ESRS E3-4 totals (consumption, areas at water risk via user-supplied WRI Aqueduct categories, recycled, stored), intensity per EUR m net revenue and per unit, freshwater and measured shares, chart |
 | [`circularity`](docs/CIRCULARITY.md) | **available** (v0.17) | Circular-economy self-assessment by life-cycle stage on a 0-4 scale: 22 criteria in five stages (design, sourcing, production, use, end of life) mapped to ESRS E5-1..E5-5 and ISO 59004:2024 / ISO 59020:2024, unassessed = incomplete with coverage %, per-criterion / per-stage targets, ranked priority gaps, JSON/CSV/Markdown, stage chart |
-| `impact` | planned | Environmental impact screening (inputs/outputs inventory, severity) |
+| [`impact`](docs/IMPACT.md) | **available** (v0.20) | Environmental impact screening: aspects and impacts register of inputs and outputs, significance = severity x likelihood x extent (tool-choice criteria), bands, legal-compliance override, incomplete ratings left unscored, category summary, inputs/outputs inventory by unit, ranked improvement priorities, aspect chart |
 | [`supplychain`](docs/SUPPLYCHAIN.md) | **available** (v0.18) | Supplier register and risk screening: country governance risk from the World Bank Worldwide Governance Indicators 2024 (CC BY 4.0), user-supplied sector risk, audit result and code-of-conduct status, weighted composite 0-100, risk bands, unknown = left out with coverage and incomplete status, spend exposure by band and country, follow-up priorities, supplier chart |
 | [`social`](docs/SOCIAL.md) | **available** (v0.16) | Human-rights due-diligence checklist: 24 criteria in six pillars following the OECD Due Diligence Guidance (2018) steps and the UN Guiding Principles (2011), mapped to ESRS S1-S4; yes/partial/no, unanswered = incomplete with coverage %, red flags and critical gaps, JSON/CSV/Markdown, pillar chart |
 | [`governance`](docs/GOVERNANCE.md) | **available** (v0.15) | ESG governance maturity self-assessment on a 0-4 scale: 21 criteria in six dimensions mapped to ESRS 2 GOV-1..GOV-5 and ESRS G1, dimension and overall scores with bands, unassessed = incomplete, n/a excluded, evidence warnings, gaps to target, radar chart |
@@ -336,6 +336,17 @@ sustainkit actions track actions_example/action_plan.csv --as-of 2026-12-25 --pe
 Tracks sustainability actions as of a status date: overdue, at-risk and blocked actions, ESRS 1 time horizons, CapEx/OpEx budget vs actual, impact delivery and missing fields (never filled in). Fictional example: 12 actions, 4 overdue, 5 at risk, 4 incomplete records, CapEx budget 1,407,000 EUR vs 830,000 EUR spent; the attention list is led by A08 (overdue and on hold). See [docs/ACTIONS.md](docs/ACTIONS.md).
 
 ![Action plan tracker, fictional example](assets/actions_example_timeline.png)
+
+### Environmental impact screening (v0.20)
+
+```bash
+sustainkit impact example impact_example     # fictional aspects register
+sustainkit impact screen impact_example/aspects_register.csv --markdown impact.md --chart impact.png
+```
+
+Screens environmental aspects recorded as inputs or outputs: significance = severity x likelihood x extent, significant at a score of 18 or more, or when a legal requirement is not confirmed compliant. Missing ratings stay incomplete, never 0. Fictional example: 20 aspects (7 inputs, 13 outputs), 11 significant (1 by legal override), 1 incomplete. See [docs/IMPACT.md](docs/IMPACT.md).
+
+![Environmental impact screening, fictional example](assets/impact_example_aspects.png)
 
 ### Energy baseline, saving measures, MACC
 

@@ -14,7 +14,7 @@ template is reproduced here.)
 | Energy audit and renewable-transition ideas | `energy` | available (0.8: baseline, measures, MACC) |
 | Water-management practices | `water` | planned |
 | Circular-economy checklist | `circularity` | planned (starter checklist runs on `checklists` since 0.6) |
-| Environmental impact assessment (inputs/outputs, impacts, improvements) | `impact` | planned |
+| Environmental impact assessment (inputs/outputs, impacts, improvements) | `impact` | available (0.20: aspects register, significance screening, inventory, priorities) |
 | Ethical sourcing steps | `supplychain` | planned |
 | Social responsibility audit | `social` | planned |
 | ESG governance questions | `governance` | planned |
